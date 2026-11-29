@@ -8,12 +8,6 @@ philosophy:
     p0-w1-l4:
       status: done
       date: 2026-11-11
-    p0-w1-s1:
-      status: pending
-      date: '2026-11-29'
-  served:
-  - date: '2026-11-29'
-    lesson: p0-w1-s1
-    title: 'Seminar 1: the Cave'
+  served: []
   feedback: []
   seminars: []
