@@ -1,0 +1,230 @@
+Section 4: Sceptical doubts about the operations of the understanding
+All the objects of human reason or enquiry fall naturally into
+two kinds, namely relations of ideas and matters of fact. The
+first kind include geometry, algebra, and arithmetic, and
+indeed every statement that is either intuitively or demon-
+stratively certain. That the square of the hypotenuse is equal
+to the squares of the other two sides expresses a relation be-
+tween those figures. That three times five equals half of thirty
+expresses a relation between those numbers. Propositions of
+this kind can be discovered purely by thinking, with no need
+to attend to anything that actually exists anywhere in the
+universe. The truths that Euclid demonstrated would still
+be certain and self-evident even if there never were a circle
+or triangle in nature.
+Matters of fact, which are the second objects of human
+reason, are not established in the same way; and we cannot
+have such strong grounds for thinking them true. The
+contrary of every matter of fact is still possible, because it
+doesn’t imply a contradiction and is conceived by the mind as
+easily and clearly as if it conformed perfectly to reality. That
+the sun will not rise tomorrow is just as intelligible as—and
+no more contradictory than—the proposition that the sun
+will rise tomorrow. It would therefore be a waste of time to
+try to demonstrate [= ‘prove absolutely rigorously’] its falsehood. If
+it were demonstratively false, it would imply a contradiction
+and so could never be clearly conceived by the mind.
+So it may be worth our time and trouble to try to answer
+For instance, Contrast or Contrariety is also a connection among Ideas. But we might considered it as a mixture of Causation and Resemblance.
+Where two objects are contrary, one destroys the other; that is, causes its annihilation, and the idea of an object’s annihilation implies the idea of its
+former existence.
+
+this: What sorts of grounds do we have for being sure of
+matters of fact—propositions about what exists and what
+is the case—that aren’t attested by our present senses or
+the records of our memory? It’s a notable fact that neither
+ancient philosophers nor modern ones have attended much
+to this important question; so in investigating it I shall
+be marching through difficult terrain with no guides or
+signposts; and that may help to excuse any errors I commit
+or doubts that I raise. Those errors and doubts may even
+be useful: they may make people curious and eager to
+learn, and may destroy that ungrounded and unexamined
+confidence ·that people have in their opinions—a confidence·
+that is the curse of all reasoning and free enquiry. If we find
+things wrong with commonly accepted philosophical views,
+that needn’t discourage us, but rather can spur us on to try
+for something fuller and more satisfactory than has yet been
+published.
+All reasonings about matters of fact seem to be based on
+the relation of cause and effect, which is the only relation
+that can take us beyond the evidence of our memory and
+senses. If you ask someone why he believes some matter of
+fact which isn’t now present to him—for instance that his
+friend is now in France—he will give you a reason; and this
+reason will be some other fact, such as that he has received
+a letter from his friend or that his friend had planned to go
+to France. Someone who finds a watch or other machine on
+a desert island will conclude that there have been men on
+that island. All our reasonings concerning fact are like this.
+When we reason in this way, we suppose that the present
+fact is connected with the one that we infer from it. If there
+were nothing to bind the two facts together, the inference
+of one from the other would be utterly shaky. Hearing the
+sounds of someone talking rationally in the dark assures us
+of the presence of some person. Why? Because such sounds
+are the effects of the human constitution, and are closely
+connected with it. All our other reasonings of this sort, when
+examined in detail, turn out to be based on the relation of
+cause and effect. The causal chain from the evidence to
+the ‘matter of fact’ conclusion may be short or long. And it
+may be that the causal connection between them isn’t direct
+but collateral—as when one sees light and infers heat, not
+because either causes the other but because the two are
+collateral effects of a single cause, namely fire.
+So if we want to understand the basis of our confidence
+about matters of fact, we must find out how we come to know
+about cause and effect.
+I venture to assert, as true without exception, that
+knowledge about causes is never acquired through a priori
+reasoning, and always comes from our experience of finding
+that particular objects are constantly associated with one
+other. [When Hume is discussing cause and effect, his word ‘object’
+often covers events as well as things.] Present an object to a man
+whose skill and intelligence are as great as you like; if the
+object is of a kind that is entirely new to him, no amount
+of studying of its perceptible qualities will enable him to
+discover any of its causes or effects. Adam, even if his
+reasoning abilities were perfect from the start, couldn’t have
+inferred from the fluidity and transparency of water that it
+could drown him, or from the light and warmth of fire that it
+could burn him. The qualities of an object that appear to the
+senses never reveal the causes that produced the object or
+the effects that it will have; nor can our reason, unaided by
+experience, ever draw any conclusion about real existence
+and matters of fact.
+The proposition that causes and effects are discoverable
+not by reason but by experience will be freely granted (1)
+with regard to objects that we remember having once been
+altogether unknown to us; for in those cases we remember
+
+the time when we were quite unable to tell what would
+arise from those objects. Present two smooth pieces of
+marble to a man who has no knowledge of physics—he
+will not be able to work out that they will stick together
+in such a way that it takes great force to separate them by
+pulling them directly away from one another, while it will
+be easy to slide them apart. (2) Events that aren’t much
+like the common course of nature are also readily agreed to
+be known only by experience; and nobody thinks that the
+explosion of gunpowder, or the attraction of a magnet, could
+ever be discovered by arguments a priori—·i.e. by simply
+thinking about gunpowder and magnets, without bringing
+in anything known from experience·. (3) Similarly, when
+an effect is thought to depend on an intricate machinery
+or secret structure of parts, we don’t hesitate to attribute
+all our knowledge of it to experience. No-one would assert
+that he can give the ultimate reason why milk or bread is
+nourishing for a man but not for a lion or a tiger.
+But this same proposition—·that causes and effects can-
+not be discovered by reason·—may seem less obvious when
+it is applied to events of kinds (1) that we have been familiar
+with all our lives, (2) that are very like the whole course of
+nature, and (3) that are supposed to depend on the simple
+·perceptible· qualities of objects and not on any secret struc-
+ture of parts. We are apt to imagine that we could discover
+these effects purely through reason, without experience. We
+fancy that if we had been suddenly brought into this world,
+we could have known straight off that when one billiard ball
+strikes another it will make it move—knowing this for certain,
+without having to try it out on billiard balls. Custom has
+such a great influence! At its strongest it not only hides
+our natural ignorance but even conceals itself : just because
+custom is so strongly at work, we aren’t aware of its being at
+work at all.
+If you’re not yet convinced that absolutely all the laws
+of nature and operations of bodies can be known only by
+experience, consider the following. If we are asked to say
+what the effects will be of some object, without consulting
+past experience of it, how can the mind go about doing
+this? It must invent or imagine some event as being the
+object’s effect; and clearly this invention must be entirely
+arbitrary. The mind can’t possibly find the effect in the
+supposed cause, however carefully we examine it, for the
+effect is totally different from the cause and therefore can
+never be discovered in it. Motion in the second billiard ball is
+a distinct event from motion in the first, and nothing in the
+first ball’s motion even hints at motion in the second. A stone
+raised into the air and left without any support immediately
+falls; but if we consider this situation a priori we shall find
+nothing that generates the idea of a downward rather than
+an upward or some other motion in the stone.
+Just as the first imagining or inventing of a particular
+effect is arbitrary if it isn’t based on experience, the same
+holds for the supposed tie or connection between cause
+and effect—the tie that binds them together and makes it
+impossible for that cause to have any effect but that one.
+Suppose for example that I see one billiard ball moving in a
+straight line towards another: even if the contact between
+them should happen to suggest to me the idea of motion
+in the second ball, aren’t there a hundred different events
+that I can conceive might follow from that cause? May not
+both balls remain still? May not the first bounce straight
+back the way it came, or bounce off in some other direction?
+All these suppositions are consistent and conceivable. Why
+then should we prefer just one, which is no more consistent
+or conceivable than the rest? Our a priori reasonings will
+never reveal any basis for this preference.
+In short, every effect is a distinct event from its cause. So
+
+it can’t be discovered in the cause, and the first invention
+or conception of it a priori must be wholly arbitrary. Also,
+even after it has been suggested, the linking of it with the
+cause must still appear as arbitrary, because plenty of other
+possible effects must seem just as consistent and natural
+from reason’s point of view. So there isn’t the slightest hope
+of reaching any conclusions about causes and effects without
+the help of experience.
+That’s why no reasonable scientist has ever claimed to
+know the ultimate cause of any natural process, or to show
+clearly and in detail what goes into the causing of any single
+effect in the universe. It is agreed that the most human
+reason can achieve is to make the principles that govern
+natural phenomena simpler, bringing many particular effects
+together under a few general causes by reasoning from
+analogy, experience and observation. But if we try to discover
+the causes of these general causes, we shall be wasting our
+labour. These ultimate sources and principles are totally
+hidden from human enquiry. Probably the deepest causes
+and principles that we shall ever discover in nature are these
+four: •elasticity, •gravity, •cohesion of parts ·which makes
+the difference between a pebble and a pile of dust·, and
+•communication of motion by impact ·as when one billiard
+ball hits another·. We shall be lucky if by careful work
+we can explain particular phenomena in terms of these
+four, or something close to them. The perfect philosophy
+of the natural kind [= ‘the perfect physics’] only staves off our
+ignorance a little longer; just as, perhaps, the most perfect
+philosophy of the moral or metaphysical kind [= ‘the most
+perfect philosophy’, in the 21st century sense of the word] serves only
+to show us more of how ignorant we are. So both kinds of
+philosophy eventually lead us to a view of human blindness
+and weakness—a view that confronts us at every turn despite
+our attempts to get away from it.
+Although geometry is rightly famous for the accuracy
+of its reasoning, when it is brought to the aid of physics
+it can’t lead us to knowledge of ultimate causes, thereby
+curing the ignorance I have been discussing. Every part of
+applied mathematics works on the assumption that nature
+operates according to certain established laws; and abstract
+reasonings are used either to help experience to discover
+these laws or to work out how the laws apply in particular
+cases where exactness of measurement is relevant. Here is
+an example. It is a law of motion, discovered by experience,
+that the force of any moving body is proportional to its mass
+and to its velocity; so we can get a small force to overcome
+the greatest obstacle if we can devise a machine that will
+increase the velocity of the force so that it overwhelms its
+antagonist. Geometry helps us to apply this law by showing
+us how to work out the sizes and shapes of all the parts
+of the machine that we make for this purpose; but the law
+itself is something we know purely from experience, and no
+amount of abstract reasoning could lead us one step towards
+the knowledge of it. When we reason a priori, considering
+some object or cause merely as it appears to the mind and
+independently of any observation of its behaviour, it could
+never prompt us to think of any other item, such as its effect.
+Much less could it show us the unbreakable connection
+between them. It would take a very clever person to discover
+by reasoning that heat makes crystals and cold makes ice
+without having had experience of the effects of heat and cold!

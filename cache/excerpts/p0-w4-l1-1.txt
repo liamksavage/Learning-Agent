@@ -1,0 +1,1183 @@
+6 Logical validity
+We now introduce a narrower notion of validity, namely (so-called) logical valid-
+ity. All logically valid arguments are deductively valid in the sense of §2.1, but
+not vice versa.
+Our discussion here will continue to be quite informal. But it will provide a
+useful stepping stone along the way to defining some more formal, precise notions
+of particular kinds of logical validity that will in fact be our topic in the rest of
+this book.
+6.1 Topic-neutrality
+Start by considering the following one-premiss arguments: are they valid?
+A (1) Jill is a mother.
+So (2) Jill is a parent.
+B (1) Jack has a first cousin.
+So (2) At least one of Jack’s parents is not an only child.
+C (1) Jack is a bachelor.
+So (2) Jack is unmarried.
+In any possible situation in which Jill is a mother, she must have a child, i.e. be
+a parent. In any situation in which Jack has a first cousin (where a first cousin
+is a child of one of his aunts or uncles) he must have or have had an aunt or
+uncle, so his parents cannot both have been only children. Necessarily, if Jack
+is a bachelor, he is unmarried. So these arguments all involve deductively valid
+inference steps, according to our characterization of validity in §2.1.
+In each of these cases, we can again abstract from some of the details, and
+see the argument as an instance of a schema all of whose other instances are
+valid too. For plainly, our arguments are not made valid by something peculiar
+to Jill or Jack; rather, what matters are the concepts of a mother, a first cousin,
+a bachelor. Therefore any inference of the following kinds is valid:
+n is a mother
+So: n is parent
+n has a first cousin
+So: n’s parents are not both only children
+44
+
+Logical validity, at last
+n is a bachelor
+So: n is unmarried.
+So these are further examples of reliable principles of inference. But these prin-
+ciples are evidently less abstract than those we have highlighted previously.
+Here is a – rather loose – definition:
+Vocabulary like ‘all’ and ‘some’, ‘and’ and ‘or’, ‘not’ and ‘if’ etc. (plus the
+likes of ‘is’, ‘are’) – vocabulary which doesn’t refer to specific things or
+properties or relations, etc., but which is useful in discussing any topic – is
+topic-neutral.
+The schemas we used in earlier chapters to display some inferential patterns in-
+volved only schematic variables and topic-neutral vocabulary. By contrast, the
+new schemas we have just introduced involve concepts which belong to more
+specific areas of interest – these first examples in fact all concern familial rela-
+tions. The new patterns of inference are none the worse for that; their instances
+are perfectly good valid inferences by our informal definition in §2.1. But their
+validity does not rely merely on the distribution of topic-neutral vocabulary in
+the premisses and conclusions.
+Let’s add a few similar examples:
+D (1) Cambridge is north of Oxford.
+So (2) Oxford is south of Cambridge.
+E (1) Siena is in Tuscany,
+(2) Tuscany is in Italy,
+So (3) Siena is in Italy.
+F (1) Kermit is green.
+So (2) Kermit is chromatically coloured.
+The inference steps here are also all valid. We can again abstract to get shareable
+principles of inference that can recur in other arguments. But again, the schemas
+revealing these shareable principles will involve concepts which aren’t topic-
+neutral (for example, the related concepts of north of and south of ).
+6.2 Logical validity, at last
+(a) Having noted that there are arguments whose deductive validity depends on
+features of special-interest concepts such as those to do with family connections
+or geographical relations etc., we will now put them aside. Throughout this
+book, we will be concentrating on the kinds of valid arguments illustrated in our
+earlier examples – i.e. arguments whose load-bearing principles of inference can
+be laid out using only topic-neutral notions. Such arguments involve patterns of
+reasoning that can be used when talking about any subject matter at all. And
+these universally applicable patterns of reasoning are the special concern of logic
+as a discipline (yet another idea that goes back to Aristotle).
+45
+
+6 Logical validity
+(b) It is useful to have some terminology to mark off these core cases of valid
+arguments which rely on topic-neutral principles of inference. Acknowledging the
+traditional focus of logic, we will say:
+An inference step is logically valid if and only if it is deductively valid in
+virtue of the way that topic-neutral notions occur in the premisses and
+conclusion.
+We likewise say that some premisses logically entail a certain conclusion if
+the inference from the premisses to the conclusion is logically valid.
+Let a purely logical schema be one involving only schematic variables and topic-
+neutral vocabulary. (For convenience, we will allow limiting cases such as ‘A,
+so A’, which is a schema built just from variables. We will also allow limiting
+cases like ‘There is something; so there is not nothing’ which lacks variables and
+only features topic-neutral vocabulary; this can count as a purely logical schema
+whose only instance is itself.) Then we can equivalently say: a logically valid
+inference is an instance of a purely logical schema all of whose instances are
+necessarily truth-preserving.
+In this usage, the inferences in arguments A to F in this chapter, although
+deductively valid in our original sense, do not count as logically valid. Contrast
+our bold-labelled examples of valid arguments in earlier chapters; apart from one
+possible exception to which we return in a moment, those are logically valid.
+(c) How can we show that an unobviously valid inference is logically valid? By
+a suitable proof, of course – meaning a proof where the pattern of inference used
+at each step can be displayed using a purely logical schema. See for example
+our fully annotated proof labelled D0
+in §4.2: by inspection, this not only shows
+that the inference from the initial premisses to the final conclusion is deductively
+valid but also that it is, more specifically, logically valid.
+How can we demonstrate that an argument is not logically valid? If we can
+show that the argument is not deductively valid (by a counterexample, say),
+then that settles the question. But this point won’t help us assess an example
+like the Kermit argument which is deductively valid. However, in the case of
+that argument, we can note that the most structure we can expose with a purely
+logical schema is n is F, So n is G; and that is not a reliable pattern of inference!
+So the Kermit argument is indeed not logically valid. Similar reasoning can be
+used in many other cases.
+(d) Our wider concept of deductive validity as defined in §2.1 and our new nar-
+rower concept of logical validity are both standard, and the distinction between
+the two has a long history. For example, the medieval logician John Buridan
+similarly distinguishes between what he would call a consequence (a necessar-
+ily truth-preserving inference) and a formal consequence (meaning an inference
+which is necessarily truth-preserving just in virtue of its form – where he thinks
+of form narrowly, in terms of the distribution of logical words like ‘and’ and ‘or’,
+46
+
+Logical necessity
+‘some’ and ‘all’). Most logicians use logical consequence to mean what Buridan
+does by formal consequence.
+Note, however, that the labels attached to the wider and narrower concepts
+of validity by different writers vary. In particular, those writers who foreground
+just one of these two concepts will tend to call that one, whichever it is, simply
+‘validity’ (unqualified). So care is needed when comparing different textbook
+treatments.
+6.3 Logical necessity
+We say that an inference step is logically valid if and only if it is necessarily truth-
+preserving in virtue of how topic-neutral logical notions feature in its premisses
+and conclusion. Similarly, we will say:
+A proposition is a logically necessary truth (or more simply, is logically
+necessary) if and only if it is necessarily true in virtue of how topic-neutral
+notions feature in it.
+So compare Whatever is green is coloured with Whatever is both green and square
+is green. The first proposition is true of every possible situation, so is necessarily
+true in the sense of §2.1(d). But it is not logically necessary in our sense, for
+its truth depends on the internal connection between being green and being
+coloured. But the second proposition is an example of the schematic pattern
+‘Whatever is F and G is F’, any of whose instances has to be true just in virtue
+of the meanings of the topic-neutral logical notions ‘whatever’, ‘is’, and ‘and’.
+For that reason, the second proposition is said to be logically necessary.
+Generalizing, a logically necessary truth will be an instance of a type of propo-
+sition which can be specified by a purely logical schema using just schematic
+variables and topic-neutral vocabulary, where all of the instances of that schema
+are necessarily true.
+As noted back in §2.1, the notions of deductive validity and necessary truth
+are tied tightly together. Thus, the single-premiss inference A, so C is valid
+if and only if it is necessarily true that if A, then C. We should now remark
+that, exactly similarly, the notions of logical validity and logical necessity also
+fit tightly together: A, so C is logically valid if and only if it is logically necessary
+that if A, then C.
+6.4 The boundaries of logical validity?
+We can say, in a summary slogan, that an argument is logically valid just if it is
+valid in virtue of its topic-neutral form.
+But, on second thoughts, how secure is our grasp on the notion of topic-
+neutrality here? We started making a list of topic-neutral vocabulary like ‘all’
+and ‘some’, ‘and’ and ‘or’, etc.; but exactly how do we continue the list, and
+where do we stop?
+47
+
+6 Logical validity
+It in fact isn’t entirely obvious what is to count as suitably topic-neutral
+vocabulary (without going into details, there are various stories on the market,
+but no agreed one). Hence it is not obvious what counts as a purely logical,
+topic-neutral, schema in our sense. Hence it is not obvious either just what will
+count as a logically valid inference, valid in virtue of its form as captured by a
+purely logical schema.
+Here’s a case to think about. Take the argument
+G (1) Bill is taller than Chelsea,
+(2) Chelsea is taller than Hillary,
+So (3) Bill is taller than Hillary.
+This is valid, and our first attempt at exposing a relevant general pattern of
+inference here might be
+m is taller than n
+n is taller than o
+So: m is taller than o.
+And this isn’t a purely logical, topic-neutral, schema.
+But hold on! Can’t we expose some more abstract inferential structure here?
+– like this, perhaps:
+m is F-er than n
+n is F-er than o
+So: m is F-er than o.
+Here is F-er than is the comparative of F (in other words, it is equivalent to is
+more F than). And this pattern of valid inference using the comparative-forming
+construction arguably is topic-neutral and so purely logical.
+But hold on again! We in fact can only talk of one thing being more F than
+another thing, when F stands in for the kind of property that comes in degrees,
+as in tall, wise, heavy, dark, flat, etc. But we can’t take comparatives of other
+properties like even and prime (of numbers), dead (of people), valid (of argu-
+ments), and so on. So arguably the comparative construction is . . . -er than is
+not an entirely topic-neutral device after all: it depends on what we apply it to
+whether it makes sense.
+So is our last schema fully topic-neutral or not? We can’t pursue this issue
+further here; we will have to leave the question hanging, and so leave it unsettled
+whether G counts as logically valid. We will similarly leave it unsettled whether
+the deductively valid ‘Everyone loves a lover’ argument B in §4.1 also counts as
+logically valid (that will depend on how you think of the link between ‘is a lover’
+and ‘loves someone’).
+Fortunately, that’s no problem. We just don’t need to worry about the outer
+boundaries of the notion of logical validity: our concern will only be with some
+clear central cases. We will be considering various ways in which validity can
+depend on limited selections of quite uncontroversially topic-neutral vocabulary
+like ‘all’ and ‘some’, ‘and’ and ‘or’, etc. And these cases will be absolutely clear
+examples of logical validity. Likewise, we will be focussing on clear central cases
+48
+
+Definitions of validity as rational reconstructions
+of logical necessity. Much more on this in due course, starting in real earnest in
+Chapters 14 and 15.
+6.5 Definitions of validity as rational reconstructions
+How well does the definition of logical validity in §6.2(b) tally with our initial
+hunches about what counts as a completely watertight, absolutely compelling
+inference step that depends on topic-neutral logical notions?
+There are a number of potential issues here (apart from the question about
+what exactly counts as ‘topic-neutral’). Let’s focus on just one central issue. In
+fact, we could have raised this same issue about our earlier definition of the
+wider notion of deductive validity back in §2.1; but it would have been far too
+distracting to mention it there, right at the very beginning.
+To bring out the worry, consider the following argument:
+H Jack is married. Jack is not married. So the world will end tomorrow!
+Plainly, just in virtue of the role of ‘not’ here, there is no possible situation
+in which the premisses of this argument are true together (being married and
+being not married rule each other out). Hence there is no possible situation in
+which the premisses of this argument are true together and the conclusion is
+false. Hence, applying our definition, the inference step in H counts as logically
+valid (as is any inference of the form A, not-A, so C, for any propositions A and
+C). Which might well seem a very unwelcome verdict. How can we think of this
+inference as compelling, as ‘necessarily truth-preserving’?
+There are two possible lines of response. The first runs like this:
+Recall Aristotle’s appealing definition of a correct deduction as one whose
+conclusion “results of necessity” from the premisses. And surely the con-
+clusion of any compelling deduction should have something to do with the
+premisses: so how could some claim about the end of the world really fol-
+low from propositions about Jack’s marital status? Argument H commits a
+gross fallacy of irrelevance.
+Our definition of deductive validity in §2.1(a), and our derived defini-
+tion of the narrower notion of logical validity in §6.2(b), therefore both
+overshoot – they count too many inferences as logically cogent. So, the def-
+initions need to be revised: they need to be tightened up by introducing
+some kind of relevance-requirement in order to rule out such daft examples
+as the apocalyptic H counting as ‘valid’. Back to the drawing board!
+The trouble is that when we get back to the drawing board, we find it is very
+difficult to respect the hunch that H is not a cogent argument without offending
+against other, equally basic, intuitions (see §20.9). And this prompts a different
+response to that initially unwelcome implication of our definition of validity:
+Arguably, no crisp definition of deductive validity (or of the special case of
+logical validity) can be made to fit all our untutored hunches about what
+is and what isn’t an absolutely compelling inference. The aim of definitions
+49
+
+6 Logical validity
+of validity, then, is to give tidy ‘rational reconstructions’ of our everyday
+concepts which at least smoothly capture the uncontroversial core cases.
+The classical definitions of the notions of deductive and logical validity do
+this very neatly and naturally.
+True, we do get some odd results like the verdict on H. But this is a small
+price to pay when tidying up the notion of validity. After all, H’s premisses
+can never be true together; so we can’t ever use this type of officially valid
+inference step to establish the irrelevant conclusion as true (it is, as we might
+put it, only ‘vacuously’ truth-preserving because there can be no truth in
+the premisses together to preserve). Our definition therefore sanctions an
+entirely harmless extension of the intuitive idea of an absolutely compelling
+inference step. Similarly (we hope!) we can live with a few other initially
+odd-looking implications of our classical definitions.
+So which line shall we take? Shall we revise our definitions of deductive and
+logical validity, or swallow their initially unwelcome consequences?
+We will take the second line (and this is very much the majority response
+among modern logicians). Later we will define technical notions of validity like
+Chapter 15’s ‘tautological validity’; these definitions will similarly count argu-
+ments like H as valid. Again, we will take the majority line that it is worth
+paying this price to get otherwise neat and natural notions into play.
+It is important to emphasize that official definitions of logical notions are quite
+typically arrived at on the basis of cost-benefit assessments like this; we will meet
+other examples later. The best logical theory isn’t handed down, once and for
+all, on tablets of stone. We repeatedly have to balance, say, a certain natural
+simplicity or smoothness of theory over here against a corresponding artificiality
+over there. And the best choices for definitions, i.e. the best choices for rational
+reconstructions of informally messy ideas, can depend on our particular theoret-
+ical priorities in a given context.
+6.6 Summary
+Vocabulary like ‘all’ and ‘some’, ‘and’ and ‘or’, etc. (plus the likes of ‘is’ and
+‘are’), not about particular things or properties, but useful in discussing any
+topic, is said to be topic-neutral.
+A purely logical schema is one involving only schematic variables and topic-
+neutral vocabulary.
+A logically valid inference is an instance of a purely logical schema all of
+whose instances are necessarily truth-preserving.
+A logically necessary proposition is an instance of a purely logical schema
+all of whose instances are necessarily true.
+It isn’t altogether clear what counts as topic-neutral vocabulary, so it is not
+clear either where to draw the boundaries of logical validity.
+50
+
+Exercises 6
+Exercises 6
+(a) Which of the following arguments are deductively valid? Which are logically
+valid? (Defend your answers, as best you can.)
+(1) Only logicians are wise. Some philosophers are not logicians. All who love
+Aristotle are wise. Hence some of those who don’t love Aristotle are still
+philosophers.
+(2) The Battle of Hastings happened before the Battle of Waterloo. The Battle
+of Marathon happened before the Battle of Hastings. Hence the Battle of
+Marathon happened before the Battle of Waterloo.
+(3) Jane is no taller than Jill, Jill is no taller than Jo, Jo is no taller than Jane.
+So Jane, Jill, and Jo are the same height.
+(4) Jane is taller than Jill, Jill is taller than Jo, Jo is taller than Jane. So Jane,
+Jill, and Jo are the same height.
+(5) Someone loves Alex, but Alex loves no one. The person who loves Dr Jones,
+if anyone does, is Dr Jones. So Alex isn’t Dr Jones.
+(6) Whoever respects Socrates respects Plato too. All who respect Euclid respect
+Aristotle. No one who respects Plato respects Aristotle. Therefore Jo respects
+Euclid if she doesn’t respect Socrates.
+(7) Jill is a good logician only if she admires either Gödel or Gentzen. Jill admires
+Gödel only if she understands his incompleteness theorem. Whoever admires
+Gentzen must understand his proof of the consistency of arithmetic. No one
+can understand Gentzen’s proof of the consistency of arithmetic without also
+understanding Gödel’s incompleteness theorem. So if Jill is a good logician,
+then she understands Gödel’s incompleteness theorem.
+(8) All the Brontë sisters supported one another. The Brontë sisters were Anne,
+Charlotte, and Emily. Hence Anne, Charlotte, and Emily supported one an-
+other.
+(9) There are exactly two logicians at the party. There is just one literary theorist
+at the party. No logician is a literary theorist. Therefore, of the party-goers,
+there are exactly three who are either logicians or literary theorists.
+(10) There are no unicorns. Hence the set of unicorns is the empty set.
+(11) There is water in the cup. Hence there is liquid H2O in the cup.
+(12) Necessarily, water is H2O. Hence it is not possible that water isn’t H2O.
+(13) It is possible that it is cold. It is possible that it is rainy. Hence it is possible
+that it is cold and rainy.
+(14) This argument is valid. Hence this argument is invalid.
+(b) ‘We can treat an argument like “Jill is a mother; so, Jill is a parent” as having a
+suppressed premiss: in fact, the underlying argument here is the logically valid “Jill is
+a mother; all mothers are parents; so, Jill is a parent”. Similarly for the other examples
+given of arguments that are supposedly deductively valid but not logically valid; they
+are all enthymemes, logically valid arguments with suppressed premisses. The notion
+of a logically valid argument is all we need.’ Is that right?
+51
+
+7 Propositions and forms
+One last general topic before we get down to formal business. Propositions – the
+ingredients of arguments – are, we said, the sort of thing that can be true or
+false (as opposed to commands, questions, etc.). But what is their nature?
+7.1 Types vs tokens
+We begin with two sections introducing relevant distinctions. Firstly, we want
+the distinction between types and tokens. This is best introduced via a simple
+example.
+Suppose then that you and I take a piece of paper each, and boldly write
+‘Logic is fun!’ a few times in the centre. So we produce a number of different
+physical inscriptions – perhaps yours are rather large and in blue ink, mine are
+smaller and in black pencil. Now we key the same encouraging motto into our
+laptops, and print out the results: we get more physical inscriptions, first some
+formed from pixels on our screens and then some formed from printer ink.
+How many different sentences are there here? We can say: many, some in ink,
+some in pencil, some in pixels, etc. Equally, we can say: there is one sentence
+here, multiply instantiated. Evidently, we must distinguish the many different
+sentence-instances or sentence tokens – physically constituted in various ways, of
+different sizes, lasting for different lengths of time, etc. – from the one sentential
+form or sentence type which they are all instances of.
+We can of course similarly distinguish word tokens from word types, and
+distinguish book tokens – e.g. printed copies – from book types (compare the
+questions ‘How many books has J. K. Rowling sold?’ and ‘How many books has
+J. K. Rowling written?’).
+What makes a physical sentence a token of a particular type? And what
+exactly is the metaphysical status of types? Tough questions that we can’t answer
+here! But it is very widely agreed that we need some type/token distinction,
+however it is to be elaborated.
+7.2 Sense vs tone
+Next, we will say that the sense of a sentence – or at least the sense of a sentence
+apt for propositional use in stating a premiss or conclusion – is that aspect or
+52
+
+Are propositions sentences?
+ingredient of its meaning that is relevant to questions of truth or falsity. This
+use of ‘sense’ is due to the great nineteenth-century German logician Gottlob
+Frege (translating his ‘Sinn’).
+In other words, the sense of a sentence fixes the condition under which it is
+true. Distinguish this from the ‘colouring’ or ‘flavour’ or tone which the choice
+of different words might give a sentence.
+For example, if I refer to a particular woman as ‘Lizzie’ rather than ‘Elizabeth’,
+the familiar tone may reflect my closeness (or my lack of respect). Similarly, to
+adapt an example of Frege’s, whether I refer to her mount as a ‘horse’ or ‘steed’
+or ‘nag’ or ‘gee-gee’ may reflect how I regard the beast (or depend on whether
+I’m talking to a child). But these differences of tone need not affect the truth
+or falsity of ‘Elizabeth’s/Lizzie’s horse/steed/nag/gee-gee is black’ – the various
+permutations can have the same truth-relevant sense and be true in just the same
+worldly situations. Or at least, so goes a very natural story. And we don’t have to
+buy any particular theory about sense to acknowledge that we do need to make
+some such distinction between core factual meaning and its embellishments.
+Now, as far as logic is concerned, questions of colouring or tone aren’t going to
+matter – those aspects of the overall meaning of claims don’t affect their logical
+properties. What matters for validity is preservation of unvarnished truth. So it
+is the sense of interpreted sentences that we will care about.
+7.3 Are propositions sentences?
+Return, then, to the question we posed at the beginning of the chapter. What
+is a proposition? Here is one initially appealing view:
+Propositions – potential premisses and conclusions and the bearers of truth
+and falsity – are declarative sentences (i.e. sentences like ‘Jack kicks the ball’
+as opposed to interrogatives like ‘Does Jack kick the ball?’ or imperatives
+like ‘Jack, kick the ball!’).
+But having made the type/token distinction, how are we now to gloss this seem-
+ingly straightforward suggestion?
+(a) Harry and Hermione are taking a logic course. As they read the first chapter
+of their respective copies of this book, they meet different tokens of the types
+All philosophers are eccentric. Jack is a philosopher. So Jack is eccentric.
+But it seems very odd to say that Harry and Hermione are thereby tangling with
+different arguments. It is surely the very same argument, with the same premisses
+and conclusion, which they both encounter and both get to think about.
+Generalizing, we surely want to say that the same argument can appear in the
+many different printed copies of this book, and in the e-copies too. So it seems
+that we naturally think of arguments as types which can have many instances,
+rather than as tokens. And what goes for arguments then goes for the constituent
+propositions which are their premisses and conclusions.
+53
+
+7 Propositions and forms
+Hence, the view that propositions are declarative sentences seems to be more
+naturally glossed as claiming that propositions are sentence types.
+(b) But, even with that clarification, a naive identification of propositions with
+declarative sentences won’t do as it stands. Here are some problems:
+(1) Don’t some grammatically acceptable declarative sentences lack sense?
+Take, for example, ‘Purple prime numbers sleep furiously’ (it is ar-
+guably just nonsense to talk of numbers as either coloured or sleeping,
+and also nonsense to talk of sleeping furiously). And it seems wrong to
+say that a senseless sentence can be an ingredient of a real argument,
+i.e. can be a contentful proposition.
+(2) Other grammatical sentences have too many senses. Take, for example,
+‘Visiting relatives can be boring’. This sentence can say two different
+things, one of which may be true and the other false: so, same sentence,
+different truth-evaluable messages conveyed, hence – it seems natural to
+say – different possible ingredients of arguments, different propositions.
+(3) The converse situation to (2): different sentences can surely express the
+same premisses/conclusions. Adopting an example of Frege’s, consider
+the arguments ‘The Greeks defeated the Persians at Plataea. So the
+Persians were defeated at least once’ and ‘The Persians were defeated
+by the Greeks at Plataea. So the Persians were defeated at least once.’
+Aren’t these the same argument, with the active and passive versions
+of the premiss just stylistic variants expressing the same thought? Or
+take the arguments ‘Jack is both tall and slim. So, Jack is tall’ and
+‘Jack is tall and is slim. So, he is tall.’ These strictly speaking involve
+distinct pairs of sentences; yet again it seems odd to say that the minor
+stylistic variation gives us different arguments.
+(4) We may use a sentence like ‘He is tall’ in framing an argument, as we’ve
+just done. But this sort of sentence has – as it were – an incomplete
+sense, i.e. it won’t by itself express a determinate proposition which
+can be a premiss or conclusion. We need context to fix who is being
+referred to.
+In sum, the same declarative sentences can be used to express different argu-
+ments, and different sentences can be used to express the same arguments. And
+context can matter. So we can’t simply identify propositions, the ingredients of
+arguments, with declarative sentences.
+Still, we can perhaps work around these initial difficulties for the sentential
+view of propositions by adding some qualifications (see §7.5). But there is a more
+radical problem which we have saved for last. In (3) we suggested that sentences
+which are stylistic variations of each other can express the same premiss or
+conclusion. But can’t sentences that are entirely different also count as expressing
+the same proposition?
+(5) Surely the very same argument can be discussed by Aristotle, by med-
+ieval logicians, and then by Frege. And the very same argument can
+54
+
+Are propositions truth-relevant contents?
+now appear both in this book and in its Italian translation, with the
+same premisses and conclusions again expressed by entirely different
+sentences. So what makes this the same argument all along, it now can
+seem natural to claim, has to be what is said rather than how it is
+said – i.e. must be the messages expressed, whether in Greek, Latin,
+German, English, or Italian.
+7.4 Are propositions truth-relevant contents?
+Considerations like those we have just been discussing seem, then, to push us
+towards a second view, along the following lines:
+Propositions, potential premisses and conclusions and the bearers of truth
+and falsity, are not declarative sentences but rather the messages that
+declarative sentences can be used, in context, to express.
+Some would talk of ‘thoughts’ rather than ‘messages’ as what are expressed by
+declarative sentences – meaning possible thought-contents as opposed to acts of
+thinking. And some talk just of ‘contents’. So the idea is that a proposition is
+something language-independent, a content that can be shared by sentences in
+different languages which have the same sense.
+(An annoying terminological aside. We have from the outset been using the
+word ‘proposition’ in a non-committal, theory-neutral, way – leaving it as an
+open question what propositions are. Confusingly, many philosophers instead use
+‘proposition’ quite specifically to refer to these putative truth-relevant thought-
+contents that can be expressed by sentences in various languages. Though just
+to complicate things further, many medieval logicians and those modern writers
+most influenced by them use ‘proposition’ in exactly the opposite way, specifically
+to refer to declarative sentences themselves. Sorry about that! – you just have
+to be alert when reading other authors.)
+Whatever the terminology, however, the trouble with our second view about
+the bearers of truth and falsity is that it tells us what premisses and conclu-
+sions are not – they aren’t sentences – but their positive nature is now quite
+mysterious. In fact it is entirely unclear what kind of theory to offer about mes-
+sages or contents when thought of as language-independent. We can’t stop to
+review a hundred years of arguments about this: let’s just say that no particular
+attempt to give a theory of propositions-as-contents has ever commanded very
+wide support.
+7.5 Why we can be indecisive
+(a) So maybe we should after all try to rescue the less puzzling first view –
+propositions are sentences – by fine-tuning it. Consider, then, the revised sug-
+gestion that propositions are fully interpreted declarative sentences – i.e. they
+are disambiguated sentences parsed as having one determinate sense, with con-
+text supplying the references of pronouns etc. Then we may equate ‘Jack is tall’
+55
+
+7 Propositions and forms
+and ‘he is tall’ when the pronoun refers to Jack; and we can perhaps also allow
+minor grammatical massaging, e.g. equating active and passive versions of the
+same sentence. In this way, we might hope to deal with difficulties (1) to (4). On
+the other hand, we can and should perhaps just bite the bullet, and respond to
+(5) by insisting that the premisses and conclusions of an argument in this book
+and the corresponding premisses and conclusions in its Italian translation are
+not strictly speaking the same after all, because the sentences are quite different
+– rather, there will be two distinct arguments which are more or less smooth
+translations of each other.
+How, though, are we to nail down some version of this revised suggestion,
+based on the idea that propositions are fully interpreted sentences (allowing for
+minor grammatical variations)?
+(b) We will have to leave that question hanging. Having flagged up two different
+ways of thinking about propositions – as sentences and as contents – we aren’t
+going to develop either approach any further, let alone decide between them.
+Now, sitting on the fence about the nature of ordinary propositions, i.e. about
+the nature of premisses and conclusions in everyday arguments, may sound ir-
+responsible; how can we possibly leave unresolved such a very basic question as
+what are arguments made of? For our purposes in this book, however, it turns
+out that we happily won’t need to adjudicate this tricky issue in ‘philosophical
+logic’. Why so? Because – spoiler alert! – our key technique for assessing everyday
+arguments will involve (a) rendering them into artificial formalized languages,
+and then concentrating our logical efforts on (b) assessing arguments once tidily
+formalized. Stage (a) won’t require us to say that the formal versions are the very
+same arguments, just that they are close-enough translations. And crucially, the
+sentences of our artificial formalized languages explored at stage (b) will by de-
+sign be free of ambiguities and context dependence – they will come already fully
+interpreted, stipulated to have a determinate sense. This means that formalized
+sentence types and the messages they convey will be neatly aligned, and for our
+purposes we needn’t fuss too much about distinguishing them.
+Hence, in sum, it will do our project no harm to take arguments framed in
+formalized languages to be simply made up of formal sentences.
+7.6 Forms of inference again
+(a) We have just asked how we should think of the premisses and conclusions
+of everyday arguments: are they sentences or are they the messages expressed
+by sentences (i.e. thought-contents)? We can now raise a related issue: when we
+talk about forms of inference in everyday arguments, are we referring to patterns
+to be found at the surface level of the sentences used to state the argument, or
+should we primarily be thinking of patterns at the level of messages expressed
+(whatever exactly that means)?
+In fact, we have been cheerfully casual about this. On the one hand, we have
+discussed patterns of inference to be found in arguments couched in English by
+56
+
+Forms of inference again
+using schemas in which we are to systematically substitute English expressions
+for the schematic variables – allowing for some grammatical tidying. Which
+chimes with the policy of thinking of the ingredients of arguments as sentences,
+and with thinking of patterns of inference as patterns to be found on the surface,
+at sentence level.
+On the other hand, when we laboriously stated in words the principles un-
+derlying our first couple of examples of reliable inference schemas (in §1.5 and
+§3.1), we found ourselves talking about what premisses and conclusions say, and
+this looks to be at the level of messages expressed. It is very natural to slide
+into this way of speaking. After all, weren’t the great dead logicians – who were
+considering arguments couched in entirely different sentences from (say) Greek,
+Latin, or German – in some sense discussing the very same forms of inference
+that occur in our arguments couched in English?
+(b) Leaving aside arguments in other languages, the issue already arises within
+a single language. Take for example the argument
+All dogs have four legs. Fido is a dog. Fido has four legs.
+And now consider the variants with the alternative first premisses ‘Every dog
+has four legs’, ‘Any dog has four legs’, and ‘Each dog has four legs’.
+Thinking at the level of sentences, these four arguments exemplify different
+forms of inference, because they involve the distinct logical words ‘all’, ‘every’,
+‘any’, and ‘each’. However we might well be inclined to suppose that the dif-
+ferences in these cases are only superficial and that the underlying inferential
+structure is in some sense really the same. The respective first premisses of
+these arguments are just stylistically different ways of expressing the very same
+thought-content; and then the rest of the arguments are the same. It is tempt-
+ing, then, to suppose that although these various versions may differ in surface
+sentential form, they in some way share the same underlying ‘logical form’ –
+so, thinking at the level of the messages expressed by the various sentences, the
+inferences are all instances of a single form.
+We might even recruit the familiar schema ‘All F are G, n is F, so n is G’ to
+represent this supposed underlying shared form. And in fact schemas are very
+often used in this way in philosophical writing, i.e. they are treated as fitting
+the surface form of arguments only quite loosely.
+(c) So which should it be, when thinking about the forms of inference in
+everyday arguments? Should we be looking for patterns at sentence level, or
+for underlying patterns in the messages expressed?
+As we have seen, the second line can be tempting. But do we really understand
+what it comes to – for what kind of theory of the nature of messages would be
+needed for it to make sense? As we have already noted, there is no widely agreed
+account of propositions-as-messages that we can appeal to for help.
+Fortunately, at an introductory level, it doesn’t matter much whether we say
+that Aristotle was discussing the very same forms of argument as we might use,
+or whether we instead say that he was considering the Greek equivalents of our
+57
+
+7 Propositions and forms
+forms of argument. And much more importantly – another spoiler alert! – when
+we start to consider arguments regimented into formalized languages, things
+become very clean and simple. As we said, formal arguments can be thought of
+as made up of formal sentences; and then the inferential forms of such arguments
+can be understood quite unproblematically as formal patterns at the sentential
+level. More about this soon.
+7.7 Summary
+There are two main types of view on the nature of the propositions in
+ordinary arguments: they are sentences (perhaps fully interpreted sentence-
+types) or alternatively they are the messages or thought-contents that sen-
+tences can be used to express.
+We need not adjudicate: our focus from now on will be on propositions
+in formalized arguments, and these can unproblematically be treated as
+sentences.
+Likewise, there are differing views about what forms or patterns of inference
+are patterns in – sentences or messages? Again we do not need to adjudicate:
+our focus from now on will be on forms of inference in formalized arguments,
+and these can unproblematically be treated as patterns in the surface form
+of formal sentences.
+Exercises 7
+Consider the following exchange:
+Jack: Mary took her picnic to the bank.
+Jill: Mary took her picnic to the bank.
+And assume that context makes it clear that Jack means bank in the sense of the river
+side, and Jill means bank in the sense of a financial institution.
+In this particular exchange, then, we have instances of one sentence type (as iden-
+tified by its surface form). These instances have two different senses (different truth-
+relevant literal meanings). And these instances are used to express two different mes-
+sages or thoughts (or propositions, in one sense of that overused word).
+There are potentially eight different kinds of exchanges between Jack and Jill with
+one utterance each as in our example; they can involve instances of one or two different
+sentence types, having one or two different senses (literal meanings), expressing one or
+two different messages or thoughts or propositions.
+Give an example of each combination which is in fact possible.
+58
+
+Interlude: From informal to formal logic
+(a) What have we done so far? In bare headlines,
+We have explored, at least in an introductory way, the (classical) notion
+of a valid inference step, and the corresponding notions of a deductively
+valid/sound (one-step) argument.
+We have seen how to distinguish deductive validity from other virtues that
+an argument might have (like being a highly reliable inductive argument).
+We have noted how different arguments can share the same form of inference.
+And we have seen how to exploit this fact in using the counterexample
+method for demonstrating invalidity.
+We have seen some simple examples of direct multi-step proofs, where we
+show that a conclusion really can be validly inferred from certain premisses
+by filling in the gap between premisses and conclusion with evidently valid
+intermediate inference steps. We in addition briefly looked at one kind of
+indirect method of proof, reductio ad absurdum.
+We have also met the narrower notion of logical validity – where an inference
+step is valid in this narrower sense if it is deductively valid in virtue of the
+way that topic-neutral notions feature in the premisses and conclusion.
+Along the way, we have had to quietly skate past a number of issues, leaving more
+needing to be said. But hopefully you will have gained at least a rough-and-ready
+preliminary understanding of some key logical concepts. And you need such an
+understanding if you are to see the point of the more formal investigations which
+follow.
+(b) So what next? One good option would be to spend more time on techniques
+for teasing out the arguments involved in passages of extended prose argumenta-
+tion, to develop further methods of informal argument analysis, explore how to
+reason with a range of key logical notions like ‘if’ and ‘all’, and then catalogue a
+variety of common ways in which everyday arguments can go wrong. This kind of
+study in informal logic (as it is often called) can be a highly profitable exercise.
+But our focus in this book – as its title suggests! – will be rather different.
+Instead of going for breadth of coverage, we aim for depth; we will develop sys-
+tematic and rigorous treatments for some highly important but limited classes
+of arguments. Moreover – and this is a crucial move – the arguments we focus on
+59
+
+Interlude
+will be formalized arguments, framed in purpose-designed formalized languages.
+These formalized languages will be written in special symbols, but that is really
+just a convenience. The essential thing is that these artificial languages are gov-
+erned by simple grammatical rules which fix which expressions are sentences
+and which aren’t, and by simple semantic rules which fix sharp and unambigu-
+ous truth-conditions for those expressions which are sentences. This way we
+don’t have to tangle with all the complexities of ordinary language. Rather, we
+can evaluate arguments after they have been rendered into a tidier shape, by
+translation into suitable formalized languages. More on this key policy decision
+very soon.
+(c) The resulting first-order quantification theory – the main branch of formal
+logic which we will eventually be introducing – is (as we said in the Preface)
+one of the great intellectual achievements of formally-minded philosophers and
+of philosophically-minded mathematicians. It is beautiful in itself, and it opens
+the door onto a very rich and fascinating field. (In this introductory book, there
+will only be very occasional glimpses further through that door; but we will at
+least get to the threshold.)
+Quantification theory explores the logic of arguments involving quantifiers
+(expressions of generality like ‘all’, ‘some’, and ‘none’ etc.) and explains how these
+expressions interact with the so-called propositional or sentential connectives
+(‘and’, ‘or’, ‘if’, ‘not’). It gives us a framework in which most, perhaps all, of the
+deductive reasoning needed in science and mathematics can be conducted. We
+will take things slowly, however. Before turning to the full theory, we are going
+to be spending a lot of time on the limited fragment of this logical system which
+deals just with the connectives: this is propositional logic.
+Why so much effort exploring propositional logic? Because this makes for a
+relatively painless introduction to our subject, by allowing us to meet a whole
+range of basic ideas and strategies of formal logic in a very accessible context.
+This will very considerably ease the path into full quantification theory.
+Let’s get straight to work!
+60
+
+8 Three connectives
+We start our more formal work by looking at length at a very restricted class
+of arguments, namely those whose relevant logical structure turns simply on the
+presence in premisses and/or conclusions of ‘and’, ‘or’, and ‘not’ (used as so-
+called sentential or propositional connectives). We begin by explaining the great
+advantage of working in artificial formalized languages, even when exploring the
+logic of arguments relying on just these three sentential connectives.
+8.1 Two simple arguments
+We met the following trivially valid argument in the first chapter:
+A (1) Either Jill is in the library or she is in the coffee bar.
+(2) Jill isn’t in the library.
+So (3) Jill is in the coffee bar.
+We can represent this as having the form
+Either A or B
+Not-A
+So: B.
+Here, the symbols ‘A’, ‘B’ stand in for suitable sentences, and – as we have
+already informally done in e.g. §2.1(d) and §4.5(c) – we are using ‘not-A’ to
+indicate a sentence that expresses the denial of what ‘A’ says (so is true just
+when A is false). Evidently, any inference of this form will be valid.
+Here is another valid argument:
+B (1) It’s not the case that Jack played lots of football and also did
+well in his exams.
+(2) Jack played lots of football.
+So (3) Jack did not do well in his exams.
+This also instantiates a reliable pattern of inference, which we might represent:
+Not-(A and B)
+A
+So: Not-B.
+Any inference of the same type will again be valid, this time just in virtue of the
+meaning of ‘and’ and the way denial works.
+61
+
+8 Three connectives
+Why did we use brackets in representing the structure of B’s first premiss?
+Because we plainly need to distinguish between a claim of the form
+Not-(A and B)
+which denies that A and B both hold together, and a claim of the form
+(Not-A) and B
+which denies A, but then adds that B does hold. Suppose we put
+A: The President will order an invasion.
+B: There will be devastation.
+Then the first schema yields the hopeful thought that we won’t get an inva-
+sion with devastation; while the second schema yields the depressing claim that
+although the President will not order an invasion, there will still be devastation.
+Arguments A and B are trite, but do illustrate a couple of types of inference
+whose validity depends on the distribution in the premisses and conclusion of
+‘and’, ‘or’, and ‘not’. Our task is to explore such arguments more systematically.
+8.2 ‘And’
+(a) How does ‘and’ work in ordinary language? Note first that it can be used
+to conjoin a pair of matched expressions belonging to almost any grammatical
+category – as in ‘Jack is fit and tanned’, ‘Jill won quickly and easily’, ‘Jack
+and Jill married’, or ‘Jo smoked and coughed’, where ‘and’ conjoins pairs of
+adjectives, adverbs, proper names, and verbs. But leave aside all those uses, and
+consider only the cases where ‘and’ operates at sentence level, i.e. it acts as a
+sentential connective and joins two whole sentences to form a new one.
+For example, take the sentences ‘Lyon is in France’ and ‘Turin is in Italy’; we
+can conjoin them to get ‘Lyon is in France and Turin is in Italy’. This resulting
+compound sentence is then true (or, if you prefer, expresses a truth) exactly
+when both of the constituent sentences are true, and it is false otherwise.
+Let’s use ‘’ to stand in for some expression which works as a binary connective
+(i.e. one that connects two sentences to form another). Then we will say:
+A  B is a conjunction of A and B just if A  B is true when both of A and
+B are true, and is false when at least one of A and B is false.
+(b) In our sample sentence ‘Lyon is in France and Turin is in Italy’, the con-
+nective ‘and’ serves to form a conjunction in this sense. But English has other
+ways too of forming conjunctions. For note that ‘Lyon is in France but Turin is
+in Italy’ is also true just when Lyon is in France and Turin is in Italy. And more
+generally, pairs of claims of the form A but B and A and B do not differ in what
+it takes for them to be true. Rather, in the Fregean terms of §7.2, the sentences
+differ in colour or tone, not sense – the contrast between ‘but’ and the colourless
+‘and’ is (very roughly) that A but B is typically used when the speaker takes it
+that there is some kind of contrast between the truth or the current relevance
+of A and of B.
+62
+
+‘Or’
+So we can use ‘but’ to form conjunctions. And for other ways of forming
+conjunctions consider, for example, ‘Lyon is in France, though Turin is in Italy’,
+‘Paris is in France; moreover Lyon is in France too’.
+(c) You might wonder: doesn’t A and B often express more than simply the
+joint truth of A and B? For example, compare
+(1) Eve became pregnant and she married Adam.
+(2) Eve married Adam and she became pregnant.
+Using one of these sentences rather than the other would normally be taken as
+conveying a message about the temporal order of events. So does this show that
+‘and’ in English sometimes signifies temporal succession as well as the truth of
+the conjoined sentences? Does ‘and’ sometimes mean the same as ‘and then’?
+It has often been claimed so. But compare the two mini-stories
+(10
+) Eve became pregnant. She married Adam.
+(20
+) Eve married Adam. She became pregnant.
+The divergent implications of temporal succession surely still remain, because of
+our default narrative practice of telling a story in the order in which the events
+happened. Since the implications of temporal order remain even without the use
+of ‘and’, there is no compelling need to treat temporal succession as one possible
+meaning built into the connective. Perhaps even in (1) and (2) the role of ‘and’
+itself is still just to form a bare conjunction.
+However, we can’t expand here on the sort of issues we have just touched
+on. So let’s be conciliatory. Let’s agree that there is at least a prima facie issue
+about whether ‘and’, when used as a sentential connective in ordinary language,
+sometimes forms more than a bare conjunction. When we turn to considering
+arguments involving ‘and’, we will therefore want to make it absolutely clear
+how the connective is being used.
+8.3 ‘Or’
+(a) Like ‘and’, we can use ‘or’ to combine a pair of matched expressions be-
+longing to almost any grammatical category – as in ‘Jack is walking or cycling’,
+‘Jack or Jill went up the hill’, etc. However, let’s just consider the cases where
+‘or’ (with or without ‘either’) is used as a binary operator at sentence level, i.e.
+is used as a sentential connective to disjoin two whole sentences.
+Here is Jack who has failed his logic test. I say ‘Jack didn’t work or he isn’t
+any good at abstract thought’. This is true if Jack didn’t work, and also true if
+Jack is not good at abstract thought. But I don’t mean to rule out that he is
+both a slacker and hopelessly illogical. The ‘or’ here is inclusive.
+Using ‘◦’ to stand in for another binary connective, let’s say
+A ◦ B is an (inclusive) disjunction of A and B just if A ◦ B is true when at
+least one of A and B is true, and is false when both of A and B are false.
+63
+
+8 Three connectives
+‘Or’ in English often serves to form an inclusive disjunction in this sense. Another
+example: ‘We are now bound to win the cup. Surely we will beat the Lions or
+we will beat the Tigers’ – again, note that I don’t rule out our beating both.
+(b) You might wonder: isn’t it part of the meaning of A or B to signal that
+the speaker doesn’t definitely know that A is true or know that B is true?
+But why so? Of course, unless there is a special context (like giving a child
+a hint in a game), it would be oddly uncooperative of me to assert the bare
+disjunction A or B when I know perfectly well e.g. that A is in fact true. So for
+that reason, if I merely assert A or B, you will normally expect me not to know
+which. However, there is no linguistic oddity in saying ‘A or B – I know which,
+but I’m not telling you!’.
+(c) The main complication about the use of ‘or’ is that it seems, at least at first
+sight, that claims of the type A or B can in fact have two different meanings.
+Often, ‘or’ forms a disjunction in the inclusive sense we defined above (meaning
+A or B or both). But can’t it equally well form an exclusive disjunction (meaning
+A or B but not both)? For a possible example of an exclusive disjunction, consider
+(1) A peace treaty will be signed this week or the war will drag on a year.
+The thesis that ‘or’ is ambiguous between inclusive and exclusive senses used
+to be popular. But maybe it is wrong (many linguists would say so); it could be
+that ‘or’ in fact has a single, inclusive, literal meaning, with any implication of
+exclusiveness in a particular case being due to extraneous clues of one sort or
+another. For note that implications of exclusiveness can usually be coherently
+cancelled. Thus, without any sense of linguistic oddity, we can surely say
+(2) A peace treaty will be signed this week or the war will drag on a year;
+indeed – given the fragility of the peace process – maybe both.
+This would be unhappy if the initial disjunction in (2) were genuinely exclusive,
+ruling out the ‘both’ case (as we’d then be saying ‘not both; maybe both’). So
+it seems that the ‘or’ in (2) can’t be exclusive. But it seems odd to say that this
+‘or’ changes its literal meaning if we now drop the last part of (2) and revert
+to (1). Arguably, then, the presumption of exclusiveness for the original claim
+(1) comes not from a special exclusive sense of ‘or’ but from our background
+knowledge that peace treaties and wars don’t usually go together.
+But that’s contentious and there is more to be said. And there are other
+sorts of example to consider. So this is another area of debate we can’t pursue
+any further. Being conciliatory again, we can at least agree that when we turn
+to considering the logic of arguments involving ‘or’ we will want to make it
+absolutely clear whether inclusive or exclusive disjunctions are in play.
+8.4 ‘Not’
+(a) To deny a claim A outright is equivalent to asserting some strict negation
+of A (meaning a sentence which is true when A is false and false when A is true).
+64
+
+Scope
+Earlier, we represented a negation of A very informally by ‘not-A’.
+English has various ways of forming negations. For the simplest kind of case,
+consider ‘Jo is married’ vs ‘Jo is not married’, ‘Jack smokes’ vs ‘Jack does not
+smoke’, ‘Jill went to the party’ vs ‘Jill did not go to the party’. In these examples,
+we negate a sentence by simply inserting a ‘not’ and then making any needed
+grammatical changes.
+By contrast, inserting a ‘not’ into the truth ‘Some students are good logicians’
+at the only grammatically permissible place gives us another truth, namely ‘Some
+students are not good logicians’; hence inserting ‘not’ doesn’t always produce the
+negation of a sentence. Instead, we can negate ‘Some students are good logicians’
+by changing ‘Some’ to ‘No’. Similarly, we can negate ‘Alexander sometimes lost
+a battle’ by changing ‘sometimes’ to ‘never’. Again, we can negate an inclusive
+disjunction of the form A or B by the corresponding Neither A nor B.
+As well as these brisk but varied ways of forming negations, English has a
+more cumbersome but more uniform way of forming negations – namely, we can
+prefix ‘It is not the case that’ (or equivalently, ‘It is not true that’). Thus we
+can negate ‘Some students are good logicians’ by saying ‘It is not the case that
+some students are good logicians’. We can negate ‘Alexander sometimes lost a
+battle’ by saying ‘It is not the case that Alexander sometimes lost a battle’. And
+we can negate A or B by asserting It is not the case that A or B, so long as it
+is clear that the negation-prefix applies to the whole of what follows it (a point
+we will return to in just a moment).
+(b) Let’s focus on the uniform construction. Now using ‘.’ to stand in for some
+expression which is prefixed to a single sentence, we will say
+.A is a negation of A just if .A is true when A is false, and is false when A
+is true.
+As we will see, although a prefixed negation operator doesn’t connect different
+sentences, there are enough other similarities with the behaviour of conjunction
+and disjunction signs to encourage us to treat them all together. It is there-
+fore entirely standard to count a negation operator as an honorary sentential
+‘connective’, a one-place or unary one.
+8.5 Scope
+(a) A prefixed ‘It is not the case that’ typically works as a negation in the sense
+just defined. But not always. Consider, for example, the following pairs:
+(1) Jack loves Jill, or Jill is much mistaken about Jack’s feelings.
+(10
+) It is not the case that Jack loves Jill, or Jill is much mistaken about
+Jack’s feelings.
+(2) Jack loves Jill and it is not the case that Jill loves Jack.
+(20
+) It is not the case that Jack loves Jill and it is not the case that Jill
+loves Jack.
+65
+
+8 Three connectives
+Here, (10
+) results from prefixing ‘It is not the case that’ to (1). But on the
+natural way of reading (10
+), only the clause ‘Jack loves Jill’ is governed by – or is
+in the scope of – the initial negation. Which means that both (1) and the natural
+reading of (10
+) are true if Jill is much mistaken. Hence (10
+) isn’t unambiguously
+a negation of (1).
+We can make this clear by helping ourselves to brackets again, and using
+‘Not’ as a negation prefix. Then if (1) is represented by A or B, then (10
+) is
+naturally read as having the form (Not-A) or B. But a negation of (1) needs to
+be equivalent to Not-(A or B).
+Similarly (20
+) results from prefixing ‘It is not the case that’ to (2). But on the
+natural reading of (20
+), again only the clause ‘Jack loves Jill’ is in the scope of the
+initial negation. Which means that both (2) and (20
+) are false if Jill loves Jack.
+Hence again one isn’t a negation of the other. In symbols, if (2) is represented by
+A and Not-B then (20
+) is naturally read as having the form Not-A and Not-B.
+But a negation of (2) needs to be equivalent to Not-(A and Not-B).
+So, to form an unambiguous negation of some sentence in English it may not
+be enough simply to prefix it with ‘It is not the case that’; we may also need to
+indicate somehow the intended scope of the prefix.
+(b) The implicit rules about how much of a sentence an ordinary-language
+logical operator applies to are complicated, and don’t settle a unique reading for
+every sentence. They permit ambiguities to arise. Consider
+(3) Either Jack took Jill to the party or he took Jo and he had some fun.
+No individual word in this sentence is ambiguous, we may suppose. But there are
+still two possible messages here, because we can construe the sentence as being
+put together in two different ways. Does this say that either Jack went to the
+party with Jill or else Jack had fun going to the party with Jo? Or does it say,
+differently, that he took Jill or Jo to the party and either way enjoyed himself?
+There is an ambiguity in how to group together the clauses in (3) – and we
+can think of this as a scope ambiguity. For what is the scope of the ‘and’? Does
+the connective just conjoin ‘he took Jo’ with ‘he had some fun’? Or is its scope
+wider, so that the whole of ‘either Jack took Jill to the party or he took Jo’ is
+being conjoined with ‘he had some fun’? In speech, intonation and little pauses
+can tell us what is intended. In writing, adding punctuation will help, as in:
+(4) Either Jack took Jill to the party, or he took Jo and he had some fun.
+(5) Either Jack took Jill to the party or he took Jo, and he had some fun.
+When it comes to considering sentences with multiple connectives in logical
+contexts, we evidently need some device to block scope ambiguities.
+8.6 Formalization
+To sum up so far: even when considering only their uses as sentential connec-
+tives, we find that natural-language ‘and’, ‘or’ and ‘not’ behave in quite com-
+plex ways. There are similar intricate complexities in the use of other logically
+66
+
+The design brief for PL languages
+salient constructions. Treating the logic of arguments couched in ordinary Eng-
+lish therefore really requires taking on two tasks simultaneously; we need both
+to negotiate the many vagaries of English and to deal with the logical relations
+of the premisses and conclusions once we have correctly construed them.
+How are we going to handle this dual task? Let’s divide and rule, and separate
+the two tasks as far as possible. We will sidestep the complexities of natural
+language by reformulating the arguments we want to discuss; we will render
+them into more austere and regimented formalized languages, languages which
+are designed from the start to be very well-behaved, entirely clear and quite free
+of ambiguities and shifting meanings – at least as far as their logical apparatus
+is concerned. And then we can much more easily assess the resulting formalized
+arguments. Applied to the present case, where just the sentential connectives
+are in focus, this means:
+We will assess an argument involving the English ‘and’, ‘or’, and ‘not’ as
+sentential connectives by a two-step process:
+(1) We render the given vernacular argument into a well-behaved ar-
+tificial language with tidied-up versions of those three connectives.
+(2) We then investigate the validity or otherwise of the now tidily
+formalized version.
+The first step may raise more or less tricky issues of interpretation, as we try
+to reformulate the English propositions, imposing the logical straightjacket of a
+sharply defined formalism. But most of our logical attention will then be on the
+second step. For even given the premisses and conclusion now rendered into a
+sufficiently perspicuous and unambiguous formalized language, the central ques-
+tion still remains: is the resulting argument deductively valid?
+The divide-and-rule strategy has its roots as far back as Aristotle, whose log-
+ical works are the logician’s Old Testament. But the strategy really came of age
+in the nineteenth century with Frege’s New Testament. In his Begriffsschrift
+(1879), Frege presented a ‘concept-script’ designed for the perspicuous represen-
+tation of a rich class of propositions. His own notational choices didn’t win much
+favour; but the idea of using a formalized language to regiment arguments into a
+more manageable shape quickly became central to the whole project of modern
+formal logic.
+In the rest of this book, we are going to follow the divide-and-rule strategy.
+The justification of this approach is its richly abundant fruitfulness, though that
+can only become fully clear as we go along.
+8.7 The design brief for PL languages
+For our immediate purposes, then, we want to design a formalized language – or
+rather, a whole family of languages – for regimenting arguments involving our
+three sentential connectives as their relevant logical apparatus. We will call such
+a language a PL language – with the label meant to suggest ‘propositional logic’.
+67
+
+8 Three connectives
+We can usefully carve up the design brief for a PL language into three parts.
+But first, a new convention which we will say more about in Chapter 11:
+When we want to generalize about sentences of artificial languages such as
+PL languages by the use of symbols in schemas, instead of again using italic
+letters like ‘A’, ‘B’, ‘C’, we will now use Greek letters like ‘α’, ‘β’, ‘γ’.
+(a) We start, then, by giving our languages symbols for ‘and’ and ‘or’ as sen-
+tential connectives, and a symbol for sentence-negation. So:
+We give a PL language a connective ‘∧’ (some use ‘&’) which is stipulated
+to invariably form a bare conjunction, no more and no less: i.e. in all cases,
+for all sentences α, β of the language, the sentence (α ∧ β) is true when α
+and β are both true, and is false when one or both of α and β are false.
+We add a connective ‘∨’ which is stipulated to invariably form an (inclusive)
+disjunction, no more and no less. So the sentence (α ∨ β) is true when one
+or both of α and β are true, and is false when α and β are both false.
+Finally we add a prefixed ‘¬’ (some use ‘∼’) which is stipulated to work as
+‘It is not the case that’ usually works. So the sentence ¬α forms a negation
+of α, and is true just when the sentence α is false, and false when α is true.
+(The inclusive disjunction sign ‘∨’ is supposed to be suggestive of the initial ‘v’ of
+‘vel’, the Latin for ‘or’. Later, we will see how to deal with exclusive disjunction.)
+By all means, pronounce ‘∧’, ‘∨’, and ‘¬’ as and, or, and not. But these new
+symbols shouldn’t be thought of as mere equivalents of their ordinary-language
+counterparts. For true equivalents would simply inherit the complexities of their
+originals! The PL connectives are better thought of as cleaned-up replacements
+for the vernacular connectives.
+(b) We next need to avoid any structural scope ambiguities of the kind illus-
+trated by ‘Either Jack took Jill to the party or he took Jo and he had some fun’.
+Ambiguous expressions of the pattern α ∨ β ∧ γ must therefore be banned.
+How do we achieve this? Compare arithmetic, where we can form potentially
+ambiguous expressions like ‘1+2×3’ (is the answer 7 or 9?). To disambiguate, we
+can use brackets, writing ‘1 + (2 × 3)’ or ‘(1 + 2) × 3’, which each have unique
+values. We will insist on the same bracketing device in our PL languages:
+Every occurrence of ‘∧’ to join two sentences α and β is to come with a pair
+of brackets to yield the sentence (α ∧ β), thereby clearly demarcating the
+scope of the connective and showing what it connects. Similarly for ‘∨’.
+But the negation sign ‘¬’ only combines with a single sentence, and we don’t
+need to use brackets to mark its scope.
+This way, we are allowed sentences of the shape (α ∨ (β ∧ γ)) or ((α ∨ β) ∧ γ),
+but not the unbracketed α ∨ β ∧ γ. And a negation sign binds tightly to the
+sentential PL-expression that immediately follows it. So:
+68
+
+One PL language
+(1) In a sentence of the form (α ∨ (¬β ∧ γ)), just β is being negated.
+(2) In (α ∨ ¬(β ∧ γ)), the bracketed conjunction (β ∧ γ) is negated.
+(3) And in ¬(α ∨ (β ∧ γ)), the whole of (α ∨ (β ∧ γ)) is negated.
+(c) Finally, what do these three connectives ‘∧’, ‘∨’, and ‘¬’ (ultimately) con-
+nect? Simple, connective-free, sentences; we can think of these as the atoms from
+which we build more complex molecular sentences using the connectives.
+So we’ll need to give each PL language a base class of ‘atomic’ sentences –
+and it is just here that the various PL languages will differ, in what atomic
+sentences are available, and in what these atomic sentences mean. However,
+since for present purposes we are not interested in further analysing these atomic
+sentences, we will waste as little ink on them as possible. Therefore, for brevity,
+we can start by using single letters as atoms, as in ‘P’, ‘Q’, ‘R’, ‘S’.
+Note, using single letters like this does not imply that the atoms of our PL lan-
+guage are meaningless. Formalized languages, on our account of them, may differ
+from natural languages in many ways; but they will resemble them in containing
+genuine meaningful sentences, with which we can frame genuine arguments.
+8.8 One PL language
+(a) Take a PL language with just the four letters from ‘P’ to ‘S’ as atoms. And
+suppose our meaning-giving glossary for the language looks like this:
+P: Jack loves Jill.
+Q: Jill loves Jack.
+R: Jo loves Jill.
+S: Jack is wise.
+Then let’s render the following into this miniature formalized language:
+(1) Jack doesn’t love Jill.
+(2) Jack is wise and he loves Jill.
+(3) Either Jack loves Jill or Jo does.
+(4) Jack and Jill love each other.
+(5) Neither Jack loves Jill nor does Jo.
+(6) It isn’t the case that Jack loves Jill nor does Jill love Jack.
+(7) Either Jack is not wise or both he and Jo love Jill.
+(8) It isn’t the case that either Jack loves Jill or Jill loves Jack.
+(b) The first four are very easily done:
+(10
+) ¬P
+(20
+) (S ∧ P)
+(30
+) (P ∨ R)
+(40
+) (P ∧ Q).
+Just three quick comments:
+(i) Note that rendering the English as best we can into our PL language
+isn’t a matter of mere phrase-for-phrase transliteration or mechanical
+69
+
+8 Three connectives
+coding. For example, in rendering (2) we have to assume that the ‘he’
+refers to Jack; likewise we need to read (3) as saying the same as ‘either
+Jack loves Jill or Jo loves Jill’ – and assume too that the disjunction
+here is inclusive.
+(ii) We are insisting that whenever we introduce an occurrence of ‘∧’ or
+‘∨’, there needs to be a pair of matching brackets. To be sure, the
+brackets in (20
+) to (40
+) are strictly speaking redundant; if there is only
+one connective in a sentence, there is no possibility of a scope ambiguity.
+No matter; our official bracketing policy will be strict.
+(iii) Note too that it is customary not to conclude sentences of our PL
+languages by full stops or periods. There is no such punctuation mark
+in the languages. (However, we will add full-stops to displayed material
+when it helpfully completes the surrounding English.)
+To continue: We do not have a built-in ‘neither . . . , nor . . . ’ connective in our
+language. But we can render (5) into our PL language in two equally good ways:
+(50
+) ¬(P ∨ R)
+(500
+) (¬P ∧ ¬R).
+Next, the natural reading of the English (6) treats it as the conjunction of ‘It is
+not the case that Jack loves Jill’ and ‘It is not the case the Jill loves Jack’:
+(60
+) (¬P ∧ ¬Q).
+And proposition (7) is to be rendered as follows:
+(70
+) (¬S ∨ (P ∧ R)).
+(Why are the brackets placed as they are?) Finally, we can translate (8) as
+(80
+) ¬(P ∨ Q).
+So far, so easy. But now that we’ve got going, we can translate ever more
+complicated sentences. For just one more example, consider the rather laboured
+claim
+(9) Either Jack and Jill love each other or it isn’t the case that either Jack
+loves Jill or Jill loves Jack.
+This is naturally read as the disjunction of (4) and (8); so we can render it into
+our PL language by disjoining the translations of (4) and (8), thus:
+(90
+) ((P ∧ Q) ∨ ¬(P ∨ Q)).
+8.9 Summary
+Our aim is to consider arguments whose logical structure depends on the
+presence of ‘and’, ‘or’, and ‘not’ in the premisses and conclusion.
+There are many quirks and ambiguities in the way ordinary-language ‘and’,
+‘or’, and ‘not’ behave (even when we just consider their uses as senten-
+tial connectives). To avoid the vagaries of the vernacular, we are going to
+70
+
+Exercises 8
+use special-purpose languages, PL languages, to express arguments without
+ambiguities or obscurities.
+A PL language has a base class of ‘atomic’ symbols which can be used to
+express whole messages, and which might as well be as simple as possible,
+e.g. single letters. More complex, ‘molecular’, symbolic formulas are then
+built up using ‘∧’, ‘∨’, and ‘¬’ (unambiguously expressing bare conjunction,
+inclusive disjunction, and negation), bracketing carefully.
+Exercises 8
+(a) Usually, we can ambiguously negate a statement by prefixing it with ‘It is not
+the case that’. Can you think of any exceptions (in addition to the kinds described in
+§8.4)?
+(b) Give negations of the following in natural English:
+(1) It is not the case that both Jack and Jill went up the hill.
+(2) Neither Jack nor Jill went up the hill.
+(3) No one loves Jack.
+(4) Only tall men love Jill.
+(5) Everyone who loves Jack admires Jill.
+(6) Someone loves both Jack and Jill.
+(7) Some who love Jill are not themselves loveable.
+(8) Jill always arrives on time.
+(9) Whoever did that ought to pay for the damage.
+(10) Whenever it rains, it pours.
+(11) No one may smoke.
+(c) Two propositions are contraries if they cannot be true together; they are con-
+tradictories if one is true exactly when the other is false. (Example: ‘All philosophers
+are wise’ and ‘No philosophers are wise’ are contraries – they can’t both be true. But
+maybe they are both false, so they are not contradictories.) Give examples of proposi-
+tions which are contraries but not contradictories of the propositions in (b).
+(d) Render the following as best you can into the PL language we introduced in §8.8:
+(1) Jack is unwise and loves Jill.
+(2) Jack and Jo both love Jill.
+(3) It isn’t true that Jack doesn’t love Jill.
+(4) Jack loves Jill but Jo doesn’t.
+(5) Jack doesn’t love Jill, neither is he wise.
+(6) Either Jack loves Jill or Jill loves Jack.
+(7) Either Jack loves Jill or Jill loves Jack, but not both.
+(8) Either Jack is unwise or he loves Jill and Jo loves Jill.
+71

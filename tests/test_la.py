@@ -191,3 +191,26 @@ def test_real_curriculum_next_lesson_is_after_recorded_progress():
     p = la.today(repo, dt.date(2026, 11, 30))["topics"][0]  # a Monday
     # Sun 8 and Wed 11 done; the two missed Weston days are not skipped, so Mon 9 is next.
     assert p["lesson"]["id"] == "p0-w1-l2"
+
+
+def test_pause_and_resume(repo):
+    la.set_pause(repo, WED, "travel")
+    p = la.today(repo, MON)
+    assert p["paused"] == {"until": WED.isoformat(), "reason": "travel"}
+    assert p["topics"][0]["mode"] == "paused" and p["topics"][0]["lesson"] is None
+    assert "Paused" in la.render(p)
+    assert la.today(repo, WED)["paused"] is None            # resumes on the day itself
+    la.set_pause(repo, None)
+    assert la.today(repo, MON)["paused"] is None
+
+
+def test_excerpt_is_embedded_when_cached(repo):
+    d = repo.root / "cache" / "excerpts"; d.mkdir(parents=True)
+    (d / "u1-l1-1.html").write_text("<p>The unexamined life is not worth living.</p>")
+    p = plan(repo, MON)
+    assert p["lesson"]["excerpts"][0]["source"] == "A"
+    assert "unexamined life" in la.render(la.today(repo, MON))
+
+
+def test_render_has_updated_stamp(repo):
+    assert "Updated " in la.render(la.today(repo, MON))

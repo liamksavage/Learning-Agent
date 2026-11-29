@@ -1,0 +1,210 @@
+5 The counterexample method
+Suppose we suspect that a particular one-step argument is invalid, but are un-
+sure. If we can construct a multi-step argument from the given premisses to the
+claimed conclusion, relying on uncontentiously valid moves, then that settles it –
+the argument is valid after all. But what if we have tried to find such a proof and
+failed? What does that show? Maybe the argument is invalid. But maybe we
+have just not spotted a proof, and the argument is in fact valid. If failure to find
+a proof doesn’t settle the matter one way or the other, how can we demonstrate
+that a dubious inference step really is invalid?
+In this chapter we put together the invalidity principle (which we met in
+Chapter 2) and the observation that different arguments can depend on the
+same pattern of inference (as outlined in Chapter 3) to give us one method for
+showing that various invalid arguments are indeed deductively invalid.
+5.1 ‘But you might as well argue . . . ’
+(a) In fact, we have already quietly used this method in passing in §4.4. We
+noted that the inference step in the mini-argument
+A (1) All philosophers are logicians.
+So (2) All logicians are philosophers.
+is invalid. That should have been immediately clear. But, to press home the
+point, we remarked that you might as well argue
+A0
+(1) All women are human beings.
+So (2) All human beings are women.
+What is the force of this brisk comparison? We can unpack it as follows:
+Argument A0
+has a true premiss and a false conclusion; hence by the invalid-
+ity principle of §2.3 it can’t be valid. But the inferential move in argument
+A is no better. There is nothing to separate the cases. The arguments evi-
+dently share the same pattern of inference and stand or fall together as far
+as validity is concerned. Hence, A is invalid too.
+And that’s a simple illustration of the basic method we need. Roughly: to show
+an inference step is invalid, find an argument which relies on the same form of
+inference but which is clearly invalid by the invalidity principle.
+39
+
+5 The counterexample method
+(b) We used the same method on a second example in §4.4. But let’s next have
+a different illustration, this time revisiting an argument we met in §1.4:
+B (1) Most Irish are Catholics.
+(2) Most Catholics oppose abortion on demand.
+So (3) At least some Irish oppose abortion on demand.
+We persuaded ourselves that the inferential step here is invalid by imagining a
+situation in which its premisses would be true and conclusion false. But equally,
+we could have brought out its invalidity by noting that you might as well argue
+B0
+(1) Most chess grandmasters are men.
+(2) Most men are no good at chess.
+So (3) At least some chess grandmasters are no good at chess.
+What is the force of the comparison this time?
+B0
+’s premisses are true. Chess is still (at least at the top levels of play) a
+predominantly male activity, though one that few men are any good at. But
+B0
+’s conclusion is false. So B0
+is invalid by the invalidity principle. But the
+inferential move in argument B is no better. The arguments evidently stand
+or fall together as far as validity is concerned. Hence, B is invalid too.
+(c) There is nothing mysterious or difficult or even novel going on here. The
+‘But you might as well argue . . . ’ technique for showing an inference step to be
+invalid is already noted and used by Aristotle, and we use it all the time in the
+everyday evaluation of arguments.
+For example, some gossip says that Mrs Jones must be an alcoholic, because
+she has been seen going to the Cheapo Booze Emporium and everyone knows
+that is where the local alcoholics are to be found. You reply, ‘But you might as
+well argue that Bernie Sanders is a Republican Senator, because he’s been seen
+going into the Senate, and everyone knows that that’s where the Republican
+Senators are to be found’. Which shows why the gossip’s argument won’t do.
+5.2 The counterexample method, more carefully
+(a) Recall, however, a key point from §3.3. A pattern or form of inference F
+may be unreliable; yet it can still have some special instance which does happen
+to be valid (valid for some other reason than instantiating F). Hence we can’t
+say, crudely, ‘This inference I is an instance of the form F; but here’s another
+instance J of the same form F which is plainly invalid. So I is invalid too.’
+We therefore need to be a bit more careful in spelling out our ‘counterexample
+method’ for showing invalidity. The idea is this:
+Stage 1 Given a (one-step) argument whose validity is up for assessment,
+first locate a form of inference F which this argument is relying on, in the
+sense that F needs to be reliably truth-preserving if the inference in the
+argument is indeed to be valid.
+40
+
+A ‘quantifier shift’ fallacy
+Stage 2 Show that this form of inference F is not a generally reliable one
+by finding a counterexample. In other words, find another argument having
+the same pattern of inference which is uncontroversially invalid, e.g. because
+it has actually true premisses and a false conclusion so we can apply the
+invalidity principle.
+Note, by the way, that we do not here require a counterexample to be generated
+by the invalidity principle, i.e. to have actually true premisses and an actually
+false conclusion. Telling counterexamples don’t have to be constructed from
+‘real life’ situations. A merely imaginable but uncontroversially coherent counter-
+example will do just as well. Why? Because that’s still enough to show that the
+inferential pattern in question is unreliable: it doesn’t necessarily preserve truth
+in all possible situations. However, using ‘real life’ counterexamples does often
+have the great advantage that you don’t get into any disputes about what is
+coherently imaginable.
+(b) In using this method for showing that a given argument is invalid, every-
+thing turns on picking out at Stage 1 a form of inference F which the challenged
+argument really does require to be reliable.
+Often that is very easy to do. Take our initial example A: ‘All philosophers
+are logicians. So all logicians are philosophers.’ What form of inference move
+can this argument possibly be relying on, other than All G are H; so all H
+are G? And, as we saw, it is trivial to come up with a counterexample to the
+general reliability of this form of inference. Similarly for our second example B:
+‘Most Irish are Catholics. Most Catholics oppose abortion. So at least some Irish
+oppose abortion.’ What form of inference can that argument be relying on, other
+than Most G are H; most H are K; so at least some G are K? Again, it is trivial
+to come up with a counterexample to the validity of that form of inference too.
+Other cases, however, can be more problematic. Someone proposes an argu-
+ment. You challenge it by replying ‘But you might as well argue . . . ’ (advancing
+a seemingly parallel but patently invalid argument). The proponent of the chal-
+lenged argument then seeks to show that your supposed counterexample isn’t a
+fair one – the original argument didn’t actually depend on the form of inference
+F you supposed. With arguments served up in ordinary prose, this might not
+be easy to settle. But, at the very least, challenge-by-apparent-counterexample
+will force the proponent of an argument to clarify what is supposed to be going
+on, to make it plain what principle of inference is being relied on.
+5.3 A ‘quantifier shift’ fallacy
+(a) Let’s have an example to illustrate the last point. Consider the following
+quotation (in fact, the opening words of Aristotle’s Nicomachean Ethics):
+Every art and every inquiry, and similarly every action and pursuit, is
+thought to aim at some good; and for this reason the good has rightly
+been declared to be that at which all things aim.
+41
+
+5 The counterexample method
+At first sight, there is an argument here with this initial premiss:
+C (1) Every practice aims at some good.
+And then a conclusion is drawn (note the inference marker ‘for this reason’). An
+unkind reader might gloss the conclusion as:
+So (2) There is some good (‘the good’) at which all practices aim.
+This argument then has a very embarrassing similarity to the following one:
+C0
+(1) Every assassin’s bullet is aimed at some victim.
+So (2) There is some victim at whom every assassin’s bullet is aimed.
+But every assassin’s bullet has its target (let’s suppose), without there being a
+single target shared by them all. Likewise, every practice may aim at some good
+end or other without there being a single good which encompasses them all.
+Drawing out some logical structure, argument C relies on the inference form
+Every F is R to some G
+So: There is some G such that every F is R to it.
+and then C0
+is a counterexample to the reliability of that form of inference.
+(b) Did Aristotle really use an argument relying on that disastrous form of
+inference? We have ripped the quotation from the Ethics out of all context, so
+there is room for debate about what his intended argument really is. We can’t
+enter into such debates here. Still, anyone who wants to defend Aristotle must
+at least meet the challenge of saying why the supposed counterexample fails to
+make the case, and must tell us what principle of inference really is being used
+in his intended argument here. If Aristotle isn’t to be interpreted as using a
+fallacious form of inference as in C, then what is he up to?
+The same goes, to repeat, for other challenges by the counterexample method.
+Given an argument in a text apparently relying on some identified pattern of
+inference, finding a counterexample to the deductive reliability of that pattern
+delivers a potentially fatal blow. If you want to defend the author, then your
+only hope is to show that the text has been misunderstood and/or the relevant
+inference step mis-identified.
+(c) Expressions like ‘every’ and ‘some’ are standardly termed quantifiers by
+linguists and logicians (see Chapter 26): what we have just noted is that we
+cannot always shift around the order of quantifiers in a proposition.
+It is perhaps worth briskly noting in passing that a number of naive arguments
+for the existence of God commit the same apparently tempting quantifier shift
+fallacy, using the same bad form of inference. Consider, for example,
+D (1) Every ecological system has an intelligent designer,
+So (2) There is some intelligent designer (God) who designed every
+ecological system.
+Premiss (1) was exploded by Darwin; but forget that. The point we want to
+make now is that even if you grant (1), that does not establish (2). There may,
+consistently with the premiss, be no one Master Designer of all the ecosystems
+42
+
+Summary
+– rather each system could be produced by a different designer. (No respectable
+philosopher of religion uses the rotten argument D as it stands; but you need to
+appreciate the fallacy in the naive argument here to see why serious versions of
+design arguments for God have to try a great deal harder!)
+5.4 Summary
+To use the counterexample strategy to prove that a target argument is in-
+valid, (1) find a pattern of inference that the argument is depending on,
+and (2) then show that the pattern is not a reliable one by finding a coun-
+terexample to its reliability, i.e. find an argument exemplifying this pattern
+which has (or evidently could have) true premisses and a false conclusion.
+This method is familiar in the everyday evaluation of arguments as the ‘But
+you might as well argue . . . ’ gambit.
+We used the counterexample strategy to show, in particular, that a certain
+(occasionally tempting?) quantifier shift fallacy is indeed a fallacy.
+Exercises 5
+An initial group of examples. Some of the following arguments are invalid. Which?
+Why?
+(1) Many great pianists admire Glenn Gould. Few, if any, unmusical people ad-
+mire Glenn Gould. So few, if any, great pianists are unmusical.
+(2) Everyone who admires Bach loves the Goldberg Variations; some who admire
+Chopin do not love the Goldberg Variations; so some admirers of Chopin do
+not admire Bach.
+(3) Some hikers are birdwatchers. All birdwatchers carry binoculars. Some who
+carry binoculars carry cameras too. So some hikers carry cameras.
+(4) Anyone who is good at logic is good at assessing philosophical arguments.
+Anyone who is mathematically competent is good at logic. Anyone who is
+good at assessing philosophical arguments admires Bertrand Russell. Hence
+no one who admires Bertrand Russell lacks mathematical competence.
+(5) Everyone who is not a fool can do logic. No fools are fit to serve on a jury.
+None of your cousins can do logic. Therefore none of your cousins is fit to
+serve on a jury.
+(6) Most logicians are philosophers; few philosophers are unwise; so at least some
+logicians are wise.
+(7) All logicians are rational; no existentialists are logicians; so if Sartre is an
+existentialist, he isn’t rational.
+(8) If Sartre is an existentialist, he isn’t a logician. If Sartre isn’t a logician, he isn’t
+good at reasoning. So if Sartre is good at reasoning, he isn’t an existentialist.
+43

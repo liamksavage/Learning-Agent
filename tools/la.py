@@ -20,6 +20,8 @@ Usage (run from the repo root):
     python3 tools/la.py feedback --unit U --worked .. --dragged .. --hour .. --change ..
     python3 tools/la.py seminar LESSON --summary-file F [--date D]
     python3 tools/la.py status
+    python3 tools/la.py pause --until YYYY-MM-DD [--reason "..."]   no lessons until that day
+    python3 tools/la.py resume
     python3 tools/la.py render [--date D] [--out build/today.html]
     python3 tools/la.py set-page-url URL
     python3 tools/la.py validate
@@ -180,6 +182,17 @@ def latest_note(repo: Repo, topic: str, before: dt.date) -> dict | None:
     return {"date": nd.isoformat(), "path": str(p.relative_to(repo.root)), "text": p.read_text(encoding="utf-8")}
 
 
+def excerpts_for(repo: Repo, lesson: dict) -> list[dict]:
+    """Cached excerpts written by tools/fetch.py, in source order."""
+    out = []
+    d = repo.root / "cache" / "excerpts"
+    for n, src in enumerate(lesson.get("sources") or [], start=1):
+        p = d / f"{lesson['id']}-{n}.html"
+        if src.get("kind") == "free-online" and p.exists():
+            out.append({"source": src.get("title"), "url": src.get("url"), "html": p.read_text(encoding="utf-8")})
+    return out
+
+
 def public(lesson: dict) -> dict:
     """A lesson without its private annotations."""
     return {k: v for k, v in lesson.items() if not k.startswith("_")}
@@ -240,6 +253,7 @@ def plan_for(repo: Repo, topic: str, date: dt.date, progress: dict, mode: str | 
     out["lesson"] = public(lesson)
     out["lesson"]["requires_met"] = all(is_passed(tp, r) for r in reqs)
     out["lesson"]["unmet_requires"] = [r for r in reqs if not is_passed(tp, r)]
+    out["lesson"]["excerpts"] = excerpts_for(repo, lesson)
     out["lesson"]["position"] = {
         "index": lesson["_index"] + 1,
         "of": len(unit.get("lessons", [])),
@@ -272,8 +286,15 @@ def today(repo: Repo, date: dt.date, topics: list[str] | None = None, record: bo
         "date": date.isoformat(),
         "weekday": date.strftime("%A"),
         "page_url": repo.page_url(),
+        "paused": pause_state(progress, date),
         "topics": [],
     }
+    if result["paused"]:
+        for topic in topics or repo.topics():
+            cur = repo.curriculum(topic)
+            result["topics"].append({"topic": topic, "title": cur.get("title", topic), "mode": "paused", "lesson": None,
+                                     "last_served": None, "yesterday_note": None})
+        return result
     for topic in topics or repo.topics():
         plan = plan_for(repo, topic, date, progress, mode)
         if record and plan.get("lesson"):
@@ -340,6 +361,27 @@ def mark_deferred(repo: Repo, lesson_id: str, date: dt.date) -> dict:
     return {"lesson": lesson_id, **rec}
 
 
+def set_pause(repo: Repo, until: dt.date | None, reason: str = "") -> dict:
+    """Pause every topic until `until` (exclusive). None resumes."""
+    progress = repo.progress()
+    meta = progress.setdefault("_meta", {})
+    if until is None:
+        meta.pop("paused_until", None); meta.pop("pause_reason", None)
+    else:
+        meta["paused_until"] = until.isoformat()
+        meta["pause_reason"] = reason
+    repo.save_progress(progress)
+    return {"paused_until": meta.get("paused_until"), "reason": meta.get("pause_reason")}
+
+
+def pause_state(progress: dict, date: dt.date) -> dict | None:
+    meta = progress.get("_meta") or {}
+    until = meta.get("paused_until")
+    if until and date < dt.date.fromisoformat(str(until)):
+        return {"until": str(until), "reason": meta.get("pause_reason", "")}
+    return None
+
+
 def add_feedback(repo: Repo, topic: str, row: dict) -> dict:
     progress = repo.progress()
     tp = repo.topic_progress(progress, topic)
@@ -360,7 +402,7 @@ def record_seminar(repo: Repo, lesson_id: str, date: dt.date, summary_file: str)
 
 def status_report(repo: Repo) -> dict:
     progress = repo.progress()
-    out = {}
+    out = {"paused": pause_state(progress, dt.date.today())}
     for topic in repo.topics():
         cur = repo.curriculum(topic)
         tp = repo.topic_progress(progress, topic)
@@ -476,8 +518,10 @@ def _work_steps(plan: dict, L: dict) -> str:
     srcs = L.get("sources") or []
     if srcs:
         body2 += "<h4>Material</h4><ul class='sources'>" + "".join(_source_html(s) for s in srcs) + "</ul>"
-    if L.get("excerpt"):
-        body2 += f"<div class='excerpt'>{L['excerpt']}</div>"
+    for ex in L.get("excerpts") or []:
+        body2 += f"<div class='excerpt'>{ex['html']}</div>"
+    if srcs and not L.get("excerpts") and any(x.get("kind") == "free-online" for x in srcs):
+        body2 += "<p class='muted small'>The text isn't cached on the page today; use the links above.</p>"
 
     # 3. Note
     prompt = L.get("note_prompt")
@@ -516,6 +560,9 @@ def render_topic(plan: dict, date: dt.date) -> str:
 
     if mode == "rest":
         parts.append(f"<p class='eyebrow'>{_e(plan['title'])}</p><h1 class='lesson-title'>Rest day</h1><p class='read'>No reading. The plan picks up tomorrow.</p></section>")
+        return "".join(parts)
+    if mode == "paused":
+        parts.append(f"<p class='eyebrow'>{_e(plan['title'])}</p><h1 class='lesson-title'>Paused</h1><p class='read'>Lessons resume when the pause ends. Say <code>resume</code> in the session to start early.</p></section>")
         return "".join(parts)
 
     if plan.get("exhausted"):
@@ -643,7 +690,13 @@ li.src{display:grid;grid-template-columns:auto 1fr;gap:.7rem;align-items:start;m
 .tag{font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;background:var(--soft);color:var(--fg);padding:.2rem .5rem;border-radius:999px;font-weight:600;white-space:nowrap;margin-top:.15rem}
 .tag.book{background:transparent;border:1px solid var(--line);color:var(--muted)}
 .src-loc,.src-note{color:var(--muted);font-size:.9rem}
-.excerpt{font-family:var(--font-read);font-size:1.08rem;line-height:1.65;border-left:3px solid var(--rail);padding:.25rem 0 .25rem 1rem;margin-top:.5rem}
+.excerpt{font-family:var(--font-read);font-size:1.08rem;line-height:1.65;border-top:1px solid var(--line);padding-top:1rem;margin-top:.75rem;display:flex;flex-direction:column;gap:.9rem}
+.excerpt p{margin:0;hyphens:auto;overflow-wrap:anywhere}
+.excerpt h5{font-family:var(--font-ui);font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:.5rem 0 0}
+.excerpt-head{display:flex;flex-wrap:wrap;gap:.3rem .9rem;align-items:baseline;font-family:var(--font-ui);font-size:.85rem;color:var(--muted)}
+.excerpt-title{font-weight:600;color:var(--fg)}
+.excerpt-note{color:var(--muted);font-size:.9rem;font-family:var(--font-ui)}
+@media (min-width:700px){body{font-size:17px}.wrap{max-width:42rem}.read{font-size:1.15rem}.step.main .read{font-size:1.22rem}.excerpt{font-size:1.18rem;line-height:1.7}}
 
 /* Blocks below the hour */
 .block{border-top:1px solid var(--line);padding-top:1.5rem;display:flex;flex-direction:column;gap:.9rem;min-width:0}
@@ -670,13 +723,21 @@ footer{color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);paddi
 def render(payload: dict) -> str:
     date = dt.date.fromisoformat(payload["date"])
     nice = f"{date.strftime('%A')} {date.day} {date.strftime('%B %Y')}"
+    try:
+        from zoneinfo import ZoneInfo
+        stamp = dt.datetime.now(ZoneInfo("America/New_York")).strftime("Updated %a %-d %b, %-I:%M %p ET")
+    except Exception:  # noqa: BLE001
+        stamp = "Updated " + dt.datetime.now(dt.UTC).strftime("%d %b %H:%M UTC")
+    paused = payload.get("paused")
+    paused_html = f"<p class='nudge'>Paused until {_e(paused['until'])}{(': ' + _e(paused['reason'])) if paused.get('reason') else ''}.</p>" if paused else ""
     body = [
         "<title>Today's Lesson</title>",
         "<meta name=\"claude:viewport-fit-sides\" content=\"cover\">",
         "<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Literata:ital,wght@0,400;0,600;1,400&display=swap\">",
         f"<style>{CSS}</style>",
         "<div class='wrap'>",
-        f"<header class='top'><span class='date'>{_e(nice)}</span><span class='brand'>Learning agent</span></header>",
+        f"<header class='top'><span class='date'>{_e(nice)}</span><span class='brand'>{_e(stamp)}</span></header>",
+        paused_html,
     ]
     for plan in payload["topics"]:
         body.append(render_topic(plan, date))
@@ -712,6 +773,8 @@ def main(argv: list[str] | None = None) -> int:
         p.add_argument(f"--{f}", default="")
     p = sub.add_parser("seminar"); p.add_argument("lesson"); p.add_argument("--date"); p.add_argument("--summary-file", required=True)
     sub.add_parser("status")
+    p = sub.add_parser("pause"); p.add_argument("--until", required=True, help="YYYY-MM-DD, the first day lessons resume"); p.add_argument("--reason", default="")
+    sub.add_parser("resume")
     p = sub.add_parser("render"); p.add_argument("--date"); p.add_argument("--out", default="build/today.html")
     p = sub.add_parser("set-page-url"); p.add_argument("url")
     sub.add_parser("validate")
@@ -740,6 +803,10 @@ def main(argv: list[str] | None = None) -> int:
         out(record_seminar(repo, a.lesson, _date(a.date), a.summary_file))
     elif a.cmd == "status":
         out(status_report(repo))
+    elif a.cmd == "pause":
+        out(set_pause(repo, dt.date.fromisoformat(a.until), a.reason))
+    elif a.cmd == "resume":
+        out(set_pause(repo, None))
     elif a.cmd == "render":
         payload = today(repo, _date(a.date))
         html_text = render(payload)

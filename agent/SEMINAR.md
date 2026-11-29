@@ -17,6 +17,7 @@ python3 tools/la.py seminar <seminar lesson id> --summary-file seminars/<topic>/
 python3 tools/la.py feedback --unit <unit id> --worked "..." --dragged "..." --hour "right|long|short" --change "..."
 ```
 
-6. Commit and push `state seminars`.
+6. **Look ahead.** Run `python3 tools/fetch.py check --ahead 8` and read the report. For every lesson that is not `ok`, find the fix now: a corrected URL, a free alternative, or a better `start`/`end` anchor in the curriculum YAML (run `python3 tools/fetch.py show <lesson>` to see what was cut). If a text truly isn't free online, change its source to `kind: book` and tell the user which book to get, with at least a week's notice. Commit `curricula state cache/excerpts`.
+7. Commit and push `state seminars`.
 
-If the user does not show up, leave the seminar lesson pending; it is served again next Sunday. Still do step 5 if you can from the notes alone, and say so in the message.
+If the user does not show up, leave the seminar lesson pending; it is served again next Sunday. Still do steps 5 and 6 if you can from the notes alone, and say so in the message.

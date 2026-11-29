@@ -1,0 +1,485 @@
+# Written by tools/fetch.py: what was fetched, when, and whether the cut worked.
+sources:
+  p0-w1-l2|https://open.umn.edu/opentextbooks/textbooks/457:
+    lesson: p0-w1-l2
+    url: https://open.umn.edu/opentextbooks/textbooks/457
+    title: Van Cleave, Introduction to Logic and Critical Thinking (open textbook)
+    checked: '2026-11-29T13:35:05+00:00'
+    ok: true
+    status: 200
+    bytes: 4349
+    final_url: https://open.umn.edu/opentextbooks/textbooks/457
+    kind: html
+    start_regex: (?im)^\s*(chapter\s+)?1\b[^\n]{0,80}$
+    end_regex: (?im)^\s*(chapter\s+)?2\b[^\n]{0,80}$
+    start_found: true
+    end_found: true
+    truncated: false
+    chars: 423
+    excerpt: cache/excerpts/p0-w1-l2-2.html
+  p0-w1-l3|https://open.umn.edu/opentextbooks/textbooks/457:
+    lesson: p0-w1-l3
+    url: https://open.umn.edu/opentextbooks/textbooks/457
+    title: Van Cleave, Introduction to Logic and Critical Thinking (open textbook)
+    checked: '2026-11-29T13:35:06+00:00'
+    ok: true
+    status: 200
+    bytes: 4349
+    final_url: https://open.umn.edu/opentextbooks/textbooks/457
+    kind: html
+    start_regex: (?im)^\s*(chapter\s+)?3\b[^\n]{0,80}$
+    end_regex: (?im)^\s*(chapter\s+)?4\b[^\n]{0,80}$
+    start_found: true
+    end_found: true
+    truncated: false
+    chars: 418
+    excerpt: cache/excerpts/p0-w1-l3-2.html
+  p0-w1-l5|https://pressbooks.ulib.csuohio.edu/republic/?p=37:
+    lesson: p0-w1-l5
+    url: https://pressbooks.ulib.csuohio.edu/republic/?p=37
+    title: Republic Book 7, modernized Jowett
+    checked: '2026-11-29T13:46:29+00:00'
+    ok: true
+    status: 200
+    bytes: 197013
+    final_url: https://pressbooks.ulib.csuohio.edu/republic/chapter/book-7/
+    kind: html
+    start_regex: \[517b\]
+    end_regex: And now shall we consider in what way such guardians
+    start_found: true
+    end_found: true
+    truncated: false
+    chars: 10324
+    excerpt: cache/excerpts/p0-w1-l5-1.html
+  p0-w2-l1|https://open.umn.edu/opentextbooks/textbooks/457:
+    lesson: p0-w2-l1
+    url: https://open.umn.edu/opentextbooks/textbooks/457
+    title: Van Cleave, Introduction to Logic and Critical Thinking (open textbook)
+    checked: '2026-11-29T13:35:07+00:00'
+    ok: true
+    status: 200
+    bytes: 4349
+    final_url: https://open.umn.edu/opentextbooks/textbooks/457
+    kind: html
+    start_regex: (?im)^\s*(chapter\s+)?2\b[^\n]{0,80}$
+    end_regex: (?im)^\s*(chapter\s+)?3\b[^\n]{0,80}$
+    start_found: true
+    end_found: true
+    truncated: false
+    chars: 763
+    excerpt: cache/excerpts/p0-w2-l1-2.html
+  p0-w2-l2|https://open.umn.edu/opentextbooks/textbooks/457:
+    lesson: p0-w2-l2
+    url: https://open.umn.edu/opentextbooks/textbooks/457
+    title: Van Cleave, Introduction to Logic and Critical Thinking (open textbook)
+    checked: '2026-11-29T13:35:07+00:00'
+    ok: true
+    status: 200
+    bytes: 4349
+    final_url: https://open.umn.edu/opentextbooks/textbooks/457
+    kind: html
+    start_regex: (?im)^\s*(chapter\s+)?4\b[^\n]{0,80}$
+    end_regex: (?im)^\s*(chapter\s+)?5\b[^\n]{0,80}$
+    start_found: true
+    end_found: false
+    truncated: false
+    chars: 673
+    excerpt: cache/excerpts/p0-w2-l2-2.html
+  p0-w2-l3|http://www.jimpryor.net/teaching/guidelines/writing.html:
+    lesson: p0-w2-l3
+    url: http://www.jimpryor.net/teaching/guidelines/writing.html
+    title: Guidelines on Writing a Philosophy Paper
+    checked: '2026-11-29T13:35:07+00:00'
+    ok: false
+    error: 'ConnectionError: HTTPConnectionPool(host=''www.jimpryor.net'', port=80): Max retries exceeded with url: /teaching/guidelines/writing.html
+      (Caused by NameResolutionError("HTTPConnection(host=''www.jimpryor.net'', port=80): Failed to resolve ''www.jimpryor.net''
+      ([Errno -2] Name or service not known)"))'
+  p0-w2-l4|https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf:
+    lesson: p0-w2-l4
+    url: https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf
+    title: Descartes, Meditations (Early Modern Texts PDF)
+    checked: '2026-11-29T13:43:17+00:00'
+    ok: true
+    status: 200
+    bytes: 182291
+    final_url: https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf
+    kind: pdf
+    pages_total: 36
+    start_regex: '(?m)^Second Meditation:'
+    end_regex: By a .body. I understand
+    start_found: true
+    end_found: true
+    truncated: false
+    chars: 4270
+    excerpt: cache/excerpts/p0-w2-l4-1.html
+  p0-w3-l1|https://www.logicmatters.net/ifl/pdfs/IFL2_LM.pdf:
+    lesson: p0-w3-l1
+    url: https://www.logicmatters.net/ifl/pdfs/IFL2_LM.pdf
+    title: Smith, An Introduction to Formal Logic (PDF)
+    checked: '2026-11-29T13:43:18+00:00'
+    ok: true
+    status: 200
+    bytes: 1773135
+    final_url: https://logicmatters.net/ifl/pdfs/IFL2_LM.pdf
+    kind: pdf
+    pages_total: 429
+    start_found: true
+    end_found: true
+    truncated: false
+    pages: 9-27
+    chars: 50393
+    excerpt: cache/excerpts/p0-w3-l1-1.html
+  p0-w4-l5|https://www.earlymoderntexts.com/assets/pdfs/hume1748.pdf:
+    lesson: p0-w4-l5
+    url: https://www.earlymoderntexts.com/assets/pdfs/hume1748.pdf
+    title: Hume, Enquiry (Early Modern Texts PDF)
+    checked: '2026-11-29T13:45:50+00:00'
+    ok: true
+    status: 200
+    bytes: 449819
+    final_url: https://www.earlymoderntexts.com/assets/pdfs/hume1748.pdf
+    kind: pdf
+    pages_total: 88
+    start_regex: '(?m)^Section 4: Sceptical doubts about the operations of the understanding$'
+    end_regex: (?m)^Part 2$
+    start_found: true
+    end_found: true
+    truncated: false
+    chars: 13304
+    excerpt: cache/excerpts/p0-w4-l5-1.html
+  p0-w1-l1|https://www.jimpryor.net/teaching/guidelines/reading.html:
+    lesson: p0-w1-l1
+    url: https://www.jimpryor.net/teaching/guidelines/reading.html
+    title: Guidelines on Reading Philosophy
+    checked: '2026-11-29T13:46:27+00:00'
+    ok: true
+    status: 200
+    bytes: 11780
+    final_url: https://www.jimpryor.net/teaching/guidelines/reading.html
+    kind: html
+    truncated: false
+    chars: 9908
+    excerpt: cache/excerpts/p0-w1-l1-1.html
+  p0-w1-l1|https://www.jimpryor.net/teaching/vocab/index.html:
+    lesson: p0-w1-l1
+    url: https://www.jimpryor.net/teaching/vocab/index.html
+    title: Philosophical Terms and Methods — Vocabulary Describing Arguments
+    checked: '2026-11-29T13:39:59+00:00'
+    ok: false
+    status: 200
+    bytes: 2557
+    final_url: https://www.jimpryor.net/teaching/vocab/index.html
+    kind: html
+    start_regex: (?im)^[^\n]*Vocabulary\ Describing\ Arguments[^\n]*$
+    start_found: false
+    truncated: false
+    chars: 319
+    excerpt: cache/excerpts/p0-w1-l1-2.html
+  p0-w2-l3|https://www.jimpryor.net/teaching/guidelines/writing.html:
+    lesson: p0-w2-l3
+    url: https://www.jimpryor.net/teaching/guidelines/writing.html
+    title: Guidelines on Writing a Philosophy Paper
+    checked: '2026-11-29T13:46:30+00:00'
+    ok: true
+    status: 200
+    bytes: 46941
+    final_url: https://www.jimpryor.net/teaching/guidelines/writing.html
+    kind: html
+    truncated: false
+    chars: 41414
+    excerpt: cache/excerpts/p0-w2-l3-1.html
+  ? p0-w1-l2|https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/01%3A_Reconstructing_and_Analyzing_Arguments
+  : lesson: p0-w1-l2
+    url: https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/01%3A_Reconstructing_and_Analyzing_Arguments
+    title: Van Cleave, Introduction to Logic and Critical Thinking, sections 1.1–1.5 and 1.9
+    checked: '2026-11-29T13:46:52+00:00'
+    ok: true
+    status: 200
+    bytes: 139148
+    final_url: https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/01%3A_Reconstructing_and_Analyzing_Arguments
+    children: 6
+    kind: html+children
+    truncated: false
+    chars: 47694
+    excerpt: cache/excerpts/p0-w1-l2-2.html
+  ? p0-w1-l3|https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/03%3A_Evaluating_Inductive_Arguments_and_Probabilistic_and_Statistical_Fallacies
+  : lesson: p0-w1-l3
+    url: https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/03%3A_Evaluating_Inductive_Arguments_and_Probabilistic_and_Statistical_Fallacies
+    title: Van Cleave, Introduction to Logic and Critical Thinking, sections 3.1, 3.3–3.4
+    checked: '2026-11-29T13:46:53+00:00'
+    ok: true
+    status: 200
+    bytes: 139258
+    final_url: https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/03%3A_Evaluating_Inductive_Arguments_and_Probabilistic_and_Statistical_Fallacies
+    children: 3
+    kind: html+children
+    truncated: false
+    chars: 51188
+    excerpt: cache/excerpts/p0-w1-l3-2.html
+  ? p0-w2-l1|https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/02%3A_Formal_Methods_of_Evaluating_Arguments
+  : lesson: p0-w2-l1
+    url: https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/02%3A_Formal_Methods_of_Evaluating_Arguments
+    title: Van Cleave, Introduction to Logic and Critical Thinking, sections 2.11–2.12
+    checked: '2026-11-29T13:46:53+00:00'
+    ok: true
+    status: 200
+    bytes: 143803
+    final_url: https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/02%3A_Formal_Methods_of_Evaluating_Arguments
+    children: 2
+    kind: html+children
+    truncated: false
+    chars: 30199
+    excerpt: cache/excerpts/p0-w2-l1-2.html
+  ? p0-w2-l2|https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/04%3A_Informal_Fallacies
+  : lesson: p0-w2-l2
+    url: https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/04%3A_Informal_Fallacies
+    title: 'Van Cleave, chapter 4: informal fallacies'
+    checked: '2026-11-29T13:46:54+00:00'
+    ok: true
+    status: 200
+    bytes: 133270
+    final_url: https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/04%3A_Informal_Fallacies
+    children: 3
+    kind: html+children
+    truncated: false
+    chars: 48105
+    excerpt: cache/excerpts/p0-w2-l2-3.html
+  p0-w3-l2|https://www.logicmatters.net/ifl/pdfs/IFL2_LM.pdf:
+    lesson: p0-w3-l2
+    url: https://www.logicmatters.net/ifl/pdfs/IFL2_LM.pdf
+    title: Smith, An Introduction to Formal Logic (PDF)
+    checked: '2026-11-29T13:43:20+00:00'
+    ok: true
+    status: 200
+    bytes: 1773135
+    final_url: https://logicmatters.net/ifl/pdfs/IFL2_LM.pdf
+    kind: pdf
+    pages_total: 429
+    start_found: true
+    end_found: true
+    truncated: false
+    pages: 28-46
+    chars: 45777
+    excerpt: cache/excerpts/p0-w3-l2-1.html
+  p0-w3-l3|https://www.logicmatters.net/ifl/pdfs/IFL2_LM.pdf:
+    lesson: p0-w3-l3
+    url: https://www.logicmatters.net/ifl/pdfs/IFL2_LM.pdf
+    title: Smith, An Introduction to Formal Logic (PDF)
+    checked: '2026-11-29T13:43:23+00:00'
+    ok: true
+    status: 200
+    bytes: 1773135
+    final_url: https://logicmatters.net/ifl/pdfs/IFL2_LM.pdf
+    kind: pdf
+    pages_total: 429
+    start_found: true
+    end_found: true
+    truncated: false
+    pages: 47-51
+    chars: 12990
+    excerpt: cache/excerpts/p0-w3-l3-1.html
+  p0-w4-l1|https://www.logicmatters.net/ifl/pdfs/IFL2_LM.pdf:
+    lesson: p0-w4-l1
+    url: https://www.logicmatters.net/ifl/pdfs/IFL2_LM.pdf
+    title: Smith, An Introduction to Formal Logic (PDF)
+    checked: '2026-11-29T13:43:25+00:00'
+    ok: true
+    status: 200
+    bytes: 1773135
+    final_url: https://logicmatters.net/ifl/pdfs/IFL2_LM.pdf
+    kind: pdf
+    pages_total: 429
+    start_found: true
+    end_found: true
+    truncated: false
+    pages: 52-79
+    chars: 73162
+    excerpt: cache/excerpts/p0-w4-l1-1.html
+  p0-w4-l2|https://www.logicmatters.net/ifl/pdfs/IFL2_LM.pdf:
+    lesson: p0-w4-l2
+    url: https://www.logicmatters.net/ifl/pdfs/IFL2_LM.pdf
+    title: Smith, An Introduction to Formal Logic (PDF)
+    checked: '2026-11-29T13:43:28+00:00'
+    ok: true
+    status: 200
+    bytes: 1773135
+    final_url: https://logicmatters.net/ifl/pdfs/IFL2_LM.pdf
+    kind: pdf
+    pages_total: 429
+    start_found: true
+    end_found: true
+    truncated: false
+    pages: 80-101
+    chars: 51877
+    excerpt: cache/excerpts/p0-w4-l2-1.html
+  p0-w4-l3|https://www.logicmatters.net/ifl/pdfs/IFL2_LM.pdf:
+    lesson: p0-w4-l3
+    url: https://www.logicmatters.net/ifl/pdfs/IFL2_LM.pdf
+    title: Smith, An Introduction to Formal Logic (PDF)
+    checked: '2026-11-29T13:43:30+00:00'
+    ok: true
+    status: 200
+    bytes: 1773135
+    final_url: https://logicmatters.net/ifl/pdfs/IFL2_LM.pdf
+    kind: pdf
+    pages_total: 429
+    start_found: true
+    end_found: true
+    truncated: false
+    pages: 102-127
+    chars: 63386
+    excerpt: cache/excerpts/p0-w4-l3-1.html
+  p0-w4-l4|https://www.logicmatters.net/ifl/pdfs/IFL2_LM.pdf:
+    lesson: p0-w4-l4
+    url: https://www.logicmatters.net/ifl/pdfs/IFL2_LM.pdf
+    title: Smith, An Introduction to Formal Logic (PDF)
+    checked: '2026-11-29T13:43:33+00:00'
+    ok: true
+    status: 200
+    bytes: 1773135
+    final_url: https://logicmatters.net/ifl/pdfs/IFL2_LM.pdf
+    kind: pdf
+    pages_total: 429
+    start_found: true
+    end_found: true
+    truncated: false
+    pages: 128-144
+    chars: 39828
+    excerpt: cache/excerpts/p0-w4-l4-1.html
+  ? p0-w2-l1|https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/03%3A_Evaluating_Inductive_Arguments_and_Probabilistic_and_Statistical_Fallacies
+  : lesson: p0-w2-l1
+    url: https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/03%3A_Evaluating_Inductive_Arguments_and_Probabilistic_and_Statistical_Fallacies
+    title: 'Van Cleave, section 3.2: inference to the best explanation'
+    checked: '2026-11-29T13:46:53+00:00'
+    ok: true
+    status: 200
+    bytes: 139258
+    final_url: https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/03%3A_Evaluating_Inductive_Arguments_and_Probabilistic_and_Statistical_Fallacies
+    children: 1
+    kind: html+children
+    truncated: false
+    chars: 19786
+    excerpt: cache/excerpts/p0-w2-l1-3.html
+  ? p0-w2-l2|https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/01%3A_Reconstructing_and_Analyzing_Arguments
+  : lesson: p0-w2-l2
+    url: https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/01%3A_Reconstructing_and_Analyzing_Arguments
+    title: 'Van Cleave, section 1.4: more complex argument structures'
+    checked: '2026-11-29T13:46:53+00:00'
+    ok: true
+    status: 200
+    bytes: 139148
+    final_url: https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/01%3A_Reconstructing_and_Analyzing_Arguments
+    children: 1
+    kind: html+children
+    truncated: false
+    chars: 8912
+    excerpt: cache/excerpts/p0-w2-l2-2.html
+  p0-w1-l1|https://www.jimpryor.net/teaching/vocab2/arguments.html:
+    lesson: p0-w1-l1
+    url: https://www.jimpryor.net/teaching/vocab2/arguments.html
+    title: 'Pryor''s glossary: Philosophical Arguments (where valid and sound are defined)'
+    checked: '2026-11-29T13:46:27+00:00'
+    ok: true
+    status: 200
+    bytes: 32843
+    final_url: https://www.jimpryor.net/teaching/vocab2/arguments.html
+    kind: html
+    truncated: false
+    chars: 23757
+    excerpt: cache/excerpts/p0-w1-l1-2.html
+lessons:
+  p0-w1-l2:
+    checked: '2026-11-29T13:46:52+00:00'
+    ok: true
+    sources: 1
+    problems: []
+  p0-w1-l3:
+    checked: '2026-11-29T13:46:53+00:00'
+    ok: true
+    sources: 1
+    problems: []
+  p0-w1-l5:
+    checked: '2026-11-29T13:46:29+00:00'
+    ok: true
+    sources: 1
+    problems: []
+  p0-w1-l6:
+    checked: '2026-11-29T13:42:52+00:00'
+    ok: true
+    sources: 0
+    problems: []
+  p0-w2-l1:
+    checked: '2026-11-29T13:46:53+00:00'
+    ok: true
+    sources: 2
+    problems: []
+  p0-w2-l2:
+    checked: '2026-11-29T13:46:54+00:00'
+    ok: true
+    sources: 2
+    problems: []
+  p0-w2-l3:
+    checked: '2026-11-29T13:46:30+00:00'
+    ok: true
+    sources: 1
+    problems: []
+  p0-w2-l4:
+    checked: '2026-11-29T13:43:18+00:00'
+    ok: true
+    sources: 1
+    problems: []
+  p0-w3-l1:
+    checked: '2026-11-29T13:43:20+00:00'
+    ok: true
+    sources: 1
+    problems: []
+  p0-w4-l5:
+    checked: '2026-11-29T13:45:51+00:00'
+    ok: true
+    sources: 1
+    problems: []
+  p0-w1-l1:
+    checked: '2026-11-29T13:46:28+00:00'
+    ok: true
+    sources: 2
+    problems: []
+  p0-w2-l5:
+    checked: '2026-11-29T13:43:18+00:00'
+    ok: true
+    sources: 0
+    problems: []
+  p0-w3-l2:
+    checked: '2026-11-29T13:43:23+00:00'
+    ok: true
+    sources: 1
+    problems: []
+  p0-w3-l3:
+    checked: '2026-11-29T13:43:25+00:00'
+    ok: true
+    sources: 1
+    problems: []
+  p0-w3-l4:
+    checked: '2026-11-29T13:43:25+00:00'
+    ok: true
+    sources: 0
+    problems: []
+  p0-w4-l1:
+    checked: '2026-11-29T13:43:28+00:00'
+    ok: true
+    sources: 1
+    problems: []
+  p0-w4-l2:
+    checked: '2026-11-29T13:43:30+00:00'
+    ok: true
+    sources: 1
+    problems: []
+  p0-w4-l3:
+    checked: '2026-11-29T13:43:33+00:00'
+    ok: true
+    sources: 1
+    problems: []
+  p0-w4-l4:
+    checked: '2026-11-29T13:43:35+00:00'
+    ok: true
+    sources: 1
+    problems: []

@@ -1,0 +1,808 @@
+1 What is deductive logic?
+The core business of logic is the systematic evaluation of arguments for internal
+cogency. And the kind of internal cogency that will especially concern us in this
+book is logical validity.
+But these brief headlines leave everything to be explained. What do we mean
+here by ‘argument’? What do we mean by ‘internal cogency’? What do we
+mean, more particularly, by ‘logical validity’? And what kinds of ‘systematic’
+evaluation of arguments are possible? This introductory chapter makes a gentle
+start on answering these questions.
+1.1 What is an argument?
+By ‘argument’ we mean a chain of reasoning, short or long, in support of some
+conclusion. So we must distinguish arguments from mere disagreements and
+disputes. The children who shout at each other ‘You did’, ‘I didn’t’, ‘Oh yes,
+you did’, ‘Oh no, I didn’t’ are certainly disagreeing: but they are not arguing in
+our sense – they are not yet giving any reasons in support of one claim or the
+other.
+Reason-giving arguments are the very stuff of all serious inquiry, whether it is
+philosophy or physics, economics or experimental psychology. Of course, we also
+deploy reasoned arguments in the course of everyday, street-level, inquiry into
+the likely winner of next month’s election, the best place to train as a lawyer, or
+what explains our team’s losing streak. We want our opinions to be true; that
+means that we should aim to have good reasons backing up our opinions, so
+raising the chances of getting things right. This in turn means that we have an
+interest in being skilful reasoners, using arguments which really do support their
+conclusions.
+1.2 Kinds of evaluation
+Logic, then, is concerned with evaluating stretches of reasoning. Take this really
+simple example, and call it argument A. Suppose you hold
+(1) All philosophers are eccentric.
+I then introduce you to Jack, telling you that he is a philosopher. So you come
+to believe
+1
+
+1 What is deductive logic?
+(2) Jack is a philosopher.
+Putting these two thoughts together, you infer
+(3) Jack is eccentric.
+And the first point to make is that this bit of reasoning can now be evaluated
+along two quite independent dimensions:
+First, we can ask whether this argument’s premisses A(1) and A(2) are
+true. Are the ‘inputs’ to your inference step correct? A(1) is in fact very
+disputable. And perhaps I have made a mistake and A(2) is false as well.
+Second, we can ask about the quality of the inference step, the move which
+takes you from the premisses A(1) and A(2) to the conclusion A(3). In
+this particular case, the inference step is surely absolutely compelling: the
+conclusion really does follow from the premisses. We have agreed that it
+may be open to question whether the premisses are actually true. However,
+if they are assumed to be true (assumed ‘for the sake of argument’, as we
+say), then we have to agree that the conclusion is true too. There’s just no
+way that A(1) and A(2) could be true and yet A(3) false. To assert that
+Jack is a philosopher and that all philosophers are eccentric, but go on to
+deny that Jack is eccentric, would be implicitly to contradict yourself.
+Generalizing, it is one thing to consider whether an argument starts from true
+premisses; it is another thing to consider whether it moves on by reliable inference
+steps. Yes, we typically want our arguments to pass muster on both counts. We
+typically want both to start from true premisses and to reason by steps which
+can be relied on to take us to further truths. But it is important to emphasize
+that these are distinct aims.
+The premisses of arguments can be about all sorts of topics: their truth is
+usually no business of the logician. If we are arguing about historical matters,
+then it is the historian who is the expert about the truth of our premisses; if we
+are arguing about some question in physics, then the physicist is the one who
+might know whether our premisses are true; and so on. The central concern of
+logic, by contrast, is not the truth of initial premisses but the way we argue
+from a given starting point – the logician wants to know when an argument’s
+premisses, supposing that we accept them, do indeed provide compelling grounds
+for also accepting its conclusion. It is in this sense that logic is concerned with
+the ‘internal cogency’ of our reasoning.
+1.3 Deduction vs. induction
+(a) Argument A’s inference step is absolutely compelling: if A’s premisses are
+true, then its conclusion is guaranteed to be true too. Here is a similar case:
+B (1) Either Jill is in the library or she is in the bookshop.
+(2) Jill isn’t in the library.
+So (3) Jill is in the bookshop.
+2
+
+Deduction vs. induction
+Who knows whether the initial assumptions, the two premisses, are true or not?
+But we can immediately see that the inference step is again completely water-
+tight. If premisses B(1) and B(2) are both true, then B(3) cannot conceivably
+fail to be true.
+Now consider the following contrasting case (to illustrate that not all good
+reasoning is of this type). Here you are, sitting in your favourite café. Unrealistic
+philosophical scepticism apart, you are thoroughly confident that the cup of
+coffee you are drinking is not going to kill you – for if you weren’t really confident,
+you wouldn’t be calmly sipping as you read this, would you? What justifies your
+confidence?
+Well, you believe the likes of:
+C (1) Cups of coffee from GreatBeanz that looked and tasted just fine
+haven’t killed anyone in the past.
+(2) This present cup of GreatBeanz coffee looks and tastes just fine.
+These premisses, or something rather like them, sustain your cheerful belief that
+(3) This present cup of GreatBeanz coffee won’t kill you.
+The inference that moves from the premisses C(1) and C(2) to the conclusion
+C(3) is, in the circumstances, surely perfectly reasonable: other things being
+equal, the facts recorded in C(1) and C(2) do give you excellent grounds for
+believing that C(3) is true. However – and here is the quite crucial contrast with
+the earlier ‘Jack’ and ‘Jill’ examples – it is not the case that the truth of C(1)
+and C(2) absolutely guarantees C(3) to be true too.
+Perhaps someone has slipped a slow-acting tasteless poison into the coffee,
+just to make the logical point that facts about how things have always been in
+the past don’t guarantee that the trend will continue in the future.
+Fortunately for you, C(3) is no doubt true. The tasteless poison is a fantasy.
+Still, it is a coherent fantasy. It illustrates the point that your grounds C(1) and
+C(2) for the conclusion that the coffee is safe to drink are strictly speaking quite
+compatible with the falsity of that conclusion. Someone who agrees to C(1) and
+C(2) and yet goes on to assert the opposite of C(3) might be saying something
+highly improbable, but they won’t actually be contradicting themselves. We can
+make sense of the idea of C(1) and C(2) being true and yet C(3) false.
+In summary then, there is a fundamental difference between the ‘Jack’ and
+‘Jill’ examples on the one hand, and the ‘coffee’ example on the other. In the
+‘Jack’ and ‘Jill’ cases, the premisses absolutely guarantee the conclusion. There
+is no conceivable way that A(1) and A(2) could be true and yet A(3) false:
+likewise, if B(1) and B(2) are true then B(3) just has to be true too. Not so
+with the ‘coffee’ case: it is conceivable that C(1) and C(2) are true while C(3) is
+false. What has happened in the past is a very good guide to what will happen
+next (and what else can we rely on?); but reasoning from past to future isn’t
+completely watertight.
+(b) We need some terminology to mark this fundamental difference. We will
+introduce it informally for the moment:
+3
+
+1 What is deductive logic?
+If an inference step from premisses to a conclusion is completely watertight,
+i.e. if the truth of the premisses absolutely guarantees the truth of the
+conclusion, then we say that this inference step is deductively valid.
+Equivalently, when an inference step is deductively valid, we will say that
+its premisses deductively entail its conclusion.
+The inferential moves in A and B count as being deductively valid. Contrast
+the ‘coffee’ argument C. That argument involves reasoning from past cases to a
+new case in a way which leaves room for error, however unlikely. This kind of
+extrapolation from the past to the future, or more generally from some sample
+cases to further cases, is standardly called inductive. The inference in C might
+be inductively strong – meaning that the conclusion is highly probable, assuming
+the premisses are true – but the inference is not deductively valid.
+We should stress that the deductive/inductive distinction is not the distinction
+between good and bad reasoning. The ‘coffee’ argument is a perfectly decent one.
+It involves the sort of usually reliable reasoning to which we have to trust our
+lives, day in, day out. It is just that the inference step here doesn’t completely
+guarantee that the conclusion is true, even assuming that the stated premisses
+are true.
+(c) What makes for reliable (or reliable enough) inductive inferences is a very
+important and decidedly difficult topic. But it is not our topic in this book,
+which is deductive logic. That is to say, we will here be concentrating on the
+assessment of arguments which aim to use deductively valid inferences, where
+the premisses are supposed to deductively entail the conclusion.
+We will give a sharper definition of the general notion of deductive validity
+at the beginning of the next chapter, §2.1. Later, by the time we get to §6.2,
+we will have the materials to hand to define a rather narrower notion which –
+following tradition – we will call logical validity. And this narrower notion of
+logical validity will then become our main focus in the remainder of the book.
+But for the next few chapters, we continue to work with the wider initial notion
+that we’ve called deductive validity.
+1.4 Just a few more examples
+The ‘Jack’ and ‘Jill’ arguments are examples where the inference steps are ob-
+viously deductively valid. Compare this next argument:
+D (1) All Republican voters support capital punishment.
+(2) Jo supports capital punishment.
+So (3) Jo is a Republican voter.
+The inference step here is equally obviously invalid. Even if D(1) and D(2) are
+true, D(3) doesn’t follow. Maybe lots of people in addition to Republican voters
+support capital punishment and Jo is one of them.
+How about the following argument?
+4
+
+Generalizing
+E (1) Most Irish people are Catholics.
+(2) Most Catholics oppose abortion on demand.
+So (3) At least some Irish people oppose abortion on demand.
+Leave aside the question of whether the premisses are in fact correct (that’s not
+a matter for logicians: it needs sociological investigation to determine the distri-
+bution of religious affiliation among the Irish, and to find out what proportion of
+Catholics support their church’s teaching about abortion). What we can ask here
+– from our armchairs, so to speak – is whether the inference step is deductively
+valid: if the premisses are true, then must the conclusion be true too?
+Well, whatever the facts of the case, it is at least conceivable that the Irish are
+a tiny minority of the Catholics in the world. And it could also be that nearly all
+the other (non-Irish) Catholics oppose abortion, and hence most Catholics do,
+even though none of the Irish oppose abortion. But then E(1) and E(2) would
+be true, yet E(3) false. So the truth of the premisses doesn’t by itself absolutely
+guarantee the truth of the conclusion (there are possible situations in which the
+premisses would be true and the conclusion false). Hence the inference step is
+not deductively valid.
+Here’s another argument: is the inference step deductively valid this time?
+F (1) Some philosophy students admire all logicians.
+(2) No philosophy student admires anyone irrational.
+So (3) No logician is irrational.
+With a little thought you should arrive at the right answer here too (we will
+return to this example in Chapter 3).
+Still, at the moment, faced with examples like our last three, all you can do
+is to cast around hopefully, trying to work out somehow or other whether the
+truth of the premisses does guarantee the truth of the conclusion. It would be
+good to be able to proceed more systematically and to have a range of general
+techniques for evaluating arguments for deductive validity. That’s what logical
+theory aims to provide.
+Indeed, ideally, we would like techniques that work mechanically, that can
+be applied to settle questions of validity as routinely as we can settle simple
+arithmetical questions by calculation. We will have to wait to see how far this is
+possible. For the moment, we will just say a little more about what makes any
+kind of more systematic approach possible (whether mechanical or not).
+1.5 Generalizing
+(a) Here again is our first sample mini-argument with its deductively valid
+inference step:
+A (1) All philosophers are eccentric.
+(2) Jack is a philosopher.
+So (3) Jack is eccentric.
+Now compare it with the following arguments:
+5
+
+1 What is deductive logic?
+A0
+(1) All logicians are cool.
+(2) Russell is a logician.
+So (3) Russell is cool.
+A00
+(1) All robins have red breasts.
+(2) Tweety is a robin.
+So (3) Tweety has a red breast.
+A000
+(1) All post-modernists write nonsense.
+(2) Derrida is a post-modernist.
+So (3) Derrida writes nonsense.
+We can keep going on and on, churning out arguments to the same pattern, all
+involving equally valid inference steps.
+It is plainly no accident that these arguments share the property of being
+internally cogent. Comparing these examples makes it clear that the deductive
+validity of the inference step in the original argument A hasn’t anything specific-
+ally to do with philosophers or with the notion of being eccentric. Likewise the
+validity of the inference step in argument A0
+hasn’t anything specifically to do
+with logicians. And so on. There is a general principle involved here:
+From a pair of premisses, one saying that all things of a given kind have a
+certain property, the other saying that a particular individual is indeed of
+that given kind, we can validly infer the conclusion that this individual has
+the property in question.
+(b) However, this wordy version is not the most perspicuous way of representing
+the shared inferential principle at work in the A-family. Focusing on arguments
+expressed in English, we can instead say something like this:
+Any inference step of the form
+All F are G
+n is F
+So: n is G
+is deductively valid.
+Here the letters ‘n’, ‘F’, ‘G’ are being used to help exhibit a skeletal pattern
+of argument. We can think of ‘n’ as standing in for a name for some individual
+person or thing, while ‘F’ and ‘G’ stand in for expressions which pick out kinds
+of things (like ‘philosopher’ or ‘robin’) or properties (like ‘eccentric’). A bit more
+loosely, we can also use ‘is G’ to stand in for other expressions attributing prop-
+erties like ‘has a red breast’ or ‘writes nonsense’. It then doesn’t matter how
+we flesh out the italicized argument template or schema, as we might call it.
+Any sensible enough way of substituting suitable expressions for ‘n’, ‘(is) F’ and
+‘(is) G’, and then tidying the result into reasonable English, will yield another
+argument with a deductively valid inference step.
+Some forms or patterns of inference are deductively reliable, then, meaning
+that every inference step which is an instance of the same pattern is valid. Other
+forms aren’t reliable. Consider the following pattern of inference:
+6
+
+Summary
+Most G are H
+Most H are K
+So: At least some G are K.
+(The choice of letters we use to display a pattern of inference is optional, of
+course! – a point we return to in §3.2(d).) This is the type of inference involved
+in the ‘Irish’ argument E, and we now know that it isn’t trustworthy.
+(c) We said at the outset that logic aims to be a systematic study. We can now
+begin to see how to get some generality into the story. Noting that the same
+form of inference step can feature in many different particular arguments, we
+can aim to examine generally reliable forms of inference. And we can then hope
+to explore how such reliable forms relate to each other and to the particular
+arguments which exploit them, giving us a more systematic treatment. A lot
+more about this in due course.
+1.6 Summary
+We can evaluate a piece of reasoning along two different dimensions. We
+can ask whether its premisses are actually true. And we can ask whether
+the inference from the premisses is internally cogent – i.e., assuming the
+premisses are true, do they really support the truth of the conclusion? Logic
+is concerned with the second dimension of evaluation.
+We are setting aside inductive arguments (and other kinds of non-conclusive
+reasoning). We will be concentrating on arguments involving inference steps
+that purport to be deductively valid. In other words, we are going to be
+concerned with deductive logic, the study of inferences that aim to strictly
+guarantee their conclusions, assuming the truth of their premisses.
+Arguments typically come in families whose members share good or bad
+types of inferential move; by looking at such general patterns or forms of
+inference we can hope to make logic more systematic.
+Exercises 1
+By ‘conclusion’ we do not mean what concludes a passage of reasoning in the sense of
+what is stated at the end. We mean what the reasoning aims to establish – and this
+might in fact be stated at the outset. Likewise, ‘premiss’ does not mean (contrary to
+what the Concise Oxford Dictionary says!) ‘a previous statement from which another
+is inferred’. Reasons supporting a certain conclusion, i.e. the inputs to an inference,
+might well be given after that target conclusion has been stated. Note too that the
+move from supporting reasons to conclusions can be signalled by inference markers
+other than ‘so’.
+What are the premisses, inference markers, and conclusions of the following argu-
+ments? Which of these arguments do you suppose involve deductively valid reasoning?
+Why? (Just improvise, and answer the best you can!)
+7
+
+1 What is deductive logic?
+(1) Most politicians are corrupt. After all, most ordinary people are corrupt –
+and politicians are ordinary people.
+(2) Anyone who is well prepared for the exam, even if she doesn’t get an A grade,
+will at least get a B. Jane is well prepared, so she will get at least a B grade.
+(3) John is taller than Mary and Jane is shorter than Mary. So John is taller than
+Jane.
+(4) At eleven, Fred is always either in the library or in the coffee bar. And as-
+suming he’s in the coffee bar, he’s drinking an espresso. Fred was not in the
+library at eleven. So he was drinking an espresso then.
+(5) The Democrats will win the election. There’s only a week to go. The polls
+put them 20 points ahead, and a lead of 20 points with only a week to go to
+polling day can’t be overturned.
+(6) Dogs have four legs. Fido is a dog. Therefore Fido has four legs.
+(7) Jekyll isn’t the same person as Hyde. The reason is that no murderers are
+sane – but Hyde is a murderer, and Jekyll is certainly sane.
+(8) All the slithy toves did gyre and gimble in the wabe. Some mome raths are
+slithy toves. Hence some mome raths did gyre and gimble in the wabe.
+(9) Some but not all philosophers are logicians. All logicians are clever. Hence
+some but not all philosophers are clever.
+(10) No experienced person is incompetent. Jenkins is always blundering. No com-
+petent person is always blundering. Therefore Jenkins is inexperienced.
+(11) Many politicians take bribes. Most politicians have extra-marital affairs. So
+many people who take bribes have extra-marital affairs.
+(12) Kermit is green all over. Hence Kermit is not red all over.
+(13) Every letter is in a pigeonhole. There are more letters that there are pigeon-
+holes. So some pigeonhole contains more than one letter.
+(14) There are more people than there are hairs on anyone’s head. So at least two
+people have the same number of hairs on their head.
+(15) Miracles cannot happen. Why? Because, by definition, a miracle is an event
+incompatible with the laws of nature. And everything that happens is always
+consistent with the laws of nature.
+(16) (Lewis Carroll) No interesting poems are unpopular among people of real
+taste. No modern poetry is free from affectation. All your poems are on the
+subject of soap bubbles. No affected poetry is popular among people of real
+taste. Only a modern poem would be on the subject of soap bubbles. Therefore
+none of your poems are interesting.
+(17) ‘If we found by chance a watch or other piece of intricate mechanism we
+should infer that it had been made by someone. But all around us we do find
+intricate pieces of natural mechanism, and the processes of the universe are
+seen to move together in complex relations; we should therefore infer that
+these too have a maker.’
+(18) ‘I can doubt that the physical world exists. I can even doubt whether my
+body really exists. I cannot doubt that I myself exist. So I am not my body.’
+8
+
+2 Validity and soundness
+We have introduced the idea of an inference step being deductively valid and,
+equivalently, the idea of some premisses deductively entailing a conclusion. This
+chapter explores this notion of validity/entailment a bit further, though still in
+an informal way. We also emphasize the special centrality of deductive reasoning
+in serious inquiry.
+2.1 Validity defined more carefully
+(a) We said in §1.3 that an inference step is deductively valid if it is completely
+watertight – in other words, assuming that the inference’s premisses are true, its
+conclusion is absolutely guaranteed to be true as well.
+But talk of an inference being ‘watertight’ and talk of a conclusion being
+‘guaranteed’ to be true is too metaphorical for comfort. So – now dropping
+the explicit ‘deductively’ – here is a less metaphorical definition, already hinted
+at:
+An inference step is valid if and only if there is no possible situation in
+which its premisses would be true and its conclusion false. Equivalently, in
+such a case, we will say that the inference’s premisses entail its conclusion.
+Take the plural ‘premisses’, here and in similar statements, to cover the one-
+premiss case too. Then this definition characterizes what is often called the
+classical concept of validity. It is, however, only as clear as the notion of a
+‘possible situation’. So we certainly need to pause over this.
+(b) Consider the following bit of reasoning:
+A Jo jumped out of a twentieth floor window (without parachute,
+safety net, etc.) and fell unimpeded onto a concrete pavement. So
+she was injured.
+Let’s grant that, with the laws of nature as they are, there is no way in which the
+premiss could be true and the conclusion false (assume that we are talking about
+here on Earth, that Jo is a human, not a beetle, etc.). In the actual world, falling
+unimpeded onto concrete from twenty floors up will always produce serious – very
+probably fatal – injury. Does that make the inference from A’s premiss to its
+conclusion valid?
+9
+
+2 Validity and soundness
+No. It isn’t, let’s agree, physically possible in our actual circumstances to jump
+without being injured. But we can coherently, without self-contradiction, con-
+ceive of a situation in which the laws of nature are different or are miraculously
+suspended, and someone jumping from twenty floors up can float delicately down
+like a feather. We can imagine a capricious deity bringing about such a situation.
+In this very weak sense, it is possible that A’s premiss could be true while its
+conclusion is false. And that is enough for the inference to be deductively invalid.
+(c) So our definition of validity is to be read like this: a deductively valid infer-
+ence is one where it is not possible even in the most generously inclusive sense
+– roughly, it is not even coherently conceivable – that the inference’s premisses
+are true and its conclusion false.
+Let’s elaborate. We ordinarily talk of many different kinds of possibility –
+about what is physically possible (given the laws of nature), what is techno-
+logically possible (given our engineering skills), what is politically possible (given
+the make-up of the electorate), what is financially possible (given the state of
+your bank balance), and so on. These different kinds of possibility are related in
+various ways. For example, something that is technologically possible has to be
+physically possible, but may not be financially possible for anyone to engineer.
+But note that if some situation is physically possible (or technologically pos-
+sible, etc.) then, at the very least, a description of that situation has to be
+internally coherent. In other words, if some situation is M-ly possible (for any
+suitable modifier ‘M’), then it must be possible in the thin sense that the very
+idea of such a situation occurring isn’t ruled out as nonsense. The notion of poss-
+ibility we need in defining validity is possibility in this weakest, most inclusive,
+sense. And from now on, when we talk in an unqualified way about possibility,
+it is this very weak sense that we will have in mind.
+(d) Kinds of possibility go together with matching kinds of necessity – ‘nec-
+essary’ means ‘not-possibly-not’. For example, it is legally necessary for an en-
+forceable will to be signed if and only if it is not legally possible for a will to
+be enforceable yet not signed. It is physically necessary that massive objects
+gravitationally attract each other if and only if it is not physically possible that
+those objects not attract each other. And so on. Generalizing, we can massage
+such equivalences into the standard form
+It is M-ly necessary that C if and only if it is not M-ly possible that not-C,
+where ‘C’ stands in for some statement, and ‘not-C’ stands in for the denial of
+that statement (so asserting not-C is equivalent to saying it is false that C).
+Likewise, our very weak inclusive notion of possibility goes with a correspond-
+ingly strong notion of necessity: it is necessary that C in this sense just in case
+it is not even weakly possible that not-C. Putting it another way,
+It is necessarily true that C if and only if it is true that C in every possible
+situation, in our most inclusive sense of ‘possible’.
+10
+
+Consistency and equivalence
+From now on, when we talk in an unqualified way about necessity, it is this very
+strong sense that we will have in mind.
+And yes, being necessarily true is a very strong requirement, as strong as can
+be. However, it is one that can be met in some cases. For example, it is necessary
+in this sense that Jill is not both married and unmarried (at the same time, in
+the same jurisdiction). It is necessary in our strong sense that all triangles have
+three sides (in any coherently conceivable situation, the straight-sided figures
+with three internal angles are three-sided). Again, it is necessary that whenever
+a mother smiles, a parent smiles.
+It is equally necessary that if all philosophers are eccentric and Jack is a
+philosopher, then Jack is eccentric. And this last example illustrates a general
+point, which gives us an equivalent definition of deductive validity:
+An inference step is valid if and only if it is necessary, in the strongest
+sense, that if the inference’s premisses are true, so is its conclusion. For
+short, valid inferences are necessarily truth-preserving.
+2.2 Consistency and equivalence
+We need a term for the kind of thing that can feature as a premiss or conclusion
+in an argument – let’s use the traditional ‘proposition’.
+We will return in §§7.3–7.5 to consider the tricky question of the nature of
+propositions: for the moment, we just assume that propositions can sensibly be
+said to be true or false in various situations (unlike commands, questions, etc.).
+That’s all we need, if we are to introduce two more notions that swim in the same
+conceptual stream as the notion of validity – two notions which again concern
+the truth of propositions across different possible situations.
+(a) First, we will say:
+One or more propositions are (jointly) inconsistent if and only if there is no
+possible situation in which these propositions are all true together.
+Or to put it another way, some propositions are (jointly) consistent if and only
+if there is a possible situation in which they are all true together. Both times,
+we mean ‘possible’ in the weakest, most inclusive, sense.
+For example, taken together, the three propositions All philosophers are ec-
+centric, Jack is a philosopher and Jack is not eccentric are jointly inconsistent.
+But any two of them are consistent, as is any one of them taken by itself.
+Suppose that an inference is valid, meaning that there is no possible situation
+in which its premisses would be true and its conclusion false. Given our new
+definition, this is equivalent to saying that the premisses and the denial of the
+conclusion are jointly inconsistent. We can therefore offer another definition of
+the classical conception of validity which is worth highlighting:
+11
+
+2 Validity and soundness
+An inference step is valid if and only if its premisses taken together with
+the denial of the conclusion are inconsistent.
+This means that when we develop logical theory it matters little whether we
+take the notion of validity or the notion of consistency as fundamental.
+(b) Here is the second new notion we want:
+Two propositions are equivalent if and only if they are true in exactly the
+same possible situations.
+Again this is closely tied to the notion of a valid inference, as follows:
+The propositions A and B are equivalent if and only if A entails B and B
+entails A.
+Why so? Suppose A and B are equivalent. Then in any situation in which A
+is true, B is true – i.e. A entails B. Exactly similarly, B entails A. Conversely,
+suppose A entails and is entailed by B; then in any situation in which A is true,
+B is true and vice versa – i.e. A and B are equivalent.
+2.3 Validity, truth, and the invalidity principle
+(a) To assess whether an inference step is deductively valid, it is usually not
+enough to look at what is the case in the actual world; we also need to consider
+alternative possible situations, alternative ways things might conceivably have
+been – or, as some say, alternative possible worlds.
+Take, for example, the following argument:
+B (1) No Welshman is a great poet.
+(2) Shakespeare is a Welshman.
+So (3) Shakespeare is not a great poet.
+The propositions here are all false about the actual world. But that doesn’t settle
+whether the premisses of B entail its conclusion. In fact, the inference step here
+is valid; there is no situation at all – even a merely possible one, in the weakest
+sense – in which the premisses would be true and the conclusion false. In other
+words, any possible situation which did make the premisses true (Shakespeare
+being brought up some miles to the west, and none of the Welsh, now including
+Shakespeare, being good at verse) would also make the conclusion true.
+Here are two more arguments stamped out from the same mould:
+C (1) No human being is a dinosaur.
+(2) Bill Clinton is a human being.
+So (3) Bill Clinton is not a dinosaur.
+D (1) No one whose middle name is ‘William’ is a Democrat.
+(2) George W. Bush’s middle name is ‘William’.
+So (3) George W. Bush is not a Democrat.
+12
+
+Validity, truth, and the invalidity principle
+These two arguments involve valid inferences of the same type – in case C taking
+us from true premisses to a true conclusion, in case D taking us, as it happens,
+from false premisses to a true conclusion.
+You might wonder about the last case: how can a truth be validly inferred
+from two falsehoods? But note again: validity is only a matter of internal cogency.
+Someone who believes D(3) on the basis of the premisses D(1) and D(2) would be
+using a reliable form of inference, but they would be arriving at a true conclusion
+by sheer luck. Their claimed grounds D(1) and D(2) for believing D(3) would
+have nothing to do with why D(3) in fact happens to be true. (Aristotle noted
+the point. Discussing valid arguments with false premisses, he remarks that
+the conclusion may yet be correct, but “only in respect to the fact, not to the
+reason”.)
+There can be mixed cases too, where valid inferences have some true and some
+false premisses. So, allowing for these, we have in summary:
+A valid inference can have actually true premisses and a true conclusion,
+(some or all) actually false premisses and a false conclusion, or (some or all)
+false premisses and a true conclusion.
+The only combination ruled out by the definition of validity is a valid infer-
+ence step’s having all true premisses and yet a false conclusion. Deductive
+validity is about the necessary preservation of truth – and therefore a valid
+inference step cannot take us from actually true premisses to an actually
+false conclusion.
+That last point is worth really emphasizing. Here’s an equivalent version:
+The invalidity principle An inference step with actually true premisses and
+an actually false conclusion must be invalid.
+We will see in Chapter 5 how this principle gets to do important work when
+combined with the fact that arguments come in families sharing the same kind
+of inference step.
+(b) So much for the valid inference steps. What about the invalid ones? What
+combinations of true/false premisses and true/false conclusions can these have?
+An invalid inference step can have any combination of true or false premisses
+and a true or false conclusion.
+Take for example the following silly argument:
+E (1) My mother’s maiden name was ‘Moretti’.
+(2) Every computer I’ve ever bought is a Mac.
+So (3) The Pavel Haas Quartet is my favourite string quartet.
+This is invalid: there is a readily conceivable situation in which the premisses
+are true and conclusion false. But what about the actual truth/falsity of the
+premisses and conclusion? I’m not going to say. Any combination of actually
+true or false premisses and a true or false conclusion is quite compatible with
+the invalidity of the hopeless inferential move here.
+13
+
+2 Validity and soundness
+So note: having true premisses and a false conclusion is enough to make an
+inference invalid – in other words, it is a sufficient condition for invalidity. But
+that isn’t required for being invalid – it isn’t a necessary condition.
+2.4 Inferences and arguments
+(a) So far, we have spoken of inference steps in arguments as being valid or
+invalid. But it is more common simply to describe arguments as being valid or
+invalid. In this usage, we say that an argument is valid if and only if the inference
+step from its premisses to its conclusion is valid. (Or at least, that’s what we
+say about one-step arguments like the toy examples we’ve been looking at: we’ll
+consider multi-inference arguments later.)
+Talking of valid arguments in this way is absolutely standard. But it can
+mislead beginners. After all, saying that an argument is ‘valid’ can sound like an
+all-in endorsement. So let’s stress the point: to say that a (one-step) argument
+is valid in our sense is only to commend the cogency of the inferential move
+between premisses and conclusion, is only to say that the conclusion really does
+follow from the premisses. A valid argument must be internally cogent, but can
+still have premisses that are quite hopelessly false.
+For example, take this argument:
+F (1) Whatever Donald Trump says is true.
+(2) Donald Trump says that the Flying Spaghetti Monster exists.
+So (3) It is true that the Flying Spaghetti Monster exists.
+Since the inference step here is evidently valid, this argument counts as valid,
+in our standard usage. Which might well strike the unwary as a distinctly odd
+thing to say!
+You just have to learn to live with this way of speaking of valid arguments. But
+then we need, of course, to have a different term for arguments that do deserve
+all-in endorsement – arguments which both start from truths and proceed by
+deductively cogent inference steps. The usual term is ‘sound’. So:
+A (one-step) argument is valid if and only if the inference step from the
+premisses to the conclusion is valid.
+A (one-step) argument is sound if and only if it has all true premisses and
+the inference step from those premisses to the conclusion is valid.
+A few older texts use ‘sound’ to mean what we mean by ‘valid’. But everyone
+agrees there is a key distinction to be made between mere deductive cogency
+and the all-in virtue of making a cogent inference and having true premisses;
+there’s just a divergence over how this agreed distinction should be labelled.
+(b) When we are deploying deductive arguments, we typically want our argu-
+ments to be sound in the sense we just defined. But not always! For we sometimes
+want to argue, and argue absolutely compellingly, from premisses that we don’t
+14
+
+‘Valid’ vs ‘true’
+believe to be all true. For example, we might aim to deduce some obviously false
+consequence from premisses which we don’t accept, in the hope that a disputant
+will agree that this consequence has to be rejected and so come to agree with us
+that the premisses aren’t all true. Sometimes we even want to argue compellingly
+from premisses we believe are inconsistent, precisely in order to bring out their
+inconsistency.
+(c) Note three easy consequences of our definition of soundness:
+(1) any sound argument has a true conclusion;
+(2) no pair of sound arguments can have conclusions inconsistent with each
+other;
+(3) no sound argument has inconsistent premisses.
+Why do these claims hold? For the following reasons:
+(10
+) A sound argument starts from true premisses and involves a necessar-
+ily truth-preserving inference move – so it must end up with a true
+conclusion.
+(20
+) Since a pair of sound arguments will have a pair of true conclusions,
+this means that the conclusions are true together. If they actually are
+true together, then of course they can be true together. And if they
+can be true together then (by definition) the conclusions are consistent
+with each other.
+(30
+) Since inconsistent premisses cannot all be true together, an argument
+starting from those premisses cannot satisfy the first of the conditions
+for being sound.
+Note though that if we replace ‘sound’ by ‘valid’ in (1) to (3), the claims become
+false. More about valid arguments with inconsistent premisses in due course.
+(d) What about arguments where there are intermediate inference steps be-
+tween the initial premisses and the final conclusion (after all, real-life arguments
+very often have more than one inference step)? When should we say that they
+are deductively cogent?
+As a first shot, we can say that such extended arguments are valid when each
+inference step along the way is valid. But we will see in §4.4 that more needs to
+be said. So we’ll hang fire on the question of deductive cogency for multi-step
+arguments until then.
+2.5 ‘Valid’ vs ‘true’
+Let’s pause for a brief terminological sermon, one which is important enough to
+be highlighted! The propositions that occur in arguments as premisses and con-
+clusions are assessed for truth / falsity. Inference steps in arguments are assessed
+for validity / invalidity. These dimensions of assessment, as we have stressed,
+are fundamentally different. We should therefore keep the distinction carefully
+marked. Hence:
+15
+
+2 Validity and soundness
+Despite the common misuse of the terms, resolve to never again say that
+a premiss or conclusion or other proposition is ‘valid’ when you mean it is
+true. And never again say that an argument is ‘true’ when you mean that
+it is valid (or sound).
+2.6 What’s the use of deduction?
+(a) As we noted before, deductively valid inferences are not the only acceptable
+inferences. Concluding that Jo is injured from the premiss she fell twenty storeys
+onto concrete is of course perfectly sensible. Reasoning of this kind is very often
+reliable enough to trust your life to: the premisses may render the conclusion a
+certainty for all practical purposes. But such reasoning isn’t deductively valid.
+Now consider a more complex kind of inference. Take the situation of the de-
+tective, Sherlock let’s say. Sherlock assembles a series of clues and then solves the
+crime by an inference to the best explanation (an old term for this is ‘abductive’
+reasoning). In other words, the detective arrives at some hypothesis that best
+accommodates all the strange events and bizarre happenings. In the ideally sat-
+isfying detective story, this hypothesis strikes us (once revealed) as obviously
+giving the right explanation – why didn’t we think of it? Thus: why is the
+bed bolted to the floor so it can’t be moved? Why is there a useless bell rope
+hanging by the bed? Why is the top of the rope fixed near a ventilator grille
+leading through into the next room? What is that strange music heard at the
+dead of night? All the pieces fall into place when Sherlock infers a dastardly
+plot to kill the sleeping heiress in her unmovable bed by means of a poisonous
+snake, trained to descend the rope through the ventilator grille in response to
+the snake-charmer’s music. But although this is an impressive ‘deduction’ in one
+everyday sense of the term, it is not deductively valid reasoning in the logician’s
+sense. We may have a number of clues, and the detective’s hypothesis H may
+be the only plausible explanation we can find: but in the typical case it won’t
+be a contradiction to suppose that, despite the way all the evidence stacks up,
+hypothesis H is actually false. That won’t be an inconsistent supposition, only
+perhaps a very unlikely one. Hence, the detective’s plausible ‘deductions’ are not
+(normally) valid deductions in the logician’s sense.
+Now, if our inductive reasoning about the future on the basis of the past is not
+deductive, and if inference to the best explanation is not deductive either, you
+might well ask: just how interesting is the idea of deductively valid reasoning? To
+make the question even more worrisome, consider that paradigm of systematic
+rationality, scientific reasoning. We gather data, and try to find the best theory
+that fits; rather like the detective, we aim for the best explanation of the actually
+observed data. But a good theory goes well beyond merely summarizing the data.
+In fact, it is precisely because the theory goes beyond what is strictly given in
+the data that the theory can be used to make novel predictions. Since the excess
+content isn’t guaranteed by the data, however, the theory cannot be validly
+deduced from observation statements.
+16
+
+An illuminating circle?
+So again you well might very well be inclined to ask: if deductive inference
+doesn’t feature even in the construction of scientific theories, why should it be
+particularly interesting? True, it might be crucial for mathematicians – but what
+about the rest of us?
+(b) But that’s far too quick! We can’t simply deduce a scientific theory from
+the data it is based on. However, it doesn’t at all follow that deductive reasoning
+plays no essential part in scientific reasoning.
+Here’s a picture of what goes on in science. Inspired by patterns in the data,
+or by models of the underlying processes, or by analogies with other phenom-
+ena, etc., we conjecture that a certain theory is true. Then we use the theory
+(together with assumptions about ‘initial conditions’, etc.) to deduce a range
+of testable predictions. The first stage, the conjectural stage, may involve flair
+and imagination, rather than brute logic, as we form our hypotheses. But at
+the second stage, having made our conjectures, we need to infer testable con-
+sequences; and now this does involve deductive logic. For we need to examine
+what else must be true if the hypothesized theory is true: we want to know what
+our theory deductively entails. Then, once we have deduced testable predictions,
+we can seek to test them. Often our predictions prove to be false. We have to
+reject the theory – or else we have to revise it to accommodate the new data,
+and then go on to deduce more testable consequences. The process is typically
+one of repeatedly improving and revising our hypotheses, deducing consequences
+which we can test, and then refining the hypotheses again in the light of test
+results.
+This so-called hypothetico-deductive model of science (which highlights the
+role of deductive reasoning from theory to predictions) no doubt needs a lot of
+development and amplification and refinement. But with science thus conceived,
+we can see why deduction is absolutely central to the enterprise after all.
+And what goes for science, narrowly understood, goes for rational inquiry more
+widely: deductive reasoning may not be the whole story, but it is an ineliminable
+core. Whether we are doing physics or metaphysics, mathematics or moral phi-
+losophy, worrying about climate change or just the next election, we need to
+think through what our assumptions logically commit us to, and know when
+our reasoning goes wrong. That’s why logic, which teaches us how to appraise
+passages of reasoning for deductive validity, matters.
+2.7 An illuminating circle?
+Aristotle wrote in his Prior Analytics that “a deduction is speech (logos) in
+which, certain things having been supposed, something . . . results of necessity
+because of their being so”. Our own definition – an argument is valid just if there
+is no possible situation in which its premisses would be true and its conclusion
+false – picks up the idea that correct deductions are necessarily truth-preserving.
+And we have tried to say enough to convey an initial understanding of this idea,
+and to give a sense of the central importance of deductively valid reasoning.
+17
+
+2 Validity and soundness
+Note, though, that – as we explained how to understand our classical definition
+of validity – we in effect went round in a rather tight circle of interconnected
+ideas. We first defined validity in terms of what is possible, where we are to
+understand ‘possible’ in the weakest, most inclusive, sense. We then further
+elucidated this relevant weak notion of possibility in terms of what is coherently
+conceivable. But what is it for a situation to be coherently conceivable? A min-
+imal condition would seem to be that a story about the conceived situation
+must not involve some hidden self-contradiction. Which presumably is to be
+understood, in the end, as meaning that we cannot validly deduce a contradiction
+from the story. So now it seems that we have defined deductive validity in a way
+that needs to be explained, at least in part, by invoking the notion of a valid
+deduction. How concerning is this?
+This kind of circularity is often unavoidable when we are trying to elucidate
+some really fundamental web of concepts. Often, the best we can do is start
+with a rough-and-ready, partial, grasp of various ideas, and then aim to draw
+out their relationships and make distinctions, clarifying and sharpening the ideas
+as we explore the web of interconnected notions – so going round, we hope, in
+an illuminating circle. In the present case, this is what we have tried to do as we
+have illustrated and explained the notion of deductive validity and interrelated
+notions. We have at least said enough, let’s hope, to get us started and to guide
+our investigations over the next few chapters.
+Still, notions of necessity and possibility do remain genuinely puzzling. So
+– before you worry that we are starting to build the house of logic on shaky
+foundations – we should highlight that, looking ahead,
+We will later be giving sharp technical definitions of notions of validity for
+various special classes of argument, definitions which do not directly invoke
+troublesome notions of necessity/possibility.
+These definitions will, however, remain recognizably in the spirit of our prelim-
+inary elucidations of the classical concept.
+2.8 Summary
+Inductive arguments from past to future, and inferences to the best explan-
+ation, are not deductive; but the hypothetico-deductive picture shows why
+there can still be a crucial role for deductive inference in scientific and other
+empirical inquiry.
+Our preferred definition of deductive validity is: an inference step is valid if
+and only if there is no possible situation in which its premisses are true and
+the conclusion false. Call this the classical conception of validity.
+The notion of possibility involved in this definition is the weakest and most
+inclusive.
+18
+
+Exercises 2
+Equivalently, a valid inference step is necessarily truth-preserving, in the
+strongest sense of necessity. NB: being ‘necessarily truth-preserving’ (this is
+a useful shorthand we will make much use of) is defined by a conditional:
+necessarily, if the premisses are true, so is the conclusion.
+A one-step argument is valid if and only if its inference step is valid. An
+argument which is valid and has true premisses is said to be sound.
+Exercises 2
+(a) Which of the following claims are true and which are false? Explain why the true
+claims hold good, and give counterexamples to the false claims.
+(1) The premisses and conclusion of an invalid argument must together be incon-
+sistent.
+(2) If an argument has false premisses and a true conclusion, then the truth of
+the conclusion can’t really be owed to the premisses: so the argument cannot
+really be valid.
+(3) Any inference with actually true premisses and a true conclusion is truth-
+preserving and so valid.
+(4) You can make a valid argument invalid by adding extra premisses.
+(5) You can make a sound argument unsound by adding extra premisses.
+(6) You can make an invalid argument valid by adding extra premisses.
+(7) If some propositions are consistent with each other, then adding a further
+true proposition to them can’t make them inconsistent.
+(8) If some propositions are jointly inconsistent, then whatever propositions we
+add to them, the resulting propositions will still be jointly inconsistent.
+(9) If some propositions are jointly consistent, then their denials are jointly in-
+consistent.
+(10) If some propositions are jointly inconsistent, then we can pick any one of them,
+and validly infer that it is false from the remaining propositions as premisses.
+(b*) Show that
+(1) If A entails C, and C is equivalent to C0
+, then A entails C0
+.
+(2) If A entails C, and A is equivalent to A0
+, then A0
+entails C.
+(3) If A and B entail C, and A is equivalent to A0
+, then A0
+and B entail C.
+Can we therefore say that ‘equivalent propositions behave equivalently in arguments’?
+19

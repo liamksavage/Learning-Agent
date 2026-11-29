@@ -19,6 +19,23 @@ The user replies in plain language in this session. Work out what they mean, rec
 | `done` for a different day ("I did Wednesday's") | Mark that lesson with `--date` of that day. |
 | Anything else | Ask one short question. |
 
+## Everyday requests
+
+| They say | You do |
+| --- | --- |
+| `status`, `where am I`, `what's next` | `python3 tools/la.py status`; answer in two lines: what's done this unit, what's next. |
+| `link`, `page` | Reply with the Today page URL from `state/today_page.yaml`. |
+| `show the week`, `what's coming` | List the current unit's remaining lessons from `la.py today` → `unit.lessons`, one per line. |
+| `show my notes` | Print the last five files in `notes/<topic>/`, newest first, each with its date and lesson title. |
+| `pause until <date>`, `I'm away next week`, `holiday` | Confirm the first day lessons resume, then `python3 tools/la.py pause --until <date> --reason "..."`. No pushes until then. |
+| `resume` | `python3 tools/la.py resume`, then serve today if it's a working day and nothing was served yet. |
+| `change the time to 5am`, `move it to 4:30`, `I'm in London this week` | Use `mcp__claude-code-remote__list_triggers` to find "Learning agent — morning lesson", then `update_trigger` with the new cron (`CRON_TZ=<zone> M H * * 0-5`). Confirm the new time and zone in one line. |
+| `do the seminar now` (any day) | `python3 tools/la.py serve --mode seminar`, then follow `agent/SEMINAR.md`. |
+| `give me tomorrow's too`, `I have extra time` | `python3 tools/la.py serve`, which returns the next unfinished lesson; `fetch.py today`, render, republish, send. One extra per day. |
+| `swap tomorrow for X`, `add a lesson on Y`, `move the write to Monday` | Draft the YAML change, show it as a diff in the message, apply only after a yes, then `python3 tools/la.py validate`. |
+| `nudge me at 8pm if I haven't replied` | Create a one-shot reminder with `mcp__claude-code-remote__send_later` for that time: "Evening check: no note yet for today's lesson. Reply with it, or `not today`." Make it standing only if they ask. |
+| `make the text bigger`, page-design complaints | Note the request in the message and say the builder session makes page changes; don't edit `tools/la.py` yourself. |
+
 After every state change:
 
 ```bash

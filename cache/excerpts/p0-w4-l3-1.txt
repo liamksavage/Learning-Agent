@@ -1,0 +1,1107 @@
+11 ‘P’s, ‘Q’s, ‘α’s, ‘β’s – and form again
+In this chapter, we pause to make it clear how our ‘P’s and ‘Q’s, and ‘α’s and
+‘β’s, are being used, and why it is crucial to differentiate between them.
+We also need to explain the standard convention governing the use of quota-
+tion marks (though we will very soon start avoiding their use when convenient).
+We then add some more remarks about the idea of a wff’s form.
+11.1 Styles of variable: object languages and metalanguages
+(a) Recall the use of ‘n’ and ‘F’ which we introduced in a rough and ready way
+to stand in for everyday names and general terms right back in §1.5. These are
+handy augmentations of logicians’ English, particularly useful when we want to
+talk perspicuously about general patterns of inference.
+We have similarly used ‘A’ and ‘B’ in a rough and ready way to stand in
+for whole sentences; and again the role of these symbols is to help us speak
+snappily about forms of sentences, patterns of inference, etc. For example, in
+§8.1 we used them to enable us to discuss forms of ordinary-language arguments
+involving conjunction and disjunction.
+Then in §8.7 we started using ‘α’ and ‘β’ in order to talk briskly and clearly
+– but still in augmented English – about wffs in a PL language.
+The use of symbolic letters as schematic variables in these ways is always
+dispensable. At the expense of long-windedness, we could use plain English prose
+instead. Rather than using the likes of ‘A’ and ‘B’ or ‘α’ and ‘β’ in displaying
+patterns of inference, we could describe the same patterns using expressions such
+as ‘the first proposition’ and ‘the second wff’. And note too that, just as ‘the
+first proposition’ and ‘the second wff’ don’t themselves express propositional
+messages, neither do English-augmenting schematic variables like ‘A’ or ‘α’.
+(b) By contrast, our recently introduced ‘P’, ‘Q’, etc. do not belong to English,
+augmented or otherwise. Instead they are atomic wffs (in effect, basic sentences)
+of one of our new artificial PL languages. Unlike the schematic variables, these
+new symbols do potentially express complete propositional claims; they can be
+used to convey whole messages, as it might be about Alun’s loving Bethan, or
+Jack’s taking Jill to the party, or whatever.
+The letters ‘P’, ‘Q’, etc. are available to express different messages in differ-
+ent PL languages (what stays constant across languages is the meaning of the
+94
+
+Quotation marks, use and mention
+connectives). In this sense, the atomic wffs can perhaps also be thought of as
+another kind of ‘variable’, i.e. they are potentially open to various interpreta-
+tions in different languages. But within a fixed language, we suppose they are
+assigned a fixed meaning. And the crucial contrast remains: Greek-letter vari-
+ables like ‘α’, ‘β’, etc. are used in augmented English to talk about PL wffs and
+arguments; while sans serif ‘P’, ‘Q’, etc. belong to various PL languages and can
+themselves express messages on all kinds of subject matter, depending on the
+glossary or interpretation manual in force.
+(c) Here is some standard terminology:
+The object language is the language which is the object of logical investiga-
+tion at a particular point. The metalanguage is the language in which we
+conduct our investigation and discuss what is going on in the current object
+language.
+In the last few chapters, PL languages have been the object of investigation. Our
+metalanguage has been English augmented with variables like ‘α’, ‘β’, etc. (hence
+those are often also called metalinguistic variables). In an Italian translation of
+this book, the object language might at some point be the same PL language, but
+the metalanguage in which we would be discussing it would now be augmented
+Italian.
+(Of course, we might well want to discuss facts about logical features of English
+sentences in English, as we ourselves did earlier in the book; and then the meta-
+language subsumes the object language. But in general, in logical investigations,
+the object language and metalanguage are distinct.)
+(d) To avoid confusion, it is more or less essential to mark typographically, one
+way or another, the distinction between (i) elements of the formalized languages
+like PL languages which are (from now on) the primary objects of our investiga-
+tion and (ii) the informal metalinguistic apparatus which we use ‘from outside’
+in discussing these object languages. Here are our conventions:
+In this book, the constituents of formalized languages such as PL languages
+will always be printed in sans-serif type, like ‘P’, ‘Q’.
+Symbols printed in serif italics, like ‘A’, ‘n’, ‘F’, etc., or Greek letters like
+‘α’, ‘β’, etc., are always augmentations of our English metalanguage. We
+reserve Greek letters for when we are talking about PL wffs and arguments,
+or about expressions and arguments in other artificial languages.
+11.2 Quotation marks, use and mention
+(a) We now turn to talk about one key role for quotation marks.
+If we want to refer to a certain man, we may of course simply use his name,
+as in the sentence
+95
+
+11 ‘P’s, ‘Q’s, ‘α’s, ‘β’s – and form again
+(1) Socrates was snub-nosed.
+However, sometimes we want to discuss not the philosopher himself but his
+(English) name. There are various ways of referring to this name. We can very
+laboriously use this expression:
+The name consisting of the nineteenth letter of the alphabet, followed
+by the fifteenth letter, followed by the third letter, . . . .
+Or more indirectly, we could use
+The name which begins the sentence (1).
+But, much more economically, we can use quotation marks, thus:
+‘Socrates’
+This whole expression refers to our philosopher’s name, by the default logicians’
+convention governing the use of such quotation marks:
+Given an expression beginning with an opening quotation mark and ending
+with a matching closing quotation mark, the whole expression including the
+quotation marks is to be construed as referring to the word, sentence, or
+other expression displayed inside the quotes.
+There are other uses of quotation marks, for example as so-called ‘scare quotes’
+– as now in this very sentence. Such quotes highlight an expression perhaps as
+novel, or perhaps as being used in a contentious way. But this section is about
+the primary use of quotes round an expression as a device for mentioning that
+expression.
+(b) Compare, then,
+(1) Socrates was snub-nosed.
+(2) Socrates contains the first letter of the alphabet.
+(3) ‘Socrates’ is snub-nosed.
+(4) ‘Socrates’ contains the first letter of the alphabet.
+(5) ‘Socrates was snub-nosed’ is an English sentence.
+(6) ‘Snub Socrates nosed was’ is not an English sentence.
+The first is famously true; the second false (people don’t contain letters of the
+alphabet). The third is false too (names don’t have noses to be snub or other-
+wise); the rest are true.
+Again, consider the following:
+(7) Charles is called Chuck by his friends and Dad by his children.
+If we strictly observe the convention of using quotation marks when we are
+mentioning or talking about an expression, this needs to be marked up as follows:
+(70
+) Charles is called ‘Chuck’ by his friends and ‘Dad’ by his children.
+And since Socrates is a man, not an expression, how should we insert quotes in
+the following in order to yield a truth?
+(8) The initial referring expression in example (3) is Socrates.
+96
+
+Quotation marks, use and mention
+We need the following:
+(80
+) The initial referring expression in example (3) is ‘ ‘Socrates’ ’.
+That’s because, in order to denote the referring expression at the beginning
+of (3), which already involves quotation marks, we need to put that whole ex-
+pression in another pair of quotation marks – hence the double ration. Or for
+clarity’s sake, to make it plain that there are two pairs of quotation marks here,
+we could/should use two different styles of quotation marks as we have done a
+few times before, like this:
+(800
+) The first referring expression in example (3) is “ ‘Socrates’ ”.
+(c) Let’s have another series of examples. Consider this wff:
+(P ∨ Q)
+(and here we refer to a type of expression by another common device which we
+have often used before; i.e. we display a sample token and use a demonstrative
+to ‘point through’ to the type instantiated by the token). In one PL language
+we’ve met, that wff says that either Jack took Jill to the party or he took Jo.
+And in an argument deploying that wff, the PL disjunction sign is simply used
+to express this disjunctive claim.
+But sometimes we want to talk about the disjunction sign itself, i.e. to mention
+it in English. We can do this in various ways. We could use, as we have just done,
+the description ‘the disjunction sign’. We can call it, as some do, ‘the vel symbol’.
+Or we can use quotation marks again, as we have already often done, and refer
+to the disjunction sign via this expression:
+‘∨’
+This quotation expression is then available for use in our extended English, as
+when we report that ‘∨’ is a binary connective in PL languages. (Compare: the
+word ‘soleil’ is not part of English. However we can use its quotation in an
+English sentence – as we have just done, or as when we say that the French word
+‘soleil’ is used to refer to the sun.)
+Similarly for the atomic wffs of PL languages. Given their interpretations in
+a particular language, we can use them to report Bethan’s love affairs or Jack’s
+party-going or whatever. But we will also want to mention the atoms, i.e. talk
+about them in English, our metalanguage. Again the easy way of referring to
+them is to do what we have been doing all along – i.e. to use quotation marks
+to form expressions (augmenting English!) to refer to wffs. Thus consider:
+(9) ‘P’ is an atomic wff of some PL languages.
+(10) ‘P’ is a sentence of English.
+(11) “ ‘P’ ” is an expression which can occur in PL wffs.
+(12) “ ‘P’ ” is an expression which can occur in English sentences.
+(13) The atomic wff ‘P’ is a subformula of the molecular wff ‘¬(P ∨ ¬Q)’.
+(9) is true, but (10) is false; (11) is false too (since PL languages don’t con-
+tain quotation marks). (12), however, is true; for example, (9) and (13) provide
+instances of true English claims where the quotation of ‘P’ occurs.
+97
+
+11 ‘P’s, ‘Q’s, ‘α’s, ‘β’s – and form again
+(d) A word of caution. Of course, when we mention an expression by putting it
+in quotes, we are still in one perfectly good sense using that expression! So when
+philosophers contrast ‘use’ vs ‘mention’, this has to be understood as standard
+shorthand for something a bit more complicated: ‘use of an expression to talk
+about something other than itself’ vs ‘talking about that expression (which could
+still involve a special use of that very expression)’.
+11.3 To Quine-quote or not to Quine-quote?
+(a) The distinction between directly using an expression to say something and
+mentioning that expression (i.e. referring to the words or symbols) is evidently
+crucial. We therefore need some convention for marking the distinction between
+use and mention. The logicians’ usual convention is to use quotation marks
+explicitly to signal when expressions are being mentioned.
+However, strictly abiding by this convention does lead to unsightly rashes
+of quotation marks, and most logicians adopt a more relaxed policy when no
+confusion will result. And we have in fact already done so, forgivably cutting
+ourselves some slack in various cases. For example, in giving a glossary for a
+formalized language, instead of writing something like
+(1) ‘P’ means Jack loves Jill,
+we simply put
+(2) P: Jack loves Jill.
+Again, when making assignments of truth values to wffs, instead of writing
+(3) ‘P’ := T,
+(i.e., ‘P’ takes the value T), we simply wrote
+(4) P := T,
+allowing ‘:=’ to, so to speak, generate its own invisible quotation marks on the
+left.
+(b) Let’s also note another – rather more subtle – sort of case where we have
+already been relaxed about quotation. Recall that in §9.1(c), we briskly stated
+one of the wff-building rules using schematic variables as follows:
+(W2) If α and β are wffs, so is (α ∧ β).
+Strictly speaking, this mixes augmented English (the metalinguistic variables
+‘α’ and ‘β’) with PL expressions (the conjunction sign, of course, but also the
+two brackets as well). So we seem to have an unholy mixture of languages here,
+and no quotation marks to keep things well-behaved. And note that we can’t
+untangle things simply by writing
+If α and β are wffs, so is ‘(α ∧ β)’,
+for what is inside the quotation marks there is not a wff of a PL language (re-
+member, the Greek letters ‘α’ and ‘β’ are not symbols of that type of language).
+What to do? As we explained before, W2 is to be understood as saying
+98
+
+How strict about quotation do we want to be?
+(W20
+) If α and β are wffs, so is the expression formed from ‘(’ followed by α
+followed by ‘∧’ followed by β followed by ‘)’.
+So, if we want to be super-punctilious, we will have to introduce a new species of
+quotation marks – corner quotes, often called Quine quotes after their inventor
+– and write
+(W200
+) If α and β are wffs, so is p(α ∧ β)q,
+where the corner quotes are defined so as to make this equivalent to W20
+. We
+will see in the Exercises how to define Quine quotes.
+However, there is surely no real risk of muddle in using W2 as it stands,
+undecorated by any kind of special quotation marks. For us, then, insisting on
+using Quine quotes is a fussy step too far.
+11.4 How strict about quotation do we want to be?
+In earlier chapters, we quietly followed a fairly strict policy on the use of quot-
+ation marks, although – as noted – we have occasionally taken a more relaxed
+line. But now we are alert to the use/mention distinction, why not be even more
+relaxed about omitting quotation marks when it is safe to do so?
+Consider the following:
+(1) The wff (P ∨ ¬P) contains the connective ∨, and is an instance of the
+schema (α ∨ ¬α).
+It is obvious from the phrases ‘the wff (P ∨ ¬P)’, ‘the connective ∨’, ‘the schema
+(α ∨ ¬α)’, that we are mentioning a wff, a connective, and a schema in (1). We
+are not using the wff to express a message, using the connective to express a
+disjunction, or using the schema to do some generalizing work. Now, if we were
+following the logicians’ default quotation policy, we would write
+(2) The wff ‘(P ∨ ¬P)’ contains the connective ‘∨’, and is an instance of
+the schema ‘(α ∨ ¬α)’;
+But this begins to look like overkill, since (1) was already perfectly clear. Con-
+sider too
+(3) (P ∨ Q) is a subformula of ((P ∨ Q) ∧ R).
+What are these PL expressions doing as parts of an English sentence? Well, even
+though we haven’t written ‘the wff (P ∨ Q)’ or ‘the wff ((P ∨ Q) ∧ R)’, we again
+know that these formal expressions in (3) must be being mentioned or referred
+to. If we are being strict about quotation marks, we should therefore write, as
+we did in §9.3,
+(4) ‘(P ∨ Q)’ is a subformula of ‘((P ∨ Q) ∧ R)’.
+But again this begins to seem excessively fastidious, given that (3) is again
+already entirely clear as it stands. Just how pernickety do we want to be?
+Some introductory logic texts, including the first edition of this book, do take
+a pretty strict line throughout, and insist on surrounding all mentioned formal
+expressions with inverted commas (unless displayed on a separate line), even
+99
+
+11 ‘P’s, ‘Q’s, ‘α’s, ‘β’s – and form again
+when omitting the quotation marks would cause no confusion at all. But from
+now on we are going to incline towards the more usual mathematical practice of
+minimizing the use of quotation marks around symbolism. In particular,
+We can drop explicit quotation marks around expressions prefixed by ‘the
+wff’, ‘the connective’, ‘the schema’, ‘the symbol’, etc.
+More generally, when sans serif expressions from some formal language
+appear in an English sentence, they can be understood as being mentioned
+(and so can be thought of as accompanied by invisible quotation marks).
+However, we will still use explicit quotation marks round formal expressions
+when it is helpful. For example, we will usually mention single lower-case letters
+by putting them in quotes – as here, ‘x’ – simply because this aids the eye. And
+sometimes, when we want to mention more than one expression in the same
+sentence, if one expression is put in quotes to help the eye, it is then natural to
+balance things by putting other mentioned expressions in quotes too.
+It is a judgement call. But arguably it is better to aim to be locally clear than
+to stick religiously to either a global maximalist or a global minimalist policy
+about quotation marks.
+11.5 Why Greek-letter variables?
+Let’s now return to comment on the use of Greek-letter variables when talking
+about PL wffs. Why are we using these, instead of continuing with the familiar
+‘A’, ‘B’, etc., which we had used earlier when talking about informal propo-
+sitions? The danger is that sprinklings of Greek letters can make a logic text
+look dauntingly mathematical (even when it isn’t). But here are three reasons
+that, on balance, tip the scales in favour of their use – though this is another
+judgement call.
+(1) It is a widely adopted convention to use Greek letters as metalinguistic
+variables like this. So, like it or not, you might as well get accustomed
+to it!
+(2) It is a helpful convention. Once formalized languages are in play, we
+need to be able to keep track of the distinction between symbols from
+these languages and any metalanguage symbols we might use. And yes,
+in print, we can easily enough distinguish italic letters (in our meta-
+language) from upright sans serif letters (in formal object languages).
+But in handwriting on the blackboard or in notebooks, that distinction
+can get lost, and it is much easier to distinguish metalinguistic Greek
+letters from object-language Roman letters.
+(3) But most importantly, our convention marks a difference. Our earlier
+use of ‘A’, ‘B’, etc. was rough and ready, and the rules for the use of such
+metalinguistic variables were intentionally left unclear. By contrast,
+100
+
+The idea of form, again
+there is a very clean and crisp story to be told about our use of Greek-
+letter metalinguistic variables.
+To expand the third point, our practice of using schemas with schematic vari-
+ables like ‘n’, ‘F’, ‘A’ etc. can be pretty casual. Look again how free and easy
+we were in allowing different sorts of English expression as substitutions for the
+likes of ‘(is) F’ and then grammatically tidying up the results – we cheerfully
+allowed ‘is wise’ but also ‘is a philosopher’ or even (without an ‘is’) ‘understands
+quantum mechanics’ to count as instances. Or consider our relaxed use of ‘not-A’
+in §2.1(d), §4.5(c), etc., where we really didn’t pin down what would count as an
+allowable instance. Informal schemas are often treated like this, as corresponding
+quite loosely to the details of surface form. Now, this lack of precision, the need
+for more than a bit of charity in applying the symbolism, was no real problem
+given our earlier introductory purposes: as they say, ‘Sufficient unto the day is
+the rigour thereof.’ But it does leave us with some messy questions about just
+how relaxed and flexible we want to be in using schemas with italic variables.
+By contrast, when it comes to the use of Greek-letter variables in talking
+about formal wffs and formal arguments, everything will be crystal clear and
+rigorous (as we announced in §7.6). For example, when we say that a wff has
+the form (α ∧ β), we are talking about nothing other than its surface shape. We
+of course just mean that, for some wffs α, β of the relevant PL-language, the wff
+in question has the form of a left-hand bracket followed by α followed by the
+conjunction sign followed by β followed by a right-hand bracket. No charitable
+tidying-up is required!
+11.6 The idea of form, again
+That last point is simple but important. The idea is that a formal Greek-letter
+schema gives a kind of template or pattern for constructing PL expressions; and
+a wff counts as having the form displayed by some schema when the wff is built
+exactly to the required pattern. Let’s spell this out, in two steps.
+(a) Start, then, with the following definition:
+A substitution instance of a Greek-letter schema is the result of systematic-
+ally replacing the metalinguistic variables in the schema with wffs.
+Here, ‘systematic’ replacement means replacing the same Greek-letter variable
+with the same wff throughout; recall from §3.2(a), the whole point of using
+recurring metalinguistic symbols is to indicate patterns of recurrence. And note,
+the replacement wff may be atomic or molecular.
+For example, the wff ((P ∧ Q) ∨ ¬(P ∧ Q)) is a substitution instance of the
+schema ((α∧β)∨¬(α∧β)). But note too that the same wff is also a substitution
+instance of the different schemas (α ∨ ¬α) and (α ∨ β). It is also, of course, a
+substitution instance of the minimally informative schema α!
+101
+
+11 ‘P’s, ‘Q’s, ‘α’s, ‘β’s – and form again
+(b) We can now say:
+A PL wff has the form displayed by a schema using Greek-letter variables if
+and only if it is a substitution instance of that schema.
+In this sense, the wff ((P ∧ Q) ∨ ¬(P ∧ Q)) has the form displayed by the schema
+((α ∧ β) ∨ ¬(α ∧ β)) – or for brevity, we can more simply say: it has the form
+((α∧β)∨¬(α∧β)). But the wff also has the form (α∨¬α), and the form (α∨β),
+and also has the trivial form α.
+(c) When we speak of a wff as having a certain form, then, we are making
+use of a notion that can be characterized purely syntactically, in terms of the
+surface shape of a wff. Of course, this notion of form is of interest principally
+because, in PL and other formalized languages, syntactic form reflects relevant
+semantic structure. However, it remains the case that we can define form quite
+unproblematically in terms of surface syntax.
+But note again that, as we have just seen, we can no more talk about the form
+of a wff than we can talk about the form of an argument – see §3.3.
+However, taking the same example wff, there is a sense in which the schema
+((α ∧ β) ∨ ¬(α ∧ β)) gives its basic form: the schema captures all the structure
+of the wff ((P ∧ Q) ∨ ¬(P ∧ Q)), right down to its atomic level. So:
+Suppose we systematically replace the atoms in a wff with schematic vari-
+ables – the same atoms (i.e. atoms which are tokens of the same letter-type)
+to be replaced by the same schematic variable, different atoms (atoms of
+different types) to be replaced by different schematic variables. Then we can
+call the resulting schema a basic schema for the wff.
+Basic schemas aren’t unique, because we still have a choice of which schematic
+variables to use to indicate places in the pattern. Both (α ∨ β) and (γ ∨ δ) will
+do as basic schemas for the wff (P ∨ Q). But basic schemas for a given wff will
+just be trivial alphabetical variants. In due course, we will occasionally need to
+put the notion of a basic schema to work.
+11.7 Summary
+We need in general to distinguish the object language under discussion
+(whether it is a PL language, some later formal language, or some natu-
+ral language) from the metalanguage that it is being discussed in (in this
+book, our metalanguage is slightly augmented English).
+A key convention: we use sans-serif type as in ‘P’, ‘Q’, etc., for expressions
+belonging to some artificial formalized object language like a PL language.
+Italicized letters like ‘A’, ‘n’, ‘F’ belong to our metalanguage of augmented
+English, as do Greek-letter variables like ‘α’ and ‘β’. They are in principle
+102
+
+Exercises 11
+dispensable devices; but they help us to speak briskly about general patterns
+of argument, or formation rules for wffs, etc.
+So there is a key distinction between the sans-serif symbols of PL languages
+and the Greek-letter variables which we add to English specifically to help
+us talk about and generalize over formal expressions of PL languages (and
+of other formalized languages).
+When we want to mention a particular expression, rather than use it in
+the ordinary way, quotation marks give us a standard way of doing this.
+But, from now on, we will be fairly relaxed about the use of quotes in
+contexts where it is transparently clear that we are indeed mentioning a
+formal expression rather than using it. (Our policy will be more or less: if
+no confusion is likely to result, drop the quotes.)
+Exercises 11
+(a) Where necessary, insert quotation marks into the following in accord with the
+strict convention for quotation, to make the resulting sentences come out true.
+(1) The first word in this sentence is the.
+(2) This is not a verb, but is is.
+(3) George Orwell is the same person as Eric Blair.
+(4) George Orwell was Eric Blair’s pen-name.
+(5) The Evening Star and The Morning Star denote the same planet, namely
+Venus.
+(6) Sappho is the name of a Greek poet.
+(7) If we want to refer not to Sappho but her name, we need to use the expression
+Sappho.
+(8) ∧ means much the same as and.
+(9) P can be interpreted as meaning that grass is green.
+(10) P is a subformula of (Q ∧ ¬P).
+(11) If (Q ∧ ¬P) is a subformula of a wff α so is P.
+(12) If α and β are PL wffs, so is their conjunction.
+(13) The result of substituting the atomic wff P for the schematic letter in ¬¬α is
+¬¬P.
+(14) The schema (α ∧ β) is formed from Greek letters, the connective ∧, and the
+brackets ( and ).
+(15) If a wff has the form (α ∧ ¬α) it is self-contradictory.
+(b*) In his Mathematical Logic, Quine defines what he calls quasi-quotes and what we
+call Quine quotes. Slightly changing his example he says that the expression p(α ∧ β)q
+“amounts to quoting the constant contextual backgrounds, ‘( )’ and ‘ ∧ ’, and imagining
+the unspecified expressions α and β written in the blanks.” Guided by what Quine says
+about this particular example, explain more carefully the use of Quine quotes, with
+further examples.
+103
+
+12 Truth functions
+We saw in §10.7 that any assignment of truth values to the atoms of a PL wff
+will determine the truth value of the whole wff. This chapter expands on that
+key result.
+12.1 Truth-functional vs other connectives
+As before, we will call an expression which can combine with one or more sen-
+tences to form a compound sentence a sentential connective. Then:
+A sentential connective is truth-functional if and only if the overall truth
+value of a compound sentence formed using the connective is always deter-
+mined by the truth values of the connected constituent sentences.
+We will say more about the label ‘truth-functional’ in the next section. For now,
+the thing to note is that some ordinary-language connectives are truth-functional
+in this sense – such as ‘and’ in its core use – while many others are not.
+Consider the two-place connective ‘because’. And suppose both of the follow-
+ing are true:
+(1) The bridge fell down.
+(2) There was a storm yesterday.
+This plainly does not settle the truth value of
+(3) The bridge fell down because there was a storm yesterday.
+The joint truth of (1) and (2) is compatible with the truth of (3); but it is
+equally compatible with the falsehood of (3). Hence fixing the truth values of
+the constituent sentences (1) and (2) is not always enough to determine the truth
+value of the compound sentence (3).
+Of course, if A is false or B is false, A because B will be false too. For example,
+(3) must be false if the bridge in fact didn’t fall down, or if there wasn’t a storm.
+But for full truth-functionality, as we have just defined it, any assignment of
+truth values to the constituents must determine a corresponding truth value for
+the compound whole.
+Many (most?) ordinary-language connectives are not truth-functional. By con-
+trast, the only connectives built into PL languages are truth-functional – fixing
+104
+
+Functions and truth functions
+the truth values of any wffs α and β will of course determine the truth values of
+the corresponding wffs (α ∧ β), (α ∨ β), and ¬α.
+12.2 Functions and truth functions
+Why ‘truth-functional’? This section explains.
+(a) You will be familiar with the idea of an arithmetical function which takes
+as input one or more numbers, and spits out a unique value. For example, ‘x2
+’
+signifies a one-place or unary function mapping a single number x to a definite
+value, the result of multiplying x by itself; ‘x + y’ signifies the binary function
+which maps two numbers to their sum. And ‘xy
+’ (i.e. ‘x multiplied by itself y
+times’) signifies another binary arithmetic function; and since in general xy
+6= yx
+,
+this example reminds us that it usually matters which input is fed into which
+place in a function.
+We can now generalize the idea of a function to cover any mapping that takes
+one or more inputs and outputs a single determinate result (we’ll ignore for now
+the possibility of partial functions which are undefined for some inputs, and
+the possibility of multi-value functions which deliver more than one output).
+For example, ‘the biological mother of [the living person] x’ denotes a function
+mapping each living person to someone else. ‘The winner of the Wimbledon
+women’s tennis championship in the year y’ denotes a function mapping dates
+(from the right range) to women. ‘The distance in metres between a and b at
+time t’ gives us a function mapping two spatially located objects and a time to
+a number.
+(b) We should pause for a word of clarification.
+Consider ‘(x + 2)(x − 2)’ and ‘x2
+− 4’, as used to signify arithmetical func-
+tions. The two expressions have different senses, different truth-relevant inter-
+pretations. The first, in effect, tells us to take a given input, calculate the result
+of adding two and the result of subtracting two, and then multiply these results;
+the second expression tells us to take the input and square it, then subtract four.
+However, in this case it doesn’t matter which of the two different procedures we
+follow; the same correlation between inputs and outputs will result either way.
+Now, what really matters about a function is indeed the way that inputs are
+correlated with outputs, not how the correlation is specified. Hence, if f and g
+are functions with the same ‘look-up table’ listing inputs against outputs, then
+we will count f and g as being the same function. Or in terminology which
+we will meet properly later, if f and g have the same extension – the same
+input-output pairings – then they count as the same function. Note: this is the
+standard mathematical way of thinking about functions.
+Going back to our example, then: while the expressions ‘(x + 2)(x − 2)’ and
+‘x2
+− 4’ have different senses, they do denote the same function.
+(c) Among the functions, we are going to be especially interested in those which
+map truth values to truth values.
+105
+
+12 Truth functions
+A truth function is a function which takes truth values as inputs and outputs
+a truth value. (An n-place truth function requires n inputs.)
+In fact – when we recall that we are officially thinking of truth values as numbers
+(see §10.4) – we can think of a function mapping truth values to truth values
+as an ordinary kind of mathematical function. It is then just a function in a
+cut-down, two-number, arithmetic.
+(d) So now consider, for example, the familiar table
+α β (α ∧ β)
+T T T
+T F F
+F T F
+F F F
+We introduced this in §10.6 as a way of displaying how the truth value of a wff
+(α∧β) is fixed by the truth values of its conjuncts α and β. So this table records
+that the conjunction is truth-functional in the sense of the previous section. But
+of course, the very same table can be read as defining a truth function, since it
+correlates the various possible combinations of input truth values given on the
+left with the corresponding output values given on the right.
+(e) Let’s have another example. We introduce a new ternary (three-place)
+truth-functional connective that we imagine to be added to a PL-type language,
+and which we will symbolize using ‘$( , , )’, so we can form the likes of $(P, Q, R),
+$((P ∧ R), ¬Q, ¬S), ($(¬P, Q, R) ∨ $(P, Q, (P ∧ Q))), etc.
+Since we are assuming that this new connective is truth-functional, we must
+be able to display in a table how the value of a complex wff of the form $(α, β, γ)
+depends on the values of the constituent wffs α, β, and γ. Perhaps the table goes
+as follows:
+α β γ $(α, β, γ)
+T T T F
+T T F T
+T F T F
+T F F T
+F T T F
+F T F F
+F F T T
+F F F F
+But again, this table can equally well be read as defining a three-place truth
+function, which maps the three values given in order on the left of the table to
+the corresponding value on the right. This ‘dollar’ truth function might not be
+terrifically interesting – I have chosen it more or less at random. Still, it is an
+example of another perfectly well-defined truth function, the one which we can
+say is expressed by the truth-functional dollar connective.
+106
+
+Truth tables for wffs
+12.3 Truth tables for wffs
+(a) In §12.1, we defined truth-functionality for single sentential connectives.
+Now we can generalize:
+Any way of forming a compound sentence out of constituent sentences is
+truth-functional if and only if fixing the truth values of the constituents is
+always enough to fix the truth value of the resulting compound sentence.
+But recall: any valuation of the atoms in a PL wff fixes a corresponding value for
+the whole wff. So a PL wff is always a truth-functional compound of its atoms.
+Next, note that the truth-functional dependency of the value of a whole PL
+wff on the value of its atoms can be displayed in a standard tabular form. For
+example, take the wff
+A ¬((P ∨ Q) ∧ ¬(¬Q ∨ R))
+belonging to some PL language. In §10.6(a) we calculated the truth value of the
+same wff for the valuation P := T, Q := T, R := F. We first gave an explicit
+line-by-line derivation AS
+following the wff’s construction history; and in AST
+we reorganized the same derivation into a tree. Then in §10.8(a) we showed how
+to lay out that working in a much more economical way. However, that was to
+take just a single valuation of the atoms. But there are in all eight alternative
+ways of assigning the values T and F to three atoms. There are two ways we can
+assign a value to the atom P, each of these can combine with either value for
+Q, while each of these combinations can combine with either value for R – and
+2 × 2 × 2 = 8.
+Running through these eight valuations in turn, we can mechanically compute
+the truth value of our sample wff in each case. And we can then lay out the stages
+of the calculation, in rather painful detail, as follows:
+P Q R ¬((P ∨ Q) ∧ ¬(¬Q ∨ R))
+T T T T T T T F F F T T T
+T T F F T T T T T F T F F
+T F T T T T F F F T F T T
+T F F T T T F F F T F T F
+F T T T F T T F F F T T T
+F T F F F T T T T F T F F
+F F T T F F F F F T F T T
+F F F T F F F F F T F T F
+9 1 4 2 8 7 5 2 6 3
+On the left, we systematically display the eight possible valuations of the atoms.
+On the right, for each valuation in turn, we calculate the truth value of the wff
+– we show our working in short form, recording the value of each subformula
+under its main connective, and underlining the overall value of the whole wff.
+The supplementary numbers at the foot of the columns indicate one order in
+which we can tackle the calculation.
+107
+
+12 Truth functions
+(b) Putting all that detail on the right-hand side of the table is, however,
+quite excessive! For a start, we need not repeat on the right the assignments of
+truth values to atoms. Moreover, we can start omitting redundant working. Just
+remember those rather handy shortcuts from §10.8(b) – if one conjunct is false,
+we immediately know the whole conjunction is false without looking at the other
+conjunct; if one disjunct is true, we immediately know the whole disjunction is
+true. Cutting things down in this way halves the required writing:
+P Q R ¬((P ∨ Q) ∧ ¬(¬Q ∨ R))
+T T T T T F F T
+T T F F T T T F
+T F T T T F F T
+T F F T T F F T
+F T T T T F F T
+F T F F T T T F
+F F T T F F
+F F F T F F
+6 1 2/5 4 3
+At step 1, evaluate (P ∨ Q) on each line. It is false on the last two lines; so this
+already fixes the last two values of ((P ∨ Q) ∧ ¬(¬Q ∨ R)) at step 2.
+Then at step 3 work out the value of (¬Q ∨ R) on the other six lines. At step
+4, we can now write down the value of ¬(¬Q ∨ R), on the same six lines. So at
+step 5 we work out the value of ((P ∨ Q) ∧ ¬(¬Q ∨ R)) on those six lines.
+We now know the value of that conjunction on all eight lines, and finally – at
+step 6 – we flip values to get the value of its negation on each line.
+(c) Let’s have another example. So this time take the wff
+B ((P ∧ (Q ∨ ¬R)) ∨ (R ∧ ¬(P ∧ Q))).
+And here again is a table, giving the value of the wff on every possible valuation
+of its three atoms. This time we’ll do more of the working in our heads:
+P Q R ((P ∧ (Q ∨ ¬R)) ∨ (R ∧ ¬(P ∧ Q)))
+T T T T T
+T T F T T
+T F T F T T
+T F F T T
+F T T F T T
+F T F F F F
+F F T F T T
+F F F F F F
+1 2/4 3
+Here we start by evaluating the conjunction (P ∧ (Q ∨ ¬R)). This will be false
+whenever P is false, i.e. on the last four lines. When P is true, the conjunction’s
+truth value depends on the value of (Q ∨ ¬R), which is easily calculated. So at
+step 1, we can write down the value of (P ∧ (Q ∨ ¬R)) at each line. Hence at step
+108
+
+Truth tables for wffs
+2, we already know that the whole wff has to be true at the three lines where
+that first disjunct is true.
+Next, at step 3, calculate the value of the second disjunct (R ∧ ¬(P ∧ Q)) on
+the remaining five lines.
+So we now know the value of both disjuncts of the whole wff on the five
+as-yet-unsettled lines. We can immediately finish the table at step 4.
+(d) One more worked example, where we can use multiple shortcuts. Consider
+C (((S ∧ Q) ∧ ¬¬R) ∨ ¬(¬(P ∨ P) ∧ Q)).
+We evaluated this in short form for just two valuations of its atoms in §10.8(a).
+But there are sixteen possible ways of assigning T or F to four atoms. Let’s now
+give a table for the wff, evaluating it for each possible assignment:
+P Q R S (((S ∧ Q) ∧ ¬¬R) ∨ ¬ (¬(P ∨ P) ∧ Q))
+T T T T T T F
+T T T F T T
+T T F T T T
+T T F F T T
+T F T T T T F
+T F T F T T
+T F F T T T
+T F F F T T
+F T T T T T F T
+F T T F F F F
+F T F T F F F
+F T F F F F F
+F F T T T T F
+F F T F T T
+F F F T T T
+F F F F T T
+5 4/6 2/3 1
+(1) Consider first the subformula (¬(P∨P)∧Q). In a four-line block where
+the values of P and Q stay constant, the value of this subformula stays
+constant. Therefore we only need to calculate the value of this subfor-
+mula on the first line of each block!
+(2) We then flip that subformula’s values to get the truth value of its
+negation ¬(¬(P ∨ P) ∧ Q) on the first line of each block.
+(3) We can next copy those values into the rest of each block. So the sub-
+formula ¬(¬(P ∨ P) ∧ Q), the second disjunct of the whole wff, comes
+out true on twelve lines.
+(4) That means we can already settle the value of the whole disjunctive wff
+on those twelve lines, with no further work needed.
+(5) We now only need evaluate the first disjunct on the remaining four
+lines.
+109
+
+12 Truth functions
+(6) Finally, we use the values of the first disjunct to work out the value of
+the whole wff on those four lines, and so complete the table
+Irrespective of how much working we show, we will call any table which
+records the overall value of a PL wff for every possible valuation of its atoms
+a truth table for the wff.
+A truth table for a wff can also be read as defining a corresponding truth
+function, namely the function which correlates the values given in order
+(on the left, in our formatting) with the output overall value (given on the
+right).
+(e) If we use our shortcuts and are alert to cases where we can repeat results on
+different lines, constructing truth tables for shortish wffs with a smallish number
+of atoms need not be too painful. There are some tame Exercises to practise on,
+so we won’t give more examples now. But two final remarks in this section:
+(1) If the wff α involves n different atoms, there will be 2 × 2 × . . . × 2 (n
+times) = 2n
+different possible valuations of these atoms. We can still
+mechanically construct a truth table for α, working out the truth values
+of the increasingly large subformulas of α until we reach the overall
+value of α, for each of the 2n
+possible valuations of the atoms. But as
+n increases, the amount of labour required will explode exponentially.
+No wonder that we will in practice stick to small examples!
+(2) Note that we have fallen into using the following systematic way of
+setting out all the assignments of values to a sequence of atoms such
+as P, Q, R, S. The last atom in the sequence gets alternating Ts and Fs;
+the previous one gets alternating blocks of two Ts and two Fs; moving
+leftwards, we next get alternating blocks of four Ts and four Fs; and so
+it goes. This system is guaranteed to cover all the possible valuations.
+Any other systematic way of running through all the valuations of
+the relevant atoms will do equally well, of course. But ours is pretty
+much the standard convention when constructing full truth tables.
+12.4 ‘Possible valuations’
+Every PL wff has a truth table giving its truth value on every possible valuation
+to its atoms: this table defines a corresponding truth function. In the next chap-
+ter, we will show the converse: for every truth function, there is a PL wff which
+defines it.
+For the moment, however, we pause for clarification. We need to distinguish
+two senses in which we can talk about ‘possible valuations’ of some given atoms.
+(a) In the last section, as we worked out the full truth tables, we considered all
+the different combinations of values T or F that can be assigned to some atoms,
+quite regardless of what those atoms mean (in fact, we didn’t even specify an
+110
+
+‘Possible valuations’
+interpretation for the atoms). In a phrase, we ran through all the combinatorially
+possible assignments of values. Call these the c-possible valuations, for short. And
+note, the notion of possibility here seems quite unproblematic.
+But now bring meanings back into the picture. The atoms from a properly
+interpreted PL language express propositions. These atoms, given their meanings,
+are then true or false depending on how things are in the world. Take the world
+as it actually is: then there will be one resulting assignment of truth values to
+these interpreted atoms. And then, as we consider different possible situations,
+i.e. consider different ways the world might have been, the atoms with their
+given meanings will take on various other corresponding values. Let’s say an
+assignment of values to some atoms is realizable-in-some-situation if there is
+indeed a possible situation in which these atoms, with their given meanings,
+would take those values. Call this an r-possible valuation for short.
+The different short labels mark a real distinction. For not all combinatorially
+possible assignments of values to interpreted atoms may be realizable. In other
+words, in some cases not all c-possible valuations are r-possible valuations. Why?
+For an easy example, suppose that – in our current PL language – P means
+Jack is married, and Q means Jack is single. Combinatorially, we can assign
+both these atoms the value T. But with their given interpretations, there can
+be no situation in which these atoms are true together. So in this case there is
+no realizable, meaning-respecting, r-possible valuation of P and Q which gives
+them both the value T. For an even easier example, suppose that R means all
+mothers are parents, so expresses a necessary truth, and therefore takes the value
+T whatever the situation. Then there is no r-possible valuation, no assignment
+of values which respects the meaning of R, which assigns it the value F.
+(b) Return to our sample wff A, ¬((P ∨ Q) ∧ ¬(¬Q ∨ R)). We set down all
+eight c-possible valuations for its three atoms – and the truth-functionality of
+the connectives means that we can then work out the value of the wff in each
+case without worrying about the interpretations of atoms. Still, depending on the
+interpretations of the atoms, perhaps not every line of the table is a realizable
+valuation corresponding to a way the world might be – i.e. perhaps not every
+line gives an r-possible valuation. But then, when setting out the truth table
+for the wff, shouldn’t we really only care about realizable, meaning-respecting,
+valuations (distributions of truth values reflecting situations that could obtain)?
+It depends! But looking forward, our particular aim is going to be to give an
+account of those arguments whose validity turns only on the distribution of the
+connectives ‘and’, ‘or’ and ‘not’ in their premisses and conclusions, and doesn’t
+turn on the topics of the sentences they connect. In other words, our concern is
+going to be with some questions about topic-neutral logical validity.
+And the plan is that we avoid the vagaries of English by regimenting an
+argument up for assessment into a suitable PL language, thereby cleaning up
+the connectives, making their scopes explicit, etc. At this first stage we still
+care about the interpretation of the PL atoms we use, because we do want to
+be still talking about a contentful argument, a tidied-up version of the natural
+111
+
+12 Truth functions
+language original. However, at the second stage, when we now focus on validity-
+in-virtue-of-the-connectives, we will want to temporarily ignore the facts about
+the meaning of individual atoms. We will temporarily abstract away from those
+facts in order to reveal those PL arguments whose validity depends only on the
+truth-functional meanings of the topic-neutral connectives ∧, ∨, and ¬.
+Hence, given this context in which we are going to be using truth tables,
+we will not want to restrict ourselves to considering only meaning-respecting
+possible valuations of atoms. Rather, we will treat any combinatorially possible
+assignment of T or F to the atoms P, Q, etc., as equally relevant for our purposes,
+whether it is realizable or not.
+In sum, we will treat every assignment of values for the atoms as needing to
+be considered (all the c-possible assignments, in our unproblematic sense). We
+say rather more about this in §§14.3 and 15.2(b).
+12.5 Summary
+A truth function is a function sending one or more truth values as inputs
+to a single truth value as output.
+A way of forming a complex sentence or wff out of one or more con-
+stituent sentences/wffs is truth-functional if fixing the truth values of the
+constituents is always enough to determine the truth value of the complex
+whole.
+All wffs of a PL language are truth-functional combinations of their atoms.
+We can calculate and set out in a truth table the values that the wff takes on
+each combinatorially possible assignment of values to its atoms (so defining
+a truth function). This is tedious mechanical labour – though there are
+shortcuts which, if judiciously used, can reduce the work en route to the
+final result in many cases.
+Exercises 12
+Give truth tables for the following wffs of a PL language – i.e. calculate the value of
+the wff for every assignment of values to the atoms. (Use the recommended shortcuts.)
+(1) (P ∧ ¬(P ∧ Q))
+(2) ((R ∨ Q) ∨ ¬P)
+(3) (¬(P ∧ ¬S) ∧ ¬¬R)
+(4) ((P ∧ Q) ∨ (¬P ∨ ¬Q))
+(5) ¬((P ∧ ¬Q) ∨ (¬R ∨ ¬(P ∨ Q)))
+(6) (((P ∨ ¬Q) ∧ (Q ∨ R)) ∨ ¬¬(Q ∨ ¬R))
+(7) (¬(¬P ∨ ¬(Q ∧ ¬R)) ∨ ¬¬(Q ∨ ¬P))
+(8) (¬((R ∨ ¬Q) ∧ ¬S) ∧ ¬((¬P ∧ Q) ∧ S))
+(9) (¬(¬(P ∧ Q) ∧ ¬(R ∧ S)) ∨ ¬(S ∧ (Q ∨ R)))
+112
+
+13 Expressive adequacy
+We now fulfil a promise made back in §8.7; we show that PL languages can
+handle exclusive disjunctions, using just the three built-in connectives. Indeed,
+any truth-functional combination of PL wffs can be expressed using just the
+familiar connectives.
+13.1 Conjunction and disjunction interrelated
+First, though, we begin by noting two of De Morgan’s Laws, a family of principles
+interrelating conjunction, disjunction, and negations:
+For any wffs α, β in a PL language, (α ∨ β) has the same truth table as
+¬(¬α ∧ ¬β).
+Similarly, (α ∧ β) has the same truth table as ¬(¬α ∨ ¬β).
+The first formalizes the obvious truth that a disjunction holds when it isn’t the
+case that both disjuncts fail. And the second formalizes the equally elementary
+observation that a conjunction holds when neither conjunct fails.
+These interrelations mean that we could set up our PL languages with just ∧
+and ¬ as built-in connectives, and then introduce ∨ by the rule that an expression
+of the form (α ∨ β) is a mere abbreviation for the corresponding expression of
+the form ¬(¬α ∧ ¬β). Likewise we could set up our languages with just ∨ and
+¬ as basic – as in fact Bertrand Russell and A. N. Whitehead did in their great
+Principia Mathematica.
+However, it is nowadays customary to treat the connectives ∧ and ∨ on a
+par, as equally basic, even if they are interdefinable using negation. This is both
+more convenient and also more revealing of important logical relations.
+13.2 Exclusive disjunction
+(a) Suppose that we want to translate ‘Either Jack drank beer or he drank
+cider (but not both)’ into a PL language. Using P for Jack drank beer and Q for
+Jack drank cider, we want a wff which comes out true when exactly one of P
+and Q is true. Consider then the following pair of truth tables:
+113
+
+13 Expressive adequacy
+P Q ((P ∨ Q) ∧ ¬(P ∧ Q)) ((P ∧ ¬Q) ∨ (¬P ∧ Q))
+T T T F F F F F
+T F T T T T T F
+F T T T T F T T
+F F F F T F F F
+Our two displayed wffs have truth tables defining the same overall truth func-
+tional combination of atoms, with the same desired correlation of input values
+to outputs. Both wffs will therefore serve equally well to render the exclusive
+disjunction of P and Q.
+(b) Now generalize. Whatever wffs α and β we choose, if they take the values
+on the left in the next table, then the more complex wffs on the right take the
+values shown:
+α β ((α ∨ β) ∧ ¬(α ∧ β)) ((α ∧ ¬β) ∨ (¬α ∧ β))
+T T F F
+T F T T
+F T T T
+F F F F
+So, for every α and β, either of those equivalent complex wffs will serve to render
+the exclusive disjunction of α and β.
+(c) We could have built a third binary connective ⊕ into the basic syntax of
+our formal languages from the start, and then adopted the semantic rule that a
+wff of the form (α ⊕ β) is true just so long as exactly one of α and β is true. In
+such an augmented language, the new truth-functional ⊕ would live alongside
+the inclusive disjunction ∨, and could be used to render an exclusive disjunction.
+However, as we have just seen, instead of using a new wff of the form (α ⊕ β)
+we can equally well render the exclusive disjunction of α and β by using the
+corresponding wff ((α ∨ β) ∧ ¬(α ∧ β)) or the wff ((α ∧ ¬β) ∨ (¬α ∧ β)).
+So we can manage perfectly well without a new connective to express exclusive
+disjunction. And if we do want the convenience of having such a connective to
+hand, we don’t have to build it into the language’s basic syntax. Instead, we can
+define expressions of the form (α⊕β) to be shorthand for e.g. the corresponding
+((α ∨ β) ∧ ¬(α ∧ β)). In brief, ⊕ can be defined in terms of the standard three
+connectives.
+13.3 Another example: expressing the dollar truth function
+We will now prove a parallel result about the dollar connective which we met
+in §12.2(e). It would again be redundant to add to a PL language a special
+connective to express the corresponding dollar truth function.
+(a) First, though, a minor notational matter. To reduce clutter, we are tem-
+porarily going to be more relaxed about bracketing. For example, we are going
+to be writing down some expressions like these
+114
+
+Another example: expressing the dollar truth function
+(α ∧ β ∧ γ)
+α ∨ β ∨ γ ∨ δ ∨ η
+when strictly speaking – remembering our rule that each occurrence of ∧ and ∨
+comes with its own pair of brackets – we ought to write expressions like
+((α ∧ β) ∧ γ)
+((((α ∨ β) ∨ γ) ∨ δ) ∨ η).
+Still, the particular choice of internal bracketing for multiple conjunctions doesn’t
+affect the truth value of the resulting wffs – they are true if and only if all
+the conjuncts are true. Similarly, it doesn’t matter how we bracket multiple
+disjunctions – they are true if and only if at least one disjunct is true. Hence
+leaving out the internal bracketing in the special cases of unmixed conjunctions
+and unmixed disjunctions can do no harm, and will make for readability. It also
+doesn’t matter if we leave off the outermost brackets.
+(b) Suppose, then, that we start with some wffs. Now take each of these wffs
+in turn, and either leave it as is or negate it: then (if we have started with more
+than one wff) conjoin the results. This gives us a basic conjunction formed from
+those wffs. For example, start with just three wffs, α, β, γ. Here are three sample
+basic conjunctions formed from those wffs:
+(α ∧ β ∧ ¬γ)
+(α ∧ ¬β ∧ ¬γ)
+(¬α ∧ ¬β ∧ γ).
+And now we observe that a basic conjunction like one of these will evidently be
+true on one and only one corresponding assignment of values to its ingredient
+wffs α, β, γ. Thus our three samples are true exactly when, respectively,
+α := T, β := T, γ := F,
+α := T, β := F, γ := F,
+α := F, β := F, γ := T.
+It is simple: to get the valuation corresponding to a true basic conjunction,
+naked constituent wffs get assigned T, the negated ones get assigned F. And
+conversely, given a valuation of some wffs, there is a basic conjunction true on
+just that valuation, which conjoins the wffs assigned T and the negations of the
+wffs assigned F.
+(c) With these preliminaries out of the way, we can get down to the main
+business of this section and briskly prove our claim that, in any language which
+includes the wffs α, β, γ and the standard three connectives, there is already a
+way of truth-functionally combining these wffs which has the same truth table
+as $(α, β, γ).
+Start with a specific example (as we did when discussing exclusive disjunc-
+tion). Here then is the truth table for $(P, Q, R). And for each assignment of
+values to the constituent wffs where $(P, Q, R) gets the value T, we’ve added the
+corresponding basic conjunction on the right:
+115
+
+13 Expressive adequacy
+P Q R $(P, Q, R)
+T T T F
+T T F T (P ∧ Q ∧ ¬R)
+T F T F
+T F F T (P ∧ ¬Q ∧ ¬R)
+F T T F
+F T F F
+F F T T (¬P ∧ ¬Q ∧ R)
+F F F F
+And we now see that $(P, Q, R) is true just when one of those three basic con-
+junctions is true. In other words, $(P, Q, R) is true exactly when
+(P ∧ Q ∧ ¬R) ∨ (P ∧ ¬Q ∧ ¬R) ∨ (¬P ∧ ¬Q ∧ R)
+is true.
+The observation generalizes. By just the same reasoning, for any α, β, γ, the
+corresponding $(α, β, γ) is true exactly when
+(α ∧ β ∧ ¬γ) ∨ (α ∧ ¬β ∧ ¬γ) ∨ (¬α ∧ ¬β ∧ γ)
+is true. Re-inserting the officially required brackets, we therefore have a way of
+constructing a wff built up from wffs α, β, γ using the built-in connectives which
+has the same truth table as $(α, β, γ).
+Job done! We have shown it would be redundant to adopt the $ connective
+as new basic apparatus to be added to a PL language. And if, for some obscure
+reason, we did want a symbol for the dollar truth function, we can just treat
+$(α, β, γ) as shorthand for an expression of the shape just displayed. In other
+words, to put it briskly again, we can simply define the $ connective in terms of
+the standard three connectives.
+13.4 Expressive adequacy defined
+The results about ⊕ and $ now generalize – predictably enough, there is nothing
+special about these cases:
+Given any possible new truth-functional connective – which combines with
+one or more wffs to form a new wff – we can already define it using the
+existing resources of a PL language (just as we can define the connectives
+⊕ and $).
+And to show this, we just deploy again the sort of reasoning we used about the
+dollar connective, with one new tweak.
+Spelling out the argument:
+(1) Imagine that we are planning to add to a PL language an n-place truth-
+functional connective % which takes n wffs α, β, . . . , λ to form a wff
+%(α, β, . . . , λ). Since, by assumption, the connective is truth-functional,
+we can set out a 2n
+-line truth table for %, just as we set out a truth
+116
+
+Some more adequacy results
+table for $. Now look at this table to find the lines giving valuations of
+α, β, . . . , λ where %(α, β, . . . , λ) comes out true.
+There are then two cases to consider:
+(2a) Assume first that there is at least one such line. For each of these
+lines, i.e. for each valuation of α, β, . . . , λ where %(α, β, . . . , λ) is true,
+write down a corresponding basic conjunction. Then disjoin these basic
+conjunctions, if there is more than one (and tidy up brackets). Exactly
+as before, the resulting wff – built up from α, β, . . . λ using no more
+than the three standard connectives – will be true on exactly the lines
+where %(α, β, . . . , λ) is true. So the new wff will have exactly the same
+truth table as %(α, β, . . . , λ).
+(2b) But now (this is the new tweak) we also need to consider the exceptional
+case where %(α, β, . . . , λ) is false on every valuation of its components.
+In this case take e.g. the wff (α ∧ ¬α) ∨ (β ∧ ¬β) ∨ . . . ∨ (λ ∧ ¬λ). This
+too is always false, so will have the same truth table as %(α, β, . . . , λ).
+Hence, either way,
+(3) We can construct an expression from α, β, . . . , λ using just the connec-
+tives ∧, ∨, ¬ which has the same truth table as %(α, β, . . . , λ) – in other
+words, as we put it before, we can now define the new truth-functional
+connective % in terms of just the old three basic connectives.
+(4) But % was an arbitrarily chosen truth-functional connective: so the
+result is, as announced, a general one.
+Let’s introduce some natural terminology.
+Some sentential connectives, when taken together, are expressively adequate
+– alternatively, are functionally complete – if and only if you can define
+any possible truth-functional connective using only those connectives (in
+the way that ⊕ and $ can be defined using only the PL connectives).
+Equivalently, some sentential connectives are expressively adequate just if, using
+only those connectives, you can construct a wff with any desired truth table.
+Then, in summary, what we have now shown is that
+The basic connectives ∧, ∨, ¬ are together expressively adequate. In par-
+ticular, then, any truth-functional combination of PL atoms can already be
+expressed by a PL wff.
+13.5 Some more adequacy results
+(a) The key adequacy result is the one we have just proved. But it is worth
+noting that we can do even better.
+One of De Morgan’s Laws (as noted in §13.1) tells us that the disjunction
+connective can be defined in terms of conjunction and negation; hence the con-
+nectives ∧ and ¬ together are already expressively adequate. We already know
+117
+
+13 Expressive adequacy
+that we can express any truth-functional combination of wffs using just ∧, ∨, and
+¬. Go through replacing the disjunctions with equivalent negation/conjunction
+combinations. We will then end up with a wff with the same table built up using
+just the connectives ∧ and ¬.
+Exactly similarly, using another of De Morgan’s Laws, we can show that ∨
+and ¬ together are expressively adequate.
+However, ∧ and ∨ together are not expressively adequate. Any wff built using
+just conjunction and disjunction must be true when its atoms are all true (why?).
+So using just conjunction and disjunction we can never get a wff with the same
+table as (¬P ∨ ¬Q) which is false when its atoms are true.
+(b) The result that any truth function can be expressed using just two con-
+nectives is enough to satisfy any sensible taste for economy! But let’s now show
+that there is at least one connective which is expressively adequate just by itself.
+Since ∧, ¬ are together expressively adequate, it is enough to find a single
+connective in terms of which these two connectives can both in turn be defined.
+It must be at least a two-place connective, and one candidate is the ‘neither
+. . . nor . . . ’ connective which is often abbreviated ‘NOR’ and which we will
+symbolize ‘↓’:
+α β (α ↓ β)
+T T F
+T F F
+F T F
+F F T
+To see that ↓ can be used to define negation, consider what happens when we
+give it the same wff twice: (α ↓ α) – neither α nor α – is true just when ¬α
+is true. And (α ∧ β) is equivalent to (neither ¬α nor ¬β), so is true just when
+(¬α ↓ ¬β), and hence will have the same truth table as ((α ↓ α) ↓ (β ↓ β)), as
+you can quickly check. Which gives us the following result:
+The down-arrow connective ↓ can be used to define negation and conjunction
+and so is expressively adequate just by itself.
+13.6 Summary
+The previous chapter showed that every wff of a PL language expresses a
+truth function of its atoms (namely the truth function given by the wff’s
+truth table). This chapter proves the converse result that every truth func-
+tion of atoms can be expressed by a PL wff (i.e. there is a wff with the right
+truth table).
+In a phrase, the standard three connectives taken together are expressively
+adequate (i.e. can be used to define any truth-functional connective).
+118
+
+Exercises 13
+Indeed, any truth function can be defined using just ∧ and ¬, or using just
+∨ and ¬, or even using just the down-arrow ↓ by itself.
+Exercises 13
+(a) We could introduce a new four-place connective ‘
+F
+’, where
+F
+(α, β, γ, δ) is true
+when exactly two of α, β, γ, δ are true, and is false otherwise. Show that doing this would
+be redundant because we can already define the new connective using the standard
+three connectives.
+(b) More on expressive adequacy:
+(1) Compare the truth tables for the down-arrow ‘↓’ and ‘∨’: one is formed from
+the other by swapping ‘T’s and ‘F’s in the last column. Define an up-arrow
+connective ‘↑’ (also symbolized ‘|’, and then known as the ‘Sheffer stroke’)
+whose table stands in the same relation to the table for ‘∧’. Show that, like
+the down-arrow, this up-arrow connective (‘NAND’) taken just by itself is
+expressively adequate.
+(2) Show that the up-arrow and down-arrow connectives are the only binary con-
+nectives that, taken by themselves, are expressively adequate.
+(3) Define a ternary connective which, taken by itself, is expressively adequate.
+You are supposed to spot that the answer is trivial, given what you already
+know. Just define e.g. ⇓ (α, β, γ) so that on any line of its truth-table it’s value
+depends on just α, β and equals (α ↓ β) (so the third input is an idle wheel).
+Then ⇓ (α, β, β) will do as well as (α ↓ β) to define any truth function!
+(4) Are ‘⊕’ and ‘¬’ taken together expressively adequate? What about ‘$’ and
+‘¬’?
+(c*) Assume that we are working in some PL language. Then:
+(1) Show that pairs of wffs of the forms (α ∧ (β ∨ γ)) and ((α ∧ β) ∨ (α ∧ γ)) have
+the same truth table.
+(2) Show that pairs of wffs of the forms ((α ∧ β) ∧ γ) and (α ∧ (β ∧ γ)) have the
+same truth table. Generalize to show that any way you bracket an unmixed
+conjunction α ∧ β ∧ γ ∧ . . . ∧ λ to give a properly bracketed wff expresses the
+same truth function. Check the comparable results for disjunctions.
+(3) Show that pairs of wffs of the forms ¬(α ∧ β) and (¬α ∨ ¬β) also have the
+same truth tables. Generalize to show that a negated unmixed conjunction
+¬(α ∧ β ∧ . . . ∧ λ) has the same truth table as (¬α ∨ ¬β ∨ . . . ¬λ), however
+we insert brackets to get wffs. What are the comparable results for negated
+disjunctions?
+(4) Say that an atom or the negation of an atom is a basic wff. A wff is in
+disjunctive normal form if it is, ignoring bracketing, of the form α∨β ∨. . .∨λ
+for one or more disjuncts, where each disjunct is a conjunction of one or more
+basic wffs. Show that any wff has the same truth table as a wff in disjunctive
+normal form.
+(5) Define an analogous notion of being in conjunctive normal form. Show that
+any wff α has the same truth table as a wff in conjunctive normal form. (Hint:
+consider a wff in disjunctive normal form which is equivalent to ¬α and take
+negations.)
+119

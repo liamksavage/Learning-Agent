@@ -181,7 +181,9 @@ Done the week before (section 9) and refreshed the morning of.
 
 **Availability check.** For each lesson in the coming seven days the agent fetches every `free-online` source once, confirms the assigned range can be located, and records the result in `state/availability.yaml` with a timestamp. Failures surface in the Sunday review and in the morning message two days before the lesson, with the agent's best substitute already found. A lesson is never served with a dead link unannounced.
 
-**Network.** The cloud environment this runs in currently allows no outside hosts, so stage 2 needs its own environment with an allow-list of the source domains (Early Modern Texts, Project Gutenberg, Logic Matters, jimpryor.net, pressbooks.ulib.csuohio.edu, historyofphilosophy.net, plato.stanford.edu, archive.org, youtube.com, and whatever later units add). I will propose that environment when stage 2 starts; you approve it once.
+**Network.** Done 2026-11-29: the "Learning-Agent" cloud environment allows the source sites (Early Modern Texts, Gutenberg, Logic Matters, Pryor, the Republic pressbook, LibreTexts for Van Cleave, Adamson, SEP, IEP, archive.org, Yale and Harvard open courses, PhilPapers, YouTube). Later units that need another host get it added then.
+
+**How cutting works.** `tools/fetch.py` downloads each free source, extracts text (PDFs in reading order, HTML by paragraph), and cuts by the lesson's `extract` spec: whole text, PDF page range, Stephanus numbers, or start/end anchors. Excerpts are committed under `cache/excerpts/` so a morning never depends on the network. Each anchor was set by eye once against the real text; the Sunday look-ahead re-checks the next eight lessons and flags anything that no longer cuts cleanly.
 
 ## 8. Seminar mode (Sundays)
 
@@ -224,7 +226,7 @@ Cost: runs on your Claude subscription. If the agent ever needs anything that co
 ## 13. Delivery stages
 
 1. **Stage 1 — the morning loop.** Curriculum converted to YAML; progress tracking; the scheduled task; the Today page with links only; reply handling for notes, done, skip, not today. Success: for one full week you get a push each morning, read from the page, reply, and the repo shows the right state.
-2. **Stage 2 — material.** Dedicated environment; the fetcher that cuts exact ranges into the page; the availability look-ahead; owned-book alternatives; primer toggle.
+2. **Stage 2 — material.** Done 2026-11-29 except the primer toggle: dedicated environment; the fetcher that cuts exact ranges into the page; the Sunday look-ahead; free stand-ins for the Weston days; pause/resume, time changes and the other everyday requests listed in `agent/REPLY.md`.
 3. **Stage 3 — teaching.** Seminar mode; weekly feedback row; drafting the next unit ahead; pace check.
 4. **Stage 4 — second topic.** Only when you have one.
 

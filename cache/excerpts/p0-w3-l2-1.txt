@@ -1,0 +1,830 @@
+3 Forms of inference
+We saw in the first chapter how arguments can come in families which share the
+same type or pattern or form of inference step. Evaluating this shareable form of
+inference for reliability will then simultaneously give a verdict on a whole range
+of arguments depending on the same sort of inferential move.
+In this chapter, we say a little more about the idea of forms of inference and
+about the schemas we use to display them.
+3.1 More forms of inference
+(a) Consider again the argument:
+A (1) No Welshman is a great poet.
+(2) Shakespeare is a Welshman.
+So (3) Shakespeare is not a great poet.
+This is deductively valid, and likewise for the parallel ‘Clinton’ and ‘Bush’ argu-
+ments which we stated in §2.3. The following is valid too:
+A0
+(1) No three-year old understands quantum mechanics.
+(2) Daisy is three years old.
+So (3) Daisy does not understand quantum mechanics.
+We can improvise endless variations on this theme. And plainly, the inference
+steps in these arguments aren’t validated by anything especially to do with poets,
+presidents, or three-year-olds. Rather, they are all valid for the same reason,
+namely the meaning of ‘no’ and ‘not’ and the way that these logical notions
+distribute in the premisses and conclusion (the same way in each argument). So:
+Any inference step of the form
+No F is G
+n is F
+So: n is not G
+is deductively valid.
+As before (§1.5), ‘n’ in the italicized schema stands in for some name, while
+‘F’ and ‘G’ (with or without an ‘is’) stand in for expressions that sort things
+into kinds or are used to attribute properties. We can call letters used in this
+way schematic variables (‘schematic’ because they feature in schemas, ‘variable’
+20
+
+More forms of inference
+because they can stand in for various different replacements). Substitute appro-
+priate bits of English for the variables in our schema, smooth out the language
+as necessary, and we’ll get a valid argument.
+That’s rather rough. If we want to be a bit more careful, we can put the
+underlying principle or rule of inference like this:
+From a pair of propositions, one saying that nothing of some given kind has
+a certain property, the other saying that a particular individual is of the
+given kind, we can validly infer the conclusion that this individual lacks the
+property in question.
+But surely the schematic version is easier to understand. It is more perspicuous
+to display the form of an inference by using a symbolic schema, rather than
+trying to describe that form in cumbersome words.
+(b) Here is another argument which we have met before (§1.4):
+B (1) Some philosophy students admire all logicians.
+(2) No philosophy student admires anyone irrational.
+So (3) No logician is irrational.
+Do the premisses here deductively entail the conclusion?
+Consider any situation where the premisses are true. Then by B(1) there will
+be some philosophy students who admire all logicians. Pick one, Jill for example.
+We know from B(2) that Jill (since she is a philosophy student) doesn’t admire
+anyone irrational. That is to say, people admired by Jill aren’t irrational. So
+in particular, logicians – who are all admired by Jill – aren’t irrational. Which
+establishes B(3), and shows that the inference step is deductively valid.
+What about this next argument?
+B0
+(1) Some opera fans buy tickets for every new production of Tosca.
+(2) No opera fan buys tickets for any merely frivolous entertain-
+ment.
+So (3) No new production of Tosca is a merely frivolous entertainment.
+This too is valid; and a moment’s reflection shows that it essentially involves the
+same pattern of valid inference step as before.
+We can again display the general principle in play using a schema, as follows:
+Any inference step of the following type
+Some F are R to every G
+No F is R to any H
+So: No G is H
+is deductively valid.
+Here we are using ‘is/are R to’ to stand in for a form of words expressing a
+relation between things or people. So it might stand in for e.g. ‘is married to’,
+‘is taller than’, ‘is to the left of’, ‘is a member of’, ‘admires’, ‘buys a ticket for’.
+Abstracting from the details of the relations in play to leave just the schematic
+pattern, we can see that the arguments B and B0
+are deductively valid for the
+same reason, by virtue of sharing the same indicated pattern of inference step.
+21
+
+3 Forms of inference
+And just try describing the shared pattern of inference without using the
+symbols: it can be done, to be sure, but at what a cost in ease of understanding!
+(c) We have now used schemas to display three different types of valid inference
+steps. We initially met the form of inference we can represent by the schema
+All F are G
+n is F
+So: n is G.
+And we have just noted the forms of inference
+No F is G
+n is F
+So: n is not G
+Some F are R to every G
+No F is R to any H
+So: No G is H.
+Any argument instantiating one of these patterns will be deductively valid. The
+way that ‘all’, ‘every’ and ‘any’, ‘some’, ‘no’ and ‘not’ distribute between the
+premisses and conclusion means that inferences following these schematic forms
+are necessarily truth-preserving – if the premisses are true, the conclusion has
+to be true too.
+For the moment, let’s just note three more examples of deductively reliable
+forms of inference, involving different numbers of premisses:
+No F is G
+So: No G is F
+All F are H
+No G is H
+So: No F is G
+All F are either G or H
+All G are K
+All H are K
+So: All F are K.
+(Convince yourself that arguments which instantiate these schemas are indeed
+valid in virtue of the meanings of the logical words ‘all’, ‘no’, and ‘or’.)
+3.2 Four basic points about the use of schemas
+We do not only use schemas to display patterns of reasoning in the logic class-
+room: it is also quite common to use schemas in a rough-and-ready way to clarify
+the structure of arguments in philosophical writing.
+Later, from Chapter 8 on, we will also use schemas in a significantly more
+disciplined way when talking about patterns of reasoning in arguments framed
+in artificial formal languages – languages that logicians love, for reasons which
+22
+
+Four basic points about the use of schemas
+will soon become clear. We pause next, then, to emphasize four initial points
+that apply to both the informal and the more formal uses of schemas to display
+types of inference step.
+(a) Take again the now familiar form of inference we can display like this:
+All F are G
+n is F
+So: n is G.
+Does the following argument count as an instance of this schematic pattern?
+C (1) All men are mortal.
+(2) Tweety is a robin.
+So (3) Donald Trump is female.
+Well, of course not! But let’s spell out why.
+True enough, C(1) attributes a certain property to everything of a given kind;
+so taken by itself, we can informally represent it as having the shape All F are
+G. Likewise, C(2) and (C3) can, taken separately, be represented as having the
+form n is F or n is G. However, when we describe an inference as an instance of
+the three-line schema displayed above we are indicating that the same property-
+ascribing term F is involved in the two premisses. Likewise, we are indicating
+that the name n and general term G that occur in the premisses recur in the
+conclusion. This is worth highlighting:
+The whole point of using recurring symbols in schemas representing forms
+of inference is to indicate patterns of recurrence in the premisses and con-
+clusion. Therefore, when we fill in a schema by substituting appropriate
+expressions for the symbols, we must follow the rule: same symbols, same
+substitutions.
+So, in the present case, in moving back from our displayed abstract schema to
+a particular instance of it, we must preserve the patterns of recurrence by being
+consistent in how we substitute for the ‘F’s and ‘G’s and ‘n’s.
+(b) What about the following argument? Does this also count as an instance
+of the last schema we displayed?
+D (1) All men are men.
+(2) Socrates is a man.
+So (3) Socrates is a man.
+Instead of filling in our schema at random, we have at least this time been
+consistent, substituting uniformly for both occurrences of ‘F’, and likewise for
+both occurrences of ‘G’. However, we happen to have substituted in the same
+way each time.
+We will allow this. So, to amplify, the rule is: same schematic variable, same
+substitutions – but different schematic variables need not receive different sub-
+stitutions. In the present case, if the ‘F’s and ‘G’s are both substituted in the
+23
+
+3 Forms of inference
+same way, we still get a valid argument; D cannot have true premisses and a
+false conclusion!
+Of course, D is no use at all as a means for persuading someone of the con-
+clusion. An argument won’t persuade you of the truth of its conclusion if you
+already have to accept the very same proposition in order to believe the argu-
+ment’s premisses. Still, being valid is one thing, and being usefully persuasive is
+something different. And keeping this distinction in mind, we can happily count
+D as a limiting case of a deductively watertight argument. After all, an inference
+step that covers no ground has no chance to go wrong.
+(c) And how about the following argument?
+E (1) Socrates is a man.
+(2) All men are mortal.
+So (3) Socrates is mortal.
+Compared with the displayed abstract schema, the premisses here are stated ‘in
+the wrong order’, with the general premiss second. But so what? An inference
+step is valid, we said, just when there is no possible situation in which its prem-
+isses are true and its conclusion false. Given that definition, the validity of an
+inference doesn’t depend at all on the order in which the premisses happen to
+be stated. When we want to display a form of inference, the order in which the
+various premisses are represented in a schema is irrelevant. Hence we can take
+E as exemplifying just the same pattern of inference as before.
+(d) Last but not least, what is the relation between the symbolic schema pre-
+sented at the beginning of this section and its three variants below?
+All F are G
+n is F
+So: n is G
+All H are K
+m is H
+So: m is K
+All Φ are Ψ
+α is Φ
+So: α is Ψ
+All ¬ are ­
+? is ¬
+So: ? is ­
+Plainly, these four different schemas are alternative possible ways of representing
+the same form or pattern of inference (so don’t confuse schemas with forms of
+inference!) Remember: what we are trying to reveal is a pattern of recurrence.
+The ‘m’s, ‘n’s, ‘α’s, and ‘?’s are just different arbitrary ways of indicating how
+names recur in the common pattern. Likewise the ‘F’s or ‘Φ’s or whatever are
+just different arbitrary ways of indicating where repeated property-ascribing
+expressions are to be substituted. We can use whatever symbols take our fancy
+to do the job. Later we will mainly be using Greek letters as schematic variables;
+but for our current informal purposes we will stick to ordinary italic letters.∗
+3.3 Arguments can instantiate many patterns
+(a) It can be tempting to talk about ‘the’ form or pattern of inference step
+exemplified by an argument. But we do need to be very careful here.
+∗If the letters of the Greek alphabet (starting alpha, beta, . . . !) are not very familiar, now
+might be the time to start preparing the ground by looking at p. 412.
+24
+
+Arguments can instantiate many patterns
+Consider again the hackneyed example of argument E with its two premisses
+All men are mortal and Socrates is a man and the conclusion Socrates is mortal.
+This is, trivially, an instance of the entirely unreliable form of inference
+(1) A, B, so C
+where ‘A’ etc. stand in for whole propositions (contrast here, for example, the
+reliable form A, B, so A).
+Exposing some structure in the individual propositions, but still ignoring
+the all-important recurrences, E also instantiates the equally unreliable form
+of inference
+(2) All F are G, m is H, so n is K
+since it has the right sort of general premiss, a second premiss ascribing some
+property to a named individual, and a similar conclusion.
+Next, and now filling in enough details about the structure of the inferential
+step to bring out an inferentially reliable pattern of recurrence, our ‘Socrates’
+argument also instantiates, as we said before, the form
+(3) All F are G, n is F, so n is G.
+But we can go further. E is also an instance of perfectly reliable types of inference
+like
+(4) All F are G, Socrates is F, so Socrates is G,
+(5) All F are mortal, n is F, so n is mortal.
+(6) All men are G, Socrates is a man, so Socrates is G.
+And we could even, going to the extreme, take the inference to be the one and
+only example of the reliable type
+(7) All men are mortal, Socrates is a man, so Socrates is mortal,
+which is (so to speak) a pattern with all the details filled in!
+In sum, the ‘Socrates’ argument E exemplifies a number of different forms or
+patterns of inference, specified at different levels of generality. Which all goes to
+show that:
+There is no such thing as the unique form or pattern of inference that a
+given argument can be seen as instantiating.
+Of course, this isn’t to deny that the form of inference (3) has a special place
+in the story about E. For (3) is the most general but still reliable pattern of
+inference that the argument exemplifies. In other words, the schema All F are
+G; n is F; so, n is G gives just enough of the structure of E – but no more
+than we need – to enable us to see that the argument is in fact valid. So it is
+the reliability of this pattern of inference which someone defending argument E
+will typically want to appeal to. It is might be rather tempting, then, to fall into
+talking of the schema (3) as revealing ‘the’ pattern of inference in E; but, as
+we’ve just seen, that would be rather loose talk.
+25
+
+3 Forms of inference
+(b) A terminological note:
+It is common to refer to a universally reliable form or pattern of inference
+– i.e. one whose instances are all valid – as itself being ‘valid’.
+But if we fall in with this usage, we must emphasize again that, as just illus-
+trated, an ‘invalid’ pattern of inference like (1) or (2) – meaning a pattern whose
+instances are not all valid – can still have some particular instances that do hap-
+pen to be valid (being valid, of course, for some other reason than exemplifying
+the unreliable pattern).
+3.4 Summary
+Forms or patterns of inference can be conveniently represented by schemas
+using letters or other symbols as variables (the specific choice of symbols
+doesn’t matter). The use of these symbols is governed by the natural con-
+vention that a symbol stands in for the same expression wherever it appears
+within a given argument schema.
+There is strictly no such thing as the unique pattern or form exemplified by
+an argument.
+But when we talk of ‘the’ form of a valid argument, we typically mean the
+most general reliable form of argument that it instantiates. Note, a valid
+argument can also be an instance of some other, ‘too general’, unreliable
+forms.
+We can also say that a form of argument is valid, meaning that it is such
+that all its instances are valid.
+Exercises 3
+(a) Which of the following patterns of inference are deductively reliable, meaning
+that all their instances are valid? (Here ‘F’, ‘G’, and ‘H’ hold the places for general
+terms.) If you suspect an inference pattern is unreliable, find an instance which has to
+be invalid because it has true premisses and a false conclusion.
+(1) Some F are G; no G is H; so, some F are not H.
+(2) Some F are G; some H are F; so, some G are H.
+(3) All F are G; some F are H; so, some H are G.
+(4) No F is G; some G are H; so, some H are not F.
+(5) No F is G; no H is G; so, some F are not H.
+(6) All F are G; no G is H; so, no H is F.
+(b) What of the following patterns of argument? Are these deductively reliable?
+(1) All F are G; so, nothing that is not G is F.
+(2) All F are G; no G are H; some J are H; so, some J are not F.
+26
+
+Exercises 3
+(3) There is an odd number of F, there is an odd number of G; so there is an
+even number of things which are either F or G.
+(4) All F are G; so, at least one thing is F and G.
+(5) m is F; n is F; so, there are at least two F.
+(6) Any F is G; no G are H; so, any J is J.
+(c) Arguments of the kinds illustrated in (a) are so-called (categorical) syllogisms,
+first systematically discussed by Aristotle in his Prior Analytics.
+These syllogisms are formed from three propositions, each being of one of the fol-
+lowing four forms, which have traditional labels:
+A: All X are Y
+E: No X is Y
+I: Some X are Y
+O: Some X are not Y.
+By the way, these medieval labels supposedly come from the vowels of the Latin affirmo
+(I affirm, for the positive two) and nego (I deny, for the negative two).
+A syllogism then consists of two premisses and a conclusion, each having one of these
+forms. The two terms in the conclusion occur in separate premisses, and then there
+is a third or ‘middle’ term completing the pattern – as in our six schematic examples
+above. Two questions arising:
+(1) Which valid types of syllogism of this kind have a conclusion of the form A,
+‘All S are P’? (Use ‘M for the ‘middle’ term in a syllogism.)
+(2) Which have a conclusion of the form O, ‘Some S are not P’?
+(d) Ancient Stoic logicians concentrated on a different family of arguments. Using
+‘A’ and ‘B’ to stand in for whole propositions, and ‘not-A’ to stand in for the denial
+of what ‘A’ stands in for, they endorsed the following five basic forms of arguments.
+Indeed they held them to be so basic as to be ‘indemonstrable’:
+(1) If A then B; A; so B.
+(2) If A then B; not-B; so not-A.
+(3) not-(A and B); A; so not-B.
+(4) A or B; A; so not-B.
+(5) A or B; not-A; so B.
+Which of these principles are acceptable, which – if any – are questionable? Give
+illustrations to support your verdicts!
+What about these further forms of argument? Which are correct?
+(6) If A then B; not-A; so not-B.
+(7) If A then B; B; so A.
+(8) not-(A and B); so either not-A or not-B.
+(9) A or B; so not-(not-A and not-B).
+(10) not-not-A; so A.
+What about these general principles?
+(11) If the inference A so B is valid, and the inference B so C is valid, then the
+inference A so C is also valid.
+(12) If the inference A, B so C is valid, then so is the inference A, not-C so not-B.
+27
+
+4 Proofs
+In Chapter 1, we explained what it is for an inference step to be deductively
+valid, and then we noted that different arguments can share a common form or
+pattern of inference. Chapters 2 and 3 explored these ideas a little further.
+We now move on to consider the following question: how can we establish that
+a not-obviously-valid inference is in fact valid? One answer, in headline terms,
+is: by giving a multi-step argument that takes us from that inference’s premisses
+to its conclusion by simple, plainly valid steps – in other words, by giving a
+derivation or proof. This chapter explains.
+4.1 Proofs: first examples
+(a) Take a charmingly silly example from Lewis Carroll:
+A Babies are illogical; nobody is despised who can manage a crocodile;
+illogical persons are despised; so babies cannot manage a crocodile.
+This three-premiss, one-step, argument is in fact valid. But how can we demon-
+strate the argument’s validity if it isn’t immediately clear? Well, consider the
+following two-step derivation:
+A0
+(1) Babies are illogical. (premiss)
+(2) Nobody is despised who can manage a crocodile. (premiss)
+(3) Illogical persons are despised. (premiss)
+(4) Babies are despised. (from 1, 3)
+(5) Babies cannot manage a crocodile. (from 2, 4)
+Here, we have inserted an extra step between the three premisses and the tar-
+get conclusion (and we can omit writing ‘So’ before lines (4) and (5), as the
+commentary on the right is already enough to indicate that these lines are the
+results of inferences).
+The inference from two of the premisses to the interim conclusion (4), and then
+the second inference from the other original premiss and that interim conclusion
+(4) to the final conclusion (5), are both evidently valid. We can therefore get
+from the initial premisses to the final conclusion by a necessarily truth-preserving
+route. Which shows that the inferential step in the original argument A is valid.
+(b) Here’s a second quick example, equally daft:
+28
+
+Proofs: first examples
+B Everyone loves a lover; Romeo loves Juliet; so everyone loves Juliet.
+Take the first premiss to mean ‘everyone loves anyone who is a lover’ (where a
+lover is, by definition, a person who loves someone). Then this argument too is
+deductively valid! Here is a multi-step derivation:
+B0
+(1) Everyone loves a lover. (premiss)
+(2) Romeo loves Juliet. (premiss)
+(3) Romeo is a lover. (from 2)
+(4) Everyone loves Romeo. (from 1, 3)
+(5) Juliet loves Romeo. (from 4)
+(6) Juliet is a lover. (from 5)
+(7) Everyone loves Juliet. (from 1, 6)
+We have again indicated on the right the ‘provenance’ of each new statement as
+the argument unfolds. And by inspection we can see that each small inference
+step is valid, i.e. is necessarily truth-preserving. As the argument grows, then,
+we are adding new propositions which must also be true, assuming the original
+premisses are true. These new true propositions can then serve in turn as inputs
+to further valid inferences, yielding more truths. Everything is chained together
+so that, if the original premisses are true, each added proposition must be true
+too, and therefore the final conclusion in particular must be true. Hence the ori-
+ginal inference step in B that jumps in one leap straight across the intermediate
+stages must be valid.
+(c) These examples illustrate how to establish the validity of an unobviously
+valid inference step, using a technique already familiar to Aristotle:
+One way of demonstrating that an inferential leap from some premisses to
+a given conclusion is valid is by breaking down the big leap into smaller
+inference steps, each one of which is clearly valid.
+There is a familiar logician’s term for a multi-step argument put together in such
+a way as to form a deductively cogent derivation – it’s a proof.
+(d) One-step arguments can be merely valid (deductively cogent) or they can be
+sound (deductively cogent and proceeding from true premisses). Valid one-step
+arguments can have false conclusions; sound arguments, however, do establish
+the truth of their conclusions. There’s a similar distinction to be made about
+multi-step arguments. They too can be merely valid (deductively cogent) or they
+can be sound (deductively cogent and proceeding from true premisses). In the
+logician’s sense, then, there can be merely valid proofs and there can be sound
+proofs. It is only sound proofs that establish their conclusions as true.
+So we have another potentially awkward departure from ordinary language
+here, for we ordinarily think of a proof as, well, proving something, establishing
+it as true! In other words, by ‘proof’ we ordinarily mean a sound proof. There
+would therefore be something to be said for using one term for a cogent multi-
+step argument, derivation (say), and reserving the term proof for an argument
+29
+
+4 Proofs
+which does indeed establish its conclusion outright. (Gottlob Frege, the founding
+father of modern logic, in effect adopts such a usage.) But like it or not, this
+isn’t standard practice. And context should make it clear when we are talking
+about a ‘proof’ in the wider logician’s sense of an internally cogent argument
+(usually multi-step), and when we are using ‘proof’ more narrowly to mean a
+sound argument, an outright demonstration of truth.
+4.2 Fully annotated proofs
+(a) In our first two examples of proofs, we have indicated at each new step
+which earlier statements the inference depended on. But we can do even better
+by also explicitly indicating what type or form of inference move is being invoked
+at each stage.
+For use in our next example, then, let’s repeat two principles that we have
+met before and now briskly label them:
+Any inference step of either of the following two types is valid:
+(R) No F is G
+n is F
+So: n is not G
+(S) No F is G
+So: No G is F
+So consider the following little argument:
+C No logician is bad at abstract thought. Jo is bad at abstract thought.
+So Jo is not a logician.
+This hardly needs a proof! – but still, we can prove it, invoking (R) and (S), as
+follows:
+C0
+(1) No logician is bad at abstract thought. (premiss)
+(2) Jo is bad at abstract thought. (premiss)
+(3) No one bad at abstract thought is a logician. (from 1 by S)
+(4) Jo is not a logician. (from 3, 2 by R)
+(Why do you think we have mentioned steps (3) and (2) in that order in the
+annotation for line (4)?)
+Note that in treating the move from (1) to (3) as an instance of (S) we are –
+strictly speaking – cutting ourselves a bit of slack, quietly massaging the English
+grammar. It’s actually rather difficult to give strict rules for doing this sort of
+thing. Which is one good reason for eventually moving from considering argu-
+ments framed in messy English to considering their counterparts in more tidily
+rule-governed formalized languages.
+(b) Of course, the validity of C has nothing especially to do with Jo, logicians,
+and abstract thought. Abstracting from its premisses and final conclusion, we
+can say, more generally:
+30
+
+Fully annotated proofs
+Any inference step of the following type is valid:
+(T) No F is G
+n is G
+So: n is not F
+Further, any instance of this pattern can be shown to be valid by using a proof
+parallel to C0
+. In other words, the general reliability of (T) follows from the
+reliability of (R) and (S).
+So this little example nicely reveals another important sense in which logical
+inquiry can be systematic (compare §1.5). Not only can we treat arguments
+wholesale by considering together whole families relying on the same principles
+of inference, but we can systematically interrelate patterns of inference like (R),
+(S), and (T) by showing how the reliability of some ensures the reliability of
+others.
+Logical theory can therefore give us much more than an unstructured cata-
+logue of deductively reliable principles of inference; we can and will explore how
+principles of inference hang together. More about this later in the book!
+(c) Let’s take another argument from Lewis Carroll, who is an inexhaustible
+source of silly examples (there is no point in getting too solemn at this stage!):
+D Anyone who understands human nature is clever; every true poet
+can stir the heart; Shakespeare wrote Hamlet; no one who does not
+understand human nature can stir the heart; no one who is not a
+true poet wrote Hamlet; so Shakespeare is clever.
+The big inferential leap from those five premisses to the conclusion is in fact
+valid. For note the following:
+Any inference step of either of the following two types is valid:
+(U) Any/every F is G
+n is F
+So: n is G
+(V) No one who isn’t F is G
+So: Any G is F
+Then we can argue as follows, using these two forms of valid inference step:
+D0
+(1) Anyone who understands human nature is clever.
+(premiss)
+(2) Every true poet can stir the heart. (premiss)
+(3) Shakespeare wrote Hamlet. (premiss)
+(4) No one who does not understand human nature
+can stir the heart. (premiss)
+(5) No one who is not a true poet wrote Hamlet. (premiss)
+(6) Anyone who wrote Hamlet is a true poet. (from 5, by V)
+(7) Shakespeare is a true poet. (from 6, 3, by U)
+31
+
+4 Proofs
+(8) Shakespeare can stir the heart. (from 2, 7, by U)
+(9) Anyone who can stir the heart understands human
+nature. (from 4, by V)
+(10) Shakespeare understands human nature. (from 9, 8, by U)
+(11) Shakespeare is clever. (from 1, 10, by U)
+That’s all very very laborious. But now we have the provenance of every move
+fully annotated. Each of the inference steps is an instance of a clearly truth-
+preserving pattern, and together they get us from the initial premisses of the
+argument to its final conclusion. Hence, if the initial premisses are true, the
+conclusion must be true too. So our proof here really does show that the original
+argument D is deductively valid.
+4.3 Glimpsing an ideal
+(a) Using toy examples, we have now glimpsed an ideally explicit way of setting
+out one kind of regimented multi-step proof. Every premiss gets stated at the
+outset and is explicitly marked as such; and then we write further propositions
+one under another, each coming with a certificate which tells us what it is inferred
+from and what principle of inference is being invoked.
+Needless to say, everyday arguments (and not-so-everyday proofs in math-
+ematics) normally fall a long way short of meeting these ideal standards of
+explicitness! They rarely come ready-chunked into numbered statements, with
+each new inference step bearing a supposed certificate of excellence. However,
+faced with a puzzling multi-step argument, massaging it into something nearer
+this fully documented shape will help us to assess the argument. On the one
+hand, an explicitly annotated proof gives a critic a particularly clear target to
+fire at. If someone wants to reject the conclusion, then they will have to rebut
+one of the premisses, show an inference step doesn’t have the claimed form, or
+come up with a counterexample to the reliability of one of the forms of inference
+that is explicitly called on. On the other hand, looking on the bright side, if the
+premisses are agreed and if the inference moves are uncontentiously valid, then
+the proof will establish the conclusion beyond further dispute.
+(b) The exercise of regimenting an argument into a more ideally explicit form
+will reveal redundancies (premisses or inferential detours that are not needed
+to get to the final conclusion) and will also expose where there are suppressed
+premisses (i.e., premisses that are not stated but which are needed to get a
+well-constructed proof).
+Traditionally, arguments with suppressed premisses are called enthymemes.
+Without worrying about that label, here’s an example:
+E The constants of nature have to take values in an extremely narrow
+range (have to be ‘fine-tuned’) to permit the evolution of intelligent
+life. So the universe was intelligently designed.
+As it stands this is plainly gappy: there are unspoken assumptions in the back-
+32
+
+Deductively cogent multi-step arguments
+ground. But it is instructive to try to turn this reasoning into a deductively
+valid argument, by making explicit the currently suppressed premisses. One
+such premiss will be uncontroversial, just noting that intelligent life has evolved.
+The other premiss will be much more problematic: roughly, intelligent design is
+needed in order for the universe to be fine-tuned enough. Only with some such
+additions can we get a deductively cogent argument.
+4.4 Deductively cogent multi-step arguments
+When is a multi-step argument internally cogent? The headline answer is pre-
+dictable: when each inference step is cogent and also the steps are chained
+together in the right kind of way.
+(a) Consider first the following mini-argument:
+F (1) All philosophers are logicians. (premiss)
+(2) All logicians are philosophers. (from 1?!)
+The inference here is horribly fallacious. It just doesn’t follow from the premiss
+that all philosophers are logicians that only philosophers are logicians. (You
+might as well argue ‘All women are human beings, hence all human beings are
+women’.)
+Here’s another really bad argument:
+G (1) All existentialists are philosophers. (premiss)
+(2) All logicians are philosophers. (premiss)
+(3) All existentialists are logicians. (from 1, 2?!)
+It plainly doesn’t follow from the claims that the existentialists and logicians
+are both among the philosophers that any of the existentialists are logicians,
+let alone that all of them are. (You might as well argue ‘All women are human
+beings, all men are human beings, hence all women are men’.)
+But now imagine that someone chains this pair of rotten inferences together
+into a two-step argument as follows:
+H (1) All existentialists are philosophers. (premiss)
+(2) All philosophers are logicians. (premiss)
+(3) All logicians are philosophers. (from 2?!)
+(4) All existentialists are logicians. (from 1, 3?!)
+Our reasoner first makes the same fallacious inference as in F; and then they
+compound the sin by committing the same howler as in G. So they have gone
+from the initial premisses H(1) and H(2) to their final conclusion H(4) by two
+quite terrible moves.
+Yet note that in this case – despite the howlers along the way – the final
+conclusion H(4) in fact really does follow from the initial premisses H(1) and
+H(2). If the existentialists are all philosophers, and all philosophers are logicians,
+then the existentialists must of course be logicians!
+33
+
+4 Proofs
+What is the moral of this example? If we were to say that a multi-step argu-
+ment is deductively cogent just if the big leap from the initial premisses to the
+final conclusion is valid, then we’d have to count the two-step argument H as a
+cogent proof. Which would be a very unhappy way of describing the situation,
+given that the two-step derivation involves a couple of nasty fallacies!
+For a correctly formed proof – a deductively cogent multi-step argument,
+where everything is in good order – we should therefore require not just that the
+big leap from the initial premisses to the final conclusion is valid, but that the
+individual inference steps along the way are all valid too.
+Exactly as you would expect!
+(b) But that is not the whole story. For deductive cogency, we also need a
+proof’s valid inference steps to be chained together in the right kind of way.
+To illustrate, consider the inference step here:
+I (1) Socrates is a philosopher. (premiss)
+(2) All philosophers have snub noses. (premiss)
+(3) Socrates is a philosopher and all philosophers have
+snub noses. (from 1, 2)
+That’s trivially valid (since from A together with B you can infer A-and-B).
+Next, here is another equally trivial valid inference step (since from A-and-B
+you can of course infer B):
+J (1) Socrates is a philosopher and all philosophers have
+snub noses. (premiss)
+(2) All philosophers have snub noses. (from 1)
+And thirdly, here is another plainly valid inference step, one of a very familiar
+form which we’ve met before:
+K (1) Socrates is a philosopher. (premiss)
+(2) All philosophers have snub noses. (premiss)
+(3) Socrates has a snub nose (from 1, 2)
+(Note that I and K have the same premisses and different conclusions – but
+that’s fine. We can extract more than one implication from the same premisses!)
+Taken separately, then, those three little inference steps are entirely unprob-
+lematic. However, imagine now that someone chains these steps together to get
+the following unholy tangle:
+L (1) Socrates is a philosopher. (premiss)
+(2) Socrates is a philosopher and all philosophers
+have snub noses. (from 1, 3, as in I)
+(3) All philosophers have snub noses. (from 2 as in J)
+(4) Socrates has a snub nose. (from 1, 3 as in K)
+By separately valid steps we seem to have deduced the shape of Socrates’ nose
+just from the premiss that he is a philosopher! What has gone wrong?
+34
+
+Indirect arguments
+The answer is plain. In the middle of the argument we have gone round in a
+circle. L(2) is derived from inputs including L(3), and then L(3) is derived from
+L(2). Circular arguments like this can’t take us anywhere. Which shows that
+there is another condition for being a deductively cogent multi-step argument.
+As well as the individual inference steps all being valid, the steps must be chained
+together in a non-circular way. In particular, each step – unless a newly made
+assumption – must depend only on what’s gone before. As you would expect.
+4.5 Indirect arguments
+(a) So far, so straightforward. But now we need to complicate the story, intro-
+ducing an important new idea, namely that we often use indirect arguments.
+For example, we often try to establish a conclusion not-S by first supposing the
+opposite, i.e. S, and then showing that this leads to something absurd.
+Return to the silly crocodile argument A0
+in §4.1. Imagine that someone has
+a momentary lapse and pauses over the final step (where we inferred Babies
+cannot manage a crocodile from the original premiss Nobody is despised who can
+manage a crocodile together with the interim conclusion Babies are despised).
+How could we convince them that this step really is valid?
+We might try amplifying the argument so we get an expanded (not quite fully
+documented) proof which now runs as follows:
+A00
+(1) Babies are illogical. (premiss)
+(2) Nobody is despised who can manage a crocodile.
+(premiss)
+(3) Illogical persons are despised. (premiss)
+(4) Babies are despised. (from 1, 3)
+Suppose temporarily, for the sake of argument,
+(5) Babies can manage a crocodile. (supposition)
+(6) Babies are not despised. (from 2, 5)
+(7) Contradiction! (from 4, 6)
+Our supposition leads to absurdity, hence
+(8) Babies cannot manage a crocodile. (from 5–7 by RAA)
+What is going on in this expanded proof? We want to establish (8). But this
+time, instead of aiming directly for the conclusion, we branch off by temporarily
+supposing the exact opposite is true, i.e. we suppose (5). However, this suppos-
+ition immediately leads to something that flatly contradicts an earlier claim.
+Hence the temporary supposition (5) has to be rejected. Therefore its denial (8)
+must be true after all.
+The terse justification for the final step ‘(from 5–7 by RAA)’ indicates that
+we have made a reductio ad absurdum inference, to use the traditional name –
+the supposition made for the sake of argument at (5) leads to absurdity at (7),
+so has to be rejected.
+Note by the way that, in the indented part of the proof, we are working with
+our initial premisses plus the new temporary supposition all in play, assumptions
+35
+
+4 Proofs
+which taken together are in fact inconsistent. By the end of the (short!) indented
+bit of the proof, we have exposed this inconsistency by showing that those as-
+sumptions together entail a contradiction. As we said back in §2.4, it is very
+important that we can in this way argue validly from inconsistent assumptions
+to expose their inconsistency.
+(b) Here is another quick example. Take the argument:
+M No girl likes any unreconstructed sexist; Caroline is a girl who likes
+anyone who likes her; Henry likes Caroline; hence Henry is not an
+unreconstructed sexist.
+This is valid. Here is one way to see that it is, by using another reductio argument:
+M0
+(1) No girl likes any unreconstructed sexist. (premiss)
+(2) Caroline is a girl who likes anyone who likes her.
+(premiss)
+(3) Henry likes Caroline. (premiss)
+(4) Caroline is a girl who likes Henry. (from 2, 3)
+(5) Caroline is a girl. (from 4)
+(6) Caroline likes Henry. (from 4)
+Suppose temporarily, for the sake of argument,
+(7) Henry is an unreconstructed sexist. (supposition)
+(8) No girl likes Henry. (from 1, 7)
+(9) Caroline does not like Henry. (from 5, 8)
+(10) Contradiction! (from 6, 9)
+Our supposition leads to absurdity, hence
+(11) Henry is not an unreconstructed sexist. (from 7–10 by RAA)
+(c) Let’s now spell out the (RAA) principle invoked in these two proofs: the
+idea is surely a familiar one, even if we are now spelling it out more explicitly
+than you are used to seeing. We can put it like this:
+Reductio ad absurdum If A1, A2, . . . , An (as background premisses) plus
+the temporary supposition S entail a contradiction, then A1, A2, . . . , An by
+themselves entail not-S.
+Here, the ‘A’s and ‘S’ stand in for whole propositions; and entailing a contra-
+diction is a matter of entailing some proposition C while also entailing its denial
+not-C (or equivalently, entailing the single proposition C and not-C).
+It should be clear that the (RAA) principle is a good one. But it is worth
+spelling out carefully why it works:
+Assume that the As plus S do entail a contradiction C and not-C. Now,
+whatever is entailed by truths must also be true (since entailment is truth-
+preserving). So suppose that the As plus S were all true together. Then C
+and not-C would have to be true too. But that’s ruled out, as a contradiction
+can never be true. So the As plus S cannot all be true together.
+36
+
+Summary
+Of course, just knowing that at least one of As plus S must be false
+doesn’t tell us where to pin the blame! However, we can conclude this: in
+any situation in which the As are all true, the remaining proposition S must
+be the false one. Hence those propositions A1, A2, . . . , An entail not-S.
+(Question: What happens when n = 0 and there are no background premisses?)
+(d) Reductio ad absurdum arguments are naturally called indirect arguments.
+We don’t go straight from premisses to conclusion, but take a side step via some
+additional supposition which we temporarily add for the sake of argument and
+then eventually ‘discharge’. (We have visually signalled the side step by indenting
+the column of argument to the right when we bring a new supposition into play,
+and going back left when the supposition is dropped again.)
+As we will see later, there are other familiar kinds of indirect arguments. And
+to cover such indirect forms of reasoning, we will have to extend what we said
+before about cogent multi-step arguments. In particular, we must now permit
+steps which introduce new temporary suppositions ‘for the sake of argument’
+(so long as they are clearly flagged). Then, as well as ordinary valid inference
+steps which depend on what we have previously established and/or some new
+assumption(s) currently in play, we will also allow inference steps like (RAA),
+which allow us to draw consequences when we have constructed appropriate
+‘subproofs’ starting with temporary assumptions.
+Our discussion in this section necessarily only gives a hint of what is to come:
+we will return to the topic of indirect arguments when we eventually start dis-
+cussing formal ‘natural deduction’ proofs in Chapter 20. But it is worth noting
+one point straightaway. In an indirect argument, we make temporary assump-
+tions or suppositions; and to suppose some proposition is true for the sake of
+argument is plainly not to assert its truth outright. Therefore propositions, the
+ingredients of arguments, do need to be distinguished from outright assertions.
+Propositions can be asserted, supposed, rejected, wondered about, and more.
+4.6 Summary
+To establish the validity of a perhaps unobvious inferential leap we can
+use deductively cogent multi-step arguments, i.e. proofs, filling in the gap
+between premisses and conclusion.
+Simple, direct, proofs chain together inference steps that are valid – ideally,
+ones which are obviously valid – building up from the initial premisses to the
+desired conclusion, with each new step depending on what’s gone before.
+However, some common methods of proof like reductio ad absurdum are
+‘indirect’, and involve making new temporary suppositions for the sake of
+argument, suppositions that are later discharged. (The availability of in-
+direct modes of inference complicates the story about what makes for a
+deductively cogent multi-step argument; we return to this.)
+37
+
+4 Proofs
+Exercises 4
+Which of the following arguments are valid? Where an argument is valid, sketch an
+informal proof. Some of the examples are enthymemes that need repair.
+(1) Only logicians are good philosophers. No existentialists are logicians. Some
+existentialists are French philosophers. So, some French philosophers are not
+good philosophers.
+(2) No philosopher is illogical. Jones keeps making argumentative mistakes. No
+logical person keeps making argumentative mistakes. All existentialists are
+philosophers. So, Jones is not an existentialist.
+(3) No experienced person is incompetent. Jenkins is always blundering. No com-
+petent person is always blundering. So, Jenkins is inexperienced.
+(4) Jane has a first cousin. Jane’s father is an only child. So, if Jane’s mother
+hasn’t a sister, she has a brother.
+(5) Every event is causally determined. No action should be punished if the agent
+isn’t responsible for it. Agents are only responsible for actions they can avoid
+doing. Hence no action should be punished.
+(6) Some chaotic attractors are not fractals. All Cantor sets are fractals. Hence
+some chaotic attractors are not Cantor sets.
+(7) Something is an elementary particle only if it has no parts. Nothing which has
+no parts can disintegrate. An object that cannot be destroyed must continue
+to exist. So an elementary particle cannot cease to exist.
+(8) Either the butler or the cook committed the murder. The victim died from
+poison if the cook was the murderer. The butler carried out the murder only
+if the victim was stabbed. The victim didn’t die from poison. So, the victim
+was stabbed.
+(9) Superman is none other than Clark Kent. The Superhero from Krypton is
+Superman. The Superhero from Krypton can fly. Hence Clark Kent can fly.
+(10) Jack is useless at logic or he simply isn’t ready for the exam. Either Jack will
+fail the exam or he is not useless at logic. Either it’s wrong that he won’t fail
+the exam or he is ready for it. So Jack will fail.
+(11) Any elephant weighs more than any horse. Some horses weigh more than any
+donkey. Hence any elephant weighs more than any donkey.
+(12) When I do an example without grumbling, it is one that I can understand.
+No easy logic example ever makes my head ache. This logic example is not
+arranged in regular order, like the examples I am used to. I can’t understand
+these examples that are not arranged in regular order, like the examples I am
+used to. I never grumble at an example, unless it gives me a headache. So,
+this logic example is difficult.
+Finally, an example that requires a minimal amount of arithmetical knowledge:
+(13)
+√
+2 cannot be a rational number, i.e. a fraction. We can show this as follows.
+Suppose
+√
+2 = m/n, where this fraction is in lowest terms. Then (i) m2
+= 2n2
+,
+so m is even, and hence m = 2k. (ii) Then n2
+= 2k2
+, so n is even, and hence
+m isn’t (or else m/n wouldn’t be in lowest term). Hence (iii) our supposition
+leads to contradiction.
+Set this out as a line-by-line reductio proof more in the style of §4.5.
+38

@@ -1,0 +1,732 @@
+14 Tautologies
+In this short chapter, we note a particularly important class of wffs formed using
+our truth-functional PL connectives, namely the wffs that are necessarily true
+‘in virtue of their logical form’ (as we might put it).
+14.1 Tautologies and contradictions
+(a) As we have seen, given any wff of a PL language, we can calculate its truth
+value for any combinatorially possible valuation of its atoms. Usually, the wff will
+be true on some of these valuations and false on others. However, we occasionally
+get a uniform result:
+A PL wff is a tautology if and only if it takes the value true on every
+combinatorially possible valuation of the atoms in the wff.
+A wff is a contradiction if and only if it takes the value false on every such
+valuation.
+Trivial two-line tables show that the following are tautologies (assume here
+and later that we are working in PL languages with the relevant atoms):
+(1) (P ∨ ¬P)
+(2) ¬(P ∧ ¬P).
+And a moment’s reflection shows that these wffs ought invariably to be true,
+whatever their interpretation and however the world is.
+The fact that (1) is a tautology reflects our stipulation that, however the
+world is, a given PL atom is determinately either true or false. There is no
+middle option. So this is a formal instance of the Law of Excluded Middle: for
+any proposition, either it or its negation is true.
+The fact that (2) is a tautology reflects our stipulation that in PL languages
+negation flips values and hence a wff and its negation are never true together.
+So this is a formal instance of Aristotle’s Law of Non-contradiction: for any
+proposition, it can’t be the case that both it and its negation hold.
+Here is another tautology:
+(3) ((P ∧ Q) ∨ (¬P ∨ ¬Q)).
+Again, this ought to be inevitably true. Given our assumption that atoms have
+determinate values, then – for any two – either they are both true, or at least
+120
+
+Tautologies and contradictions
+one of them is false and so its negation is true. For future reference, though, here
+is a truth table to show that this wff is indeed a tautology:
+P Q ((P ∧ Q) ∨ (¬P ∨ ¬Q))
+T T T T F
+T F F T T
+F T F T T
+F F F T T
+(b) However, tautologies need not be quite as obvious as our first three! For
+example, take the wff
+(4) [¬{¬(P ∧ Q) ∧ ¬(P ∧ R)} ∨ ¬{P ∧ (Q ∨ R)}].
+For readability, we have varied the styles of brackets to make it clear that this
+is a disjunction, both of whose disjuncts are of the form ‘¬{. . .}’. We can then
+construct a truth table, using our shortcuts and also doing some of the working
+in our heads. We quickly arrive at
+P Q R [¬{¬(P ∧ Q) ∧ ¬(P ∧ R)} ∨ ¬{P ∧ (Q ∨ R)}]
+T T T T F T F T
+T T F T F T F T
+T F T T F T F T
+T F F T T F
+F T T T T F
+F T F T T F
+F F T T T F
+F F F T T F
+5 4 3/6 2 1
+Here, we evaluate the second curly-bracketed subformula first (just because it’s
+simpler – step 1); then we flip values to evaluate its negation (2); and that enables
+us to fix the value of the whole disjunction on the last five lines (3). Next, we
+evaluate the first curly-bracketed subformula on the three lines we still need to
+examine (4); then we evaluate its negation (5). That enables us to complete the
+table for the whole disjunction (6).
+(c) If a wff α takes the value true on every valuation of its atoms, then ¬α will
+always take the value false; and vice versa. Hence:
+The negations of tautologies are contradictions. Conversely, the negations
+of contradictions are tautologies.
+Hence ¬((P ∧ Q) ∨ (¬P ∨ ¬Q)), the negation of the tautology (3) above, counts
+as a contradiction. Therefore, in our stretched usage of the term, not all contra-
+dictions will have the form (α ∧ ¬α), where a wff is directly conjoined with its
+negation (compare §4.5(c)).
+However, every contradiction in our wide sense will have the same truth table
+as an explicit contradiction in the sense of a wff of the form (α ∧ ¬α) – see the
+Exercises.
+121
+
+14 Tautologies
+14.2 Generalizing examples of tautologies
+(a) Let’s introduce some standard symbolic shorthand for use in our meta-
+language, logicians’ English:
+We abbreviate the claim that γ is a tautology as follows:  γ.
+(As a mnemonic, you can for the moment think of the double turnstile symbol
+‘’ as a stylized superposition of the two ‘t’s from ‘tautology’.) So, we know that
+(1)  (P ∨ ¬P)
+(2)  ¬(P ∧ ¬P)
+(3)  ((P ∧ Q) ∨ (¬P ∨ ¬Q))
+(4)  (¬(¬(P ∧ Q) ∧ ¬(P ∧ R)) ∨ ¬(P ∧ (Q ∨ R))).
+As we’ve already noted, these claims are implicitly general. They hold for any
+PL language with the right atoms – i.e. (1) to (4) are true irrespective of the
+interpretation of the atoms.
+(b) But of course, there is nothing special about the choice of atoms appear-
+ing in our initial samples of tautologies. For example, the wffs (R ∨ ¬R) and
+(P00
+∨ ¬P00
+) are equally good instances of the law of excluded middle. So too are
+((P ∧ Q) ∨ ¬(P ∧ Q)) and ((R ∨ (¬Q ∧ S)) ∨ ¬(R ∨ (¬Q ∧ S))), where we disjoin
+a more complex wff with its negation. In fact, any substitution instance of the
+schema (α ∨ ¬α) will be a tautology. So there’s further level of generality here:
+for any wff α, whether atomic or molecular, we have
+(10
+)  (α ∨ ¬α).
+The same goes for other tautologies, of course. Take any tautology, and form a
+basic schema from it (in the sense of §11.6(c)); in other words, form a schema that
+gives the tautology’s structure down to the level of atoms. Then any substitution
+instance of this schema is also a tautology. So, for example, for any wffs α, β, γ,
+(20
+)  ¬(α ∧ ¬α)
+(30
+)  ((α ∧ β) ∨ (¬α ∨ ¬β)).
+(40
+)  (¬(¬(α ∧ β) ∧ ¬(α ∧ γ)) ∨ ¬(α ∧ (β ∨ γ))).
+(c) Why can we generalize claims about tautologies in this way? Let’s slowly
+think through an example:
+Consider ((P ∧ Q) ∨ (¬P ∨ ¬Q)), because in the previous section we showed
+that this wff is a tautology by writing out its truth table. The table showed
+the particular way in which the truth value of our wff (and of its main
+subformulas) depends on a valuation of its constituent atoms. We can now
+generalize by writing down a schematic version of the table:
+α β ((α ∧ β) ∨ (¬α ∨ ¬β))
+T T T T F
+T F F T T
+F T F T T
+F F F T T
+122
+
+Tautologies, necessity, and form
+This tells us how the truth value of a wff of the form ((α ∧ β) ∨ (¬α ∨ ¬β))
+similarly depends – in just the same particular way – on a valuation of
+its constituent wffs α and β. So whatever truth values α and β take, the
+corresponding wff of the form ((α ∧ β) ∨ (¬α ∨¬β)) is true. Hence whatever
+values the atoms inside α and β take, the wff ((α ∧ β) ∨ (¬α ∨ ¬β)) will
+come out true. Therefore that wff is a tautology.
+This line of argument can be applied to any tautology. So here it is again, a bit
+more abstractly – just bear in mind that (a) forming a basic schema from a wff
+and then taking an instance of that schema is the same as (b) directly replacing
+the atoms in the original wff with some wffs (same atom, same replacement).
+(i) Start with a tautology whose constituent atoms are (say) P, Q, . . . . By
+assumption, whatever values these atoms have, the wff in question is
+true.
+(ii) Now systematically replace P, Q, . . . , throughout our tautology with
+the wffs α, β, . . . , respectively.
+(iii) Then the truth value of the resulting new wff will depend on the truth
+values of these new constituent wffs α, β, . . . , exactly as the truth
+value of the original wff depends on the values of their original atoms.
+So whatever values these new constituents have, the new wff is also
+true.
+(iv) So whatever values of the atoms inside the wffs α, β, . . . have, the new
+wff is true. It is therefore a tautology.
+Hence, whenever we show that a particular wff is a tautology, we get an implicitly
+general result. Buy one tautology, and you get indefinitely many more for free.
+(d) It is natural to say that, if we start from a particular tautology and con-
+struct a basic schema for it, what we get is a tautological schema. Then what
+we’ve shown in this section can be neatly summed up as follows:
+Any substitution instance of a tautological schema is also a tautology.
+Note, however, an important contrast: not every instance of a non-tautological
+schema need be a non-tautology. For a simple example, the schema (α ∨ ¬β) is
+of course not a tautological schema! But now consider the special case where we
+substitute the same way for both α and β.
+14.3 Tautologies, necessity, and form
+(a) To repeat, the tautologies of a PL language are the wffs which we can
+mechanically determine to be true, even while ignoring the particular meanings
+of the atoms, and while ignoring the situation in the world.
+Since they come out true however the world might be, tautologies express
+necessary truths in the strong sense of §2.1(d). Moreover, since the topics of the
+atoms will be irrelevant (it is the distribution of the topic-neutral connectives
+123
+
+14 Tautologies
+which makes a tautology a tautology), it is also natural to say that tautologies
+are logically necessary in the sense of §6.3.
+Now, the general notion of necessity – the idea of something’s being true
+in all possible worlds – has its very puzzling aspects. What are these possible
+worlds of which we speak? If they are a mere metaphor, how do we cash out this
+façon de parler? How can we possibly know what is true in all possible worlds?
+But whatever the broader worries here, the necessary truth of PL tautologies
+seems relatively unmysterious. We stipulated that PL atoms get meanings which
+ensure that they have determinate truth values in any situation (this was our
+Determinacy assumption in §10.3). We then stipulated the meanings of the three
+connectives precisely in order to make PL wffs truth-functional (in §10.5). It is
+then a side effect of these stipulations that certain special wffs, the tautolo-
+gies, must come out true on every combinatorially possible valuation, and hence
+however things might be in the world.
+Tautologies are sometimes said to be ‘true by definition’ – or are said to be
+‘vacuously true’, echoing Wittgenstein’s claim that tautologies ‘say nothing’ (in
+fact, we owe our logical use of the word ‘tautology’ to his Tractatus Logico-
+Philosophicus). But these claims are best understood as just variations on the
+basic theme that you don’t have to know how things are in this world or in any
+other world in order to determine the truth value of a tautological wff.
+(b) Take a language where the atom R says that Rosalind is a mother, while S
+says that all mothers are parents. Then note that
+(1) S expresses a necessary truth. But trivially it is not a tautology, for no
+atom can be a tautology.
+(2) (R ∨ S) also expresses a necessary truth. But again it is not a tautology,
+though this time we do need to use the truth table for disjunction in
+showing that it must be true given that S has to be true.
+(3) (S ∨ ¬S) is also a necessary truth – and this is overdetermined. It is
+a necessary truth because S has to be true and hence so must be the
+disjunction of S with anything else. It is also a necessary truth because
+it is a substitution instance of the tautological schema (α ∨ ¬α).
+It is worth pausing over (2). So think again about the truth table for the wff
+(R ∨ S). As we go through all the combinatorially possible valuations for the
+atoms, our table includes the line where R := F, and S := F; and on that line
+(R ∨ S) := F – which is why the wff isn’t a tautology.
+But this doesn’t stop the wff, with its given interpretation, being necessarily
+true. For the combinatorially possible valuation R := F, S := F, is not a realizable
+valuation, since there is no possible way that the world can be, keeping the sense
+of the atoms fixed, where S := F (see §12.4). That’s why there is no possible way
+that the world can be, with the sense of the atoms as given, which can make
+(R ∨ S) := F. So that wff is necessarily true even if not tautologous.
+(c) The tautologies, to repeat, are the wffs of a PL language whose truth can
+be derived purely from the meaning and distribution of the connectives, without
+124
+
+Tautologies as analytically true
+attending to the meaning of the atoms. For example, ((P ∧ Q) ∨ (¬P ∨ ¬Q)) is a
+tautology; and it is the pattern in which the connectives appear with their given
+meanings which explains why this wff is always true. This pattern or logical form
+in which the connectives appear can be displayed using ((α ∧ β) ∨ (¬α ∨ ¬β)), a
+basic schema for the tautology. And there’s a good sense in which it is because
+the wff has that form that it’s a tautology.
+In §11.6(b), we stressed the general point that we can’t talk in an unquali-
+fied way about ‘the’ form of an individual wff – a wff can instantiate different
+schematic forms at different levels of detail. But it is natural to fall into saying
+that the logical form of a wff is the form which gets displayed by a basic schema
+for the wff (because that schema will show all the wff’s structural detail apart
+from the particular choice of atoms). And so, generalizing the point in the last
+paragraph, we can say:
+A PL tautology is true in virtue of its logical form.
+(d) Our official definition of a tautology applies to wffs of PL languages. Later,
+we will carry over the notion to apply to the wffs of richer formal languages
+which still contain some truth-functional connectives.
+By extension, we can also describe certain claims in ordinary English as taut-
+ologies, if they involve what are naturally construed as truth-functional connec-
+tives and a PL rendition is a tautology. And these ordinary-language claims too
+might then be said, rather more loosely, to be true in virtue of their logical form
+– but we won’t attempt to give a really sharp sense to this idea.
+14.4 Tautologies as analytically true
+We finish the chapter by noting that there is an interestingly deep philosophical
+question waiting in the wings here.
+Tautologies are true because of the meanings of the connectives and how the
+connectives are put together. Let’s follow convention, and say that a proposition
+is analytically true if it is true because of (i) the meanings of (some of) the words
+involved in expressing it and (ii) how these words are put together. The idea is
+that an analytically true proposition can be seen to be true just by analysing it
+and reflecting on that analysis. Then, in another traditional slogan, tautologies
+are analytic, i.e. analytically true.
+Now for the lurking question. Not every necessary truth – in the strongest
+sense of ‘necessary’ – is a truth-functional tautology. But we might wonder all
+necessary truths are similar to tautologies at least in being analytic? That would
+be a quite beautifully demystifying theory about the nature of necessity. And
+it seems plausible, perhaps, for the likes of ‘No bachelor is married’ and ‘Every
+mother is a parent’: these too are surely in some sense true in virtue of the
+meaning of the words involved. But moving beyond relative trivia, does the
+theory apply, say, to the necessary truths of arithmetic? Are they analytic?
+We will have to leave this last question hanging: it deserves a book in itself.
+125
+
+14 Tautologies
+14.5 Summary
+Wffs of a PL language which are true on every valuation of their atoms are
+tautologies. Wffs that are false on every valuation are contradictions. And
+note that contradictions do not have to be of the form (α ∧ ¬α).
+We abbreviate the claim that γ is a tautology as:  γ.
+A PL tautology remains a tautology whatever the meaning of the atoms;
+and any wff instantiating its basic form will also be a tautology.
+PL tautologies are necessary truths: but not all the necessary truths ex-
+pressible in some PL language need be tautologies. The tautologies can be
+said to be true in virtue of logical form.
+The necessary truth of tautologies is unpuzzling, a spin-off from the semantic
+rules governing the connectives.
+Exercises 14
+(a) Which of the following wffs are tautologies, which are contradictions, and which
+are neither?
+(1) ¬((¬¬Q ∧ ¬¬P) ∨ ¬(P ∧ Q))
+(2) (P ∨ ((¬P ∨ Q) ∧ ¬Q))
+(3) ({P ∨ ¬(Q ∧ R)} ∨ {(¬P ∧ Q) ∧ R})
+(4) ({P ∨ (Q ∧ ¬R)} ∨ ¬{(¬P ∨ R) ∨ Q})
+(5) ({P ∧ (¬Q ∨ ¬R)} ∨ ¬{(P ∨ ¬R) ∨ ¬Q})
+(6) ¬({(P ∧ ¬(Q ∧ S)) ∨ ¬R} ∧ ¬{(P ∧ ¬(Q ∧ S)) ∨ ¬R})
+(7) ¬({¬(P ∧ ¬R) ∧ ¬(Q ∧ ¬S)} ∧ ¬{¬(P ∨ Q) ∨ (R ∨ S)})
+(b*) Which of the following claims are true about PL wffs, and why?
+(1) The conjunction of a contradiction and any another wff is still a contradiction.
+(2) The conjunction of a tautology and any another wff is still a tautology.
+(3) The disjunction of two tautologies is a tautology.
+(4) All the tautologies in a PL language express the same truth function as each
+other.
+(5) Every contradiction in a PL language has the same truth table as a wff of the
+form (α ∧ ¬α).
+If a wff is neither a tautology nor a contradiction, it is said to be contingent. Which of
+the following claims are true, and why?
+(6) The negation of a contingent wff is contingent.
+(7) The disjunction of two contingent wffs is contingent.
+(8) The conjunction of two contingent wffs is contingent.
+(9) The disjunction of two contingent wffs is never a contradiction.
+126
+
+15 Tautological entailment
+In this pivotal chapter, our work on PL languages at last gets put to use in
+the assessment of arguments! We introduce the crucial truth-table test for the
+validity of inferences which rely on the connectives ‘and’, ‘or’, and ‘not’.
+15.1 Three introductory examples
+(a) Consider the everyday argument
+A Jack is logical. It isn’t the case that he is logical while Jill isn’t.
+Hence Jill is logical.
+Now construct an ad hoc PL language where P means Jack is logical and Q means
+Jill is logical (we ignore any potential vagueness here). Then we can render A
+into this language, capturing the argument’s essential structure:
+A0
+P , ¬(P ∧ ¬Q) 6 Q.
+Here we use the symbol ‘6’ as an inference marker, and use the comma to
+separate premisses. But that’s fine: both the ‘therefore’ sign and the comma do
+belong to the official alphabet of our PL languages (see §9.1).
+Now let’s evaluate the premisses and the conclusion of A0
+for each possible
+assignment of values to their atoms, setting out the results in a table:
+P Q P ¬(P ∧ ¬Q) Q
+T T T T T
+T F T F F
+F T F T T
+F F F T F
+We use a double line to separate off the list of possible valuations of atoms on
+the left from the part of the table which records the values of the premisses on
+each valuation. Then we use another double line before giving the correspond-
+ing values of the conclusion. In this mini-example, one of the premisses and the
+conclusion is an atom (so we can simply copy their values across). And to re-
+duce clutter, we have omitted working and simply given the overall value of the
+remaining complex wff, written as usual under its main connective.
+Now look along the rows of this truth table. We find, by inspection, that there
+is no valuation of the atoms that makes the premisses true and the conclusion
+127
+
+15 Tautological entailment
+false. Hence, however the world might be with respect to the truth values of P
+and Q – and the four listed combinations of values are the only possible ones –
+there is no situation in which the premisses will be true and conclusion false. So
+argument A0
+is valid.
+That A0
+is valid was no doubt clear from the start! However – and this is the
+crucial advance – we have now proved the argument’s validity. By a simple cal-
+culation, we have shown than in any possible situation, if the premisses of A0
+are
+true, the conclusion is true too just because of the meanings of the connectives.
+And since A0
+is valid, the original argument A is valid, for the arguments
+plainly stand or fall together.
+(b) Consider next the argument
+B Jack or Jill or both went up the hill. But it isn’t the case that Jack
+and Jo went up the hill. Hence Jo and/or Jill went up the hill.
+Take a different ad hoc PL language, this time one where P means Jack went up
+the hill, Q means Jill went up the hill, and R means Jo went up the hill. Then
+we can translate the argument B, capturing its logical structure, as follows:
+B0
+(P ∨ Q) , ¬(P ∧ R) 6 (R ∨ Q).
+And now we work out the following truth table:
+P Q R (P ∨ Q) ¬(P ∧ R) (R ∨ Q)
+T T T T F T
+T T F T T T
+T F T T F T
+T F F T T F
+F T T T T T
+F T F T T T
+F F T F T T
+F F F F T F
+Inspection reveals that there is a valuation of atoms which makes the premisses
+of B0
+true and the conclusion false, namely P := T, Q := F, R := F. Moreover, this
+combinatorially possible valuation does in this case represent a way the world
+could really be (i.e. Jack’s going up the hill alone). This possible situation makes
+the premisses of B0
+true and conclusion false (and also makes the premisses of B
+true and conclusion false). So the argument, in both its PL and English versions,
+is invalid.
+No doubt the invalidity of B/B0
+was also obvious from the beginning. But
+we have again arrived at our assessment of the argument based on a mechanical
+search through the relevant possibilities.
+(c) Let’s have one more introductory example. Consider this argument:
+C Jack is useless at logic or he simply isn’t ready for the exam. Either
+Jack will fail the exam or he is not useless at logic. Either it’s wrong
+that he won’t fail the exam or he is ready for it. So Jack will fail.
+128
+
+Tautological entailment defined
+Is it valid? Perhaps this time the answer isn’t quite so evident.
+So, first tidy up the argument by rendering into a suitable PL language, where
+P means Jack is useless at logic, Q means Jack is ready for the exam, and R means
+Jack will fail the exam. How should we handle the disjunctions? Well, for now
+assume the disjunctions are all inclusive. We then get the formal version
+C0
+(P ∨ ¬Q), (R ∨ ¬P), (¬¬R ∨ Q) 6 R.
+There are three different atoms and so again eight different possible assignments
+of values to the atoms. So we can construct the following truth table:
+P Q R (P ∨ ¬Q) (R ∨ ¬P) (¬¬R ∨ Q) R
+T T T T T T T
+T T F T F T F
+T F T T T T T
+T F F T F F F
+F T T F T T T
+F T F F T T F
+F F T T T T T
+F F F T T F F
+However the world might be, the three atoms P, Q and R must take one of
+the eight listed assignments of values; and each assignment fixes the values of
+the given wffs. Inspection then reveals that, however the world might be, the
+resulting valuation of the atoms makes the conclusion of C0
+true whenever it
+makes the premisses true. Hence argument C0
+must be valid. Hence C is valid,
+at least if the disjunctions are inclusive.
+(As a follow-up exercise, it is illuminating to consider what happens if we
+treat some of the disjunctions as exclusive.)
+15.2 Tautological entailment defined
+(a) Motivated by the examples in the last section, let’s introduce a crucial new
+notion. When working in a PL language, we will say:
+An inference step is tautologically valid if and only if there is no valuation of
+the atoms involved (i.e. no combinatorially possible valuation) which makes
+the premisses all true and the conclusion false.
+Also, the premisses of an inference tautologically entail its conclusion if and
+only if the inference step from the premisses to the conclusion is tauto-
+logically valid.
+A (one-step) argument is tautologically valid when its premisses tauto-
+logically entail its conclusion.
+We have just shown, then, that the PL arguments A0
+and C0
+are tautologically
+valid in this sense, and the argument B0
+isn’t.
+129
+
+15 Tautological entailment
+Our terminology here should seem quite natural. Compare: a wff is a tautology
+if it is true on any valuation at all; a wff is tautologically entailed by given
+premisses if it is true on any valuation which makes all the premisses true.
+(b) The sharply defined notion of tautological validity for PL arguments is
+evidently closely related to the informal notion of deductive validity (as char-
+acterized in §2.1), and also to the narrower informal notion of logical validity
+(from §6.2).
+To make the first connection, we can simply generalize the line of thought we
+used above in discussing A0
+:
+Suppose the PL inference step from the wffs α1, α2, . . . , αn to the wff γ is
+tautologically valid. Then, by definition, there is no valuation of the relevant
+atoms which makes the αs true and γ false. Hence no possible situation can
+give the relevant interpreted atoms values which make the αs true and γ
+false. Therefore the inference is deductively valid.
+We can also rephrase this argument using the terminology of §12.4. A tautolog-
+ically valid PL inference is truth-preserving (if the premisses are true, so is the
+conclusion) on every c-possible valuation of its atoms. But the r-possible valua-
+tions are c-possible. So a tautologically valid PL inference will be, in particular,
+truth-preserving on every r-possible valuation of its atoms. Which makes this
+PL inference deductively valid (according to our original definition of validity).
+Now, we did worry in §6.4 whether the narrower notion of logical validity
+might be somewhat indeterminate, because the notion is defined in terms of
+topic-neutrality and it isn’t clear exactly what does and what doesn’t count
+as topic-neutral. However, the sentential connectives certainly count as topic-
+neutral if anything does. So:
+Suppose again that the argument α1, α2, . . . , αn 6 γ is tautologically valid.
+Then, by definition, this is just in virtue of the way that the topic-neutral
+connectives appear in the premisses and conclusion. Hence the argument is
+valid (by our previous argument) and valid just in virtue of the way that
+the topic-neutral connectives appear. Hence the argument is logically valid.
+In summary then:
+If a (one-step) PL argument is tautologically valid, then it is logically valid.
+But tautological invalidity does not always imply (logical) invalidity – see §15.5.
+15.3 Brute-force truth-table testing
+(a) How do we determine whether some PL wffs tautologically entail a stated
+conclusion? There is more than one way of doing this. But for now, we will
+continue to use the most direct method of settling the matter – namely, a brute-
+force truth-table calculation, exactly as in our earlier examples. This certainly
+isn’t very pretty; but it works!
+130
+
+More examples
+Here then is the general principle:
+Given a PL inference, set out a composite truth table for the inference by
+listing every (combinatorially) possible valuation of the various atoms that
+appear in its premisses and conclusion, and then calculate the values of the
+premisses and the conclusion on each of the successive valuations.
+Let’s say that a line on a truth table for an inference is ‘bad’ if, on its
+valuation of the relevant atoms, the premisses are true and conclusion false.
+Otherwise a line is ‘good’.
+Then an inference is tautologically valid just in case its corresponding truth
+table has no bad lines.
+(b) We will give more examples in the next section. But first let’s note that,
+brute-force though it is, truth-table testing for tautological validity need not be
+too onerous if we make judicious use of some obvious shortcuts. Just remember,
+we are searching all the time for bad lines on a table because whether an inference
+is tautologically valid turns on whether there are any such lines. Hence:
+(1) If we find the conclusion is true on a particular valuation, we can de-
+clare the line to be ‘good’, without worrying about the truth values of
+the premisses. For a line where the conclusion is true cannot be a bad
+line, i.e. cannot be a line with true premisses and a false conclusion!
+Therefore one tactic is to evaluate the conclusion first (when this is
+not too complex), and we then need do no further work evaluating the
+premisses on lines with true conclusions.
+(2) Similarly, if we find that a premiss is false on a particular valuation,
+we can suspend work on that line, and not worry about the truth
+values of the other premisses or conclusion. For a line where a premiss
+is false cannot be a bad line. Therefore another tactic is to prioritize
+evaluating any very simple premiss, and we then need do no further
+work evaluating the other premisses and conclusion on lines where that
+simple premiss is false.
+(3) Finally, one bad line is enough to prove tautological invalidity. So, as
+soon as we hit a bad line, we can stop.
+Now let’s put these handy shortcuts to work!
+15.4 More examples
+(a) Consider again the PL argument
+C0
+(P ∨ ¬Q), (R ∨ ¬P), (¬¬R ∨ Q) 6 R.
+We did a calculation of the values of all the premisses and the conclusion on each
+of the eight possible assignments of values to its atoms. But taking advantage of
+the shortcuts suggested in the last section, we could have significantly cut down
+the labour, like this:
+131
+
+15 Tautological entailment
+P Q R (P ∨ ¬Q) (R ∨ ¬P) (¬¬R ∨ Q) R
+T T T T
+T T F T F F
+T F T T
+T F F T F F
+F T T T
+F T F F F
+F F T T
+F F F T T F F
+2 3 4 1
+At step (1), following the first of our tactics to cut down working, we start off
+by evaluating the simple conclusion. Immediately we see that the first, third,
+fifth, and seventh lines of our truth table can’t be bad lines (i.e. can’t be lines
+with true premisses and a false conclusion). So at step (2) we need only evaluate
+the first premiss on the four remaining lines; and we immediately find that one
+more line, the sixth, is no longer potentially bad. At step (3) we evaluate the
+second premiss. And this leaves only the final line as still potentially bad (i.e. as
+possibly having all true premisses and false conclusion).
+Therefore at step (4) we only have to evaluate the remaining premiss on this
+one remaining potentially bad line; the premiss turns out to be false.
+Hence there is no bad line at all – showing, rather more speedily than before,
+that C0
+is tautologically valid.
+(b) For another example, consider next the following argument.
+D (¬P ∨ R), (P ∨ Q), ¬(Q ∧ ¬S) 6 (R ∨ S).
+This argument too is tautologically valid. For consider the following truth table:
+P Q R S (¬P ∨ R) (P ∨ Q) ¬(Q ∧ ¬S) (R ∨ S)
+T T T T T
+T T T F T
+T T F T T
+T T F F F T F
+T F T T T
+T F T F T
+T F F T T
+T F F F F T F
+F T T T T
+F T T F T
+F T F T T
+F T F F T T F F
+F F T T T
+F F T F T
+F F F T T
+F F F F F F
+3 2 4 1
+132
+
+More examples
+Step (1): evaluating the conclusion first, we find it to be true on no fewer than
+twelve lines. That leaves only four potential bad lines to examine further. At step
+(2), evaluate the simplest premiss on those four lines. That leaves us just three
+candidate bad lines. Evaluating the next simplest premiss at step (3) eliminates
+two more. Finally, step (4), we knock out the last candidate bad line, showing
+that there are no bad lines and hence that argument D is tautologically valid.
+Note the implicit generality here. We haven’t specified how to interpret the
+atoms in this case. The argument is tautologically valid however the atoms are
+interpreted (i.e. whichever PL language we are using).
+(c) Let’s for the moment consider just one more PL argument:
+E ¬((¬S ∧ Q) ∧ R) , (P ∧ R) , ¬(Q ∧ S) 6 ((P ∨ Q) ∧ ¬(R ∨ S)).
+(Again, interpret the atoms however you like.) We evaluate the wffs in order of
+increasing complexity; then – stopping work on any line as soon as we find a
+false premiss or true conclusion, showing that the line can’t be bad – we get:
+P Q R S ¬((¬S ∧ Q) ∧ R) (P ∧ R) ¬(Q ∧ S) ((P ∨ Q) ∧ ¬(R ∨ S))
+T T T T T F
+T T T F F T T T T F T
+T T F T F
+T T F F F
+T F T T T F F T T F T
+T F T F ? T T F T
+T F F T F
+T F F F F
+F T T T F
+F T T F F
+F T F T F
+F T F F F
+F F T T F
+F F T F F
+F F F T F
+F F F F F
+4 1 2 3
+Step (1) already finds twelve lines to be good. At step (2), evaluating the next
+simplest premiss, another line turns out to be good. Next, we have recorded
+in miniature that (R ∨ S) is true on each remaining line; so its negation – the
+second conjunct of the conclusion – is false; so step (3) the whole conclusion is
+then false. That leaves three lines still in the running as to be bad. So, at step
+(4), we start work evaluating the first premiss on those three lines.
+On our first potentially bad line, this premiss comes out false, hence the line
+is good after all. So we turn to the next potentially bad line, the fifth line of the
+table. This time the first premiss is true: hence we have found a bad line where
+the premisses are all true and conclusion false. And now we can stop, for one
+bad line is enough. Argument E is not tautologically valid.
+133
+
+15 Tautological entailment
+15.5 Ordinary-language arguments again
+Suppose we translate an ordinary-language (one-step) argument Arg into some
+suitable PL language to get a formal version Arg. Let’s review what we can learn
+about the (in)validity of Arg from the tautological (in)validity of Arg.
+(a) In translating from ordinary language into PL, we will typically be ignoring
+any concerns about vagueness, context-dependence, etc., when we tidy Arg’s
+component clauses into the PL atoms used in Arg. And we may also be tidying
+up some ordinary-language connectives when we render them using PL’s crisply
+defined truth-functional connectives. But let’s assume that the tidying isn’t too
+drastic. In other words, let’s assume that Arg renders Arg well enough for us to
+be able to assume that the two versions stand or fall together at least as far as
+deductive validity is concerned. Then the fundamental result is this:
+If the formal version Arg is tautologically valid, the original argument Arg
+will be valid too.
+We know from §15.2 that if Arg is tautologically valid then Arg is valid, indeed
+logically valid; and we are assuming that if Arg is valid so is Arg.
+(b) Suppose next that Arg is valid in virtue of the way that connectives ‘and’,
+‘or’ and ‘not’ are distributed in its premisses and conclusion, and suppose the
+translation Arg captures those connectives. Then Arg will also be valid in virtue
+of the way that its connectives are distributed, i.e. will be tautologically valid.
+It follows that, if Arg isn’t tautologically valid, then (still assuming our trans-
+lation picks up all the connectives in Arg), the original Arg isn’t valid in virtue
+of the distribution of connectives in premisses and conclusion.
+But Arg and Arg can still be valid for some other reason. Consider
+Arg All men are mortal and Socrates is a man; so Socrates is mortal.
+Famously valid! Imagine, then, that we have constructed an ad hoc PL language
+where the atom P is stipulated to mean All men are mortal, Q means Socrates
+is a man, R means Socrates is a mortal. In that language the inference
+Arg (P ∧ Q) 6 R
+is then necessarily truth-preserving and so deductively valid. But Arg is plainly
+not tautologically valid, as there’s a combinatorially possible valuation making
+the premisses true and conclusion false. So here we have a formal PL argument
+Arg which is not tautologically valid, but where Arg and the corresponding in-
+formal argument Arg are valid. In sum:
+If Arg is not tautologically valid, then it doesn’t follow that Arg or Arg
+aren’t valid. However, if Arg captures all the connectives in Arg, then it will
+at least follow that Arg isn’t valid in virtue of the distribution of connectives
+in premisses and conclusion.
+134
+
+Tautological consistency and tautological validity
+15.6 Tautological consistency and tautological validity
+(a) In Chapter 2, we noted that an inference is deductively valid just if its
+premisses taken together with the denial of its conclusion are inconsistent. Sim-
+ilarly, we can alternatively define tautological validity in terms of a very natural
+notion of tautological inconsistency. Let’s say:
+One or more PL wffs are tautologically consistent if and only if there is some
+valuation of the atoms in the wffs which makes these wffs all true together.
+These wffs are otherwise tautologically inconsistent.
+Note: to say of a single wff that it is tautologically inconsistent is just to say
+that it is a contradiction (in the wide sense introduced in §14.1).
+To work out directly whether some PL wffs are tautologically (in)consistent,
+we can just run a truth-table test. Take the atoms in the wffs; draw up a table
+of every possible assignment of values to those atoms; and work out the value of
+each wff on each assignment. If there is a row of the table on which all the wffs
+come out true together, then the wffs are tautologically consistent: and if not,
+then not. For a trivial example, any two of the following wffs
+(P ∨ Q), ¬P, ¬Q
+are tautologically consistent; but all three taken together are inconsistent. While
+for another example, check that the following wffs
+(P ∨ (¬Q ∧ ¬R)) , ((P ∧ Q) ∨ R) , (P ∧ ¬R) ∨ ¬Q))
+taken together are consistent.
+(b) Given our definitions of tautological entailment and tautological inconsis-
+tency, we immediately get the following key relationship:
+The premisses α1, α2, . . . , αn tautologically entail the conclusion γ if and
+only if the wffs α1, α2, . . . , αn, ¬γ are tautologically inconsistent.
+For recall that α1, α2, . . . , αn tautologically entails γ just when there is no valu-
+ation of the relevant atoms on which the αs are all true and γ false. And that
+means there is no valuation on which the αs plus ¬γ are all true – which is
+exactly what it takes for those wffs to be tautologically inconsistent.
+15.7 Summary
+A (one-step) argument couched in a PL language is tautologically valid if
+and only if there is no ‘bad’ valuation of the relevant atoms which makes
+the premisses true and conclusion false.
+We can decide whether an argument is tautologically valid by a brute search
+for bad valuations, setting out our working in a truth table. (We can speed
+135
+
+15 Tautological entailment
+up the search by ignoring any line on a table once it becomes clear that it
+won’t give a bad valuation.)
+The tautological validity of a PL argument implies its plain validity. Tauto-
+logical invalidity does not always imply invalidity, but means that the PL
+argument, if valid, must depend for its validity on the meanings of its atoms.
+Take an ordinary-language argument. Then if a matching PL translation
+of this argument – capturing the truth-relevant content of premisses and
+conclusion, and reflecting the distribution of truth-functional connectives
+in the original argument – is tautologically valid, then the original is valid.
+While, if the translation is not tautologically valid, we can at least conclude
+that the original argument is not valid in virtue of the way that ‘and’, ‘or’,
+and ‘not’ are distributed in the premisses and conclusion.
+Exercises 15
+(a) Practice makes perfect! Use the truth-table test to determine which of the follow-
+ing arguments are tautologically valid:
+(1) (P ∧ S), ¬(S ∧ ¬R) 6 (R ∨ ¬P)
+(2) P, ¬(P ∧ ¬Q), (¬Q ∨ R) 6 R
+(3) (¬P ∨ ¬(Q ∨ R)), (Q ∨ (P ∧ R)) 6 (¬P ∨ Q)
+(4) (P ∨ Q), ¬(Q ∧ ¬¬R) 6 ¬(R ∨ P)
+(5) P, (Q ∨ R) 6 ((P ∧ Q) ∨ (P ∧ R))
+(6) (P ∨ (¬P ∧ Q)), (¬P ∨ R), ¬(Q ∧ S) 6 ¬(¬R ∧ S)
+(b) Assess the following arguments for validity:
+(1) Either Jack went up the hill or Jill did. Either Jack didn’t go up the hill or
+the water got spilt. Hence, either Jill went up the hill or the water got spilt.
+(2) Either Jack didn’t go up the hill or the water got spilt. Why? Because it isn’t
+the case that Jack went up the hill and Jill didn’t. Moreover, it isn’t the case
+that Jill went up the hill and the water got spilt.
+(3) Either Jill hasn’t trained hard or she will win the race. It isn’t true that she’ll
+win the race and not be praised. Either Jill has trained hard or she deserves
+to lose. Hence either Jill will be praised or she deserves to lose.
+(4) Veronika and Marek are both violinists. Veronika and Peter are married but
+aren’t both violinists. And likewise, Marek and Jiřı́ aren’t both violinists. So
+neither Jiřı́ nor Peter are violinists.
+(5) Jill is a mother. Either Jack and Jill are both parents, or neither are. Either
+Jack isn’t a parent at all, or he is a proud father. Therefore Jack is a proud
+father.
+(6) Either Popper is a logician or Quine is; moreover it isn’t the case that either
+Russell or Sellars are logicians. Why so? Well, for a start, Popper and Russell
+are logicians. But not both Quine and Sellars are. And finally, this much is
+ruled out: Sellars not being a logician while Quine is one, and at the same
+time Russell being a logician too!
+136

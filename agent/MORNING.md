@@ -27,11 +27,16 @@ Then serve as below, so the page shows where they are if the answer is no. When 
 
 If `last_served` is null or settled, skip this step.
 
+**Paused?** If `today` shows `paused`, there is no lesson: send one line ("Paused until <date>. Say `resume` to start early."), skip the rest, and wait.
+
 ## 3. Serve today's lesson
 
 ```bash
 python3 tools/la.py serve
+python3 tools/fetch.py today
 ```
+
+`fetch.py today` refreshes the cached excerpt for today's sources so the page carries the text itself. It prints `ok` per source; a failure is not fatal (the page falls back to the links), but say in the message that the text couldn't be fetched and give the link.
 
 This records that today's lesson was served and prints JSON. Read:
 
@@ -77,12 +82,14 @@ For a **seminar** day with a reconstruction on file, the message says what the s
 ## 6. Commit the state
 
 ```bash
-git add state build
+git add state cache/excerpts
 git commit -m "Morning run <date>: served <lesson id>"
 git push
 ```
 
 If the push is refused, say so in one line in the message so the user can tell the builder session.
+
+**If anything in steps 1–5 fails** and you cannot finish, still send a push: one line saying the morning run failed and why, so the user isn't left waiting. Never fail silently.
 
 ## 7. Then wait for the reply
 
