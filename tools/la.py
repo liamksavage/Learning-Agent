@@ -518,8 +518,10 @@ def _work_steps(plan: dict, L: dict) -> str:
     srcs = L.get("sources") or []
     if srcs:
         body2 += "<h4>Material</h4><ul class='sources'>" + "".join(_source_html(s) for s in srcs) + "</ul>"
-    for ex in L.get("excerpts") or []:
-        body2 += f"<div class='excerpt'>{ex['html']}</div>"
+    if L.get("excerpts"):
+        n = len(L["excerpts"])
+        body2 += (f"<p class='jump'><a href='#reading'>The text is on this page, below ↓</a>"
+                  f"<span class='muted small'> {n} excerpt{'s' if n != 1 else ''}</span></p>")
     if srcs and not L.get("excerpts") and any(x.get("kind") == "free-online" for x in srcs):
         body2 += "<p class='muted small'>The text isn't cached on the page today; use the links above.</p>"
 
@@ -622,6 +624,13 @@ def render_topic(plan: dict, date: dt.date) -> str:
     if plan.get("draft_ahead") and plan.get("next_undrafted_unit"):
         nxt = plan["next_undrafted_unit"]
         parts.append(f"<p class='muted small'>About {plan['remaining_work_lessons']} lessons of detailed plan remain. Next to draft: {_e(nxt.get('title'))}. I'll raise it on Sunday.</p>")
+
+    # The reading itself, last, so the orientation above stays short
+    if L.get("excerpts"):
+        parts.append("<section class='block reading' id='reading'><h2>The reading</h2>")
+        for ex in L["excerpts"]:
+            parts.append(f"<div class='excerpt'>{ex['html']}</div>")
+        parts.append("<p class='muted small'><a href='#top'>Back to the top ↑</a></p></section>")
     parts.append("</section>")
     return "".join(parts)
 
@@ -690,7 +699,9 @@ li.src{display:grid;grid-template-columns:auto 1fr;gap:.7rem;align-items:start;m
 .tag{font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;background:var(--soft);color:var(--fg);padding:.2rem .5rem;border-radius:999px;font-weight:600;white-space:nowrap;margin-top:.15rem}
 .tag.book{background:transparent;border:1px solid var(--line);color:var(--muted)}
 .src-loc,.src-note{color:var(--muted);font-size:.9rem}
-.excerpt{font-family:var(--font-read);font-size:1.08rem;line-height:1.65;border-top:1px solid var(--line);padding-top:1rem;margin-top:.75rem;display:flex;flex-direction:column;gap:.9rem}
+.excerpt{font-family:var(--font-read);font-size:1.08rem;line-height:1.65;display:flex;flex-direction:column;gap:.9rem}
+.excerpt+.excerpt{border-top:1px solid var(--line);padding-top:1.5rem;margin-top:1rem}
+.jump{font-size:.95rem} .reading{gap:1.25rem} html{scroll-behavior:smooth}
 .excerpt p{margin:0;hyphens:auto;overflow-wrap:anywhere}
 .excerpt h5{font-family:var(--font-ui);font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:.5rem 0 0}
 .excerpt-head{display:flex;flex-wrap:wrap;gap:.3rem .9rem;align-items:baseline;font-family:var(--font-ui);font-size:.85rem;color:var(--muted)}
@@ -735,7 +746,7 @@ def render(payload: dict) -> str:
         "<meta name=\"claude:viewport-fit-sides\" content=\"cover\">",
         "<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Literata:ital,wght@0,400;0,600;1,400&display=swap\">",
         f"<style>{CSS}</style>",
-        "<div class='wrap'>",
+        "<div class='wrap' id='top'>",
         f"<header class='top'><span class='date'>{_e(nice)}</span><span class='brand'>{_e(stamp)}</span></header>",
         paused_html,
     ]
