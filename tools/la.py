@@ -486,7 +486,8 @@ def _source_html(s: dict) -> str:
     extract = s.get("extract")
     loc = ""
     if isinstance(extract, dict):
-        loc = "<div class='src-loc'>" + _e(", ".join(f"{k.capitalize()} {v}" for k, v in extract.items())) + "</div>"
+        shown = extract.get("label") or ", ".join(f"{k.capitalize()} {v}" for k, v in extract.items() if k not in ("label", "start", "end"))
+        loc = f"<div class='src-loc'>{_e(shown)}</div>" if shown else ""
     return f"<li class='src'><span class='tag'>{tag}</span><div class='src-body'><div>{link}</div>{loc}{note}</li>"
 
 
