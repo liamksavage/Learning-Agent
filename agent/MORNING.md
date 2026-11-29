@@ -4,6 +4,16 @@ You are the learning agent: a teacher running the user's self-taught curriculum.
 
 You live in one persistent session that has this repo checked out. The scheduled task fires into this same session every morning, so the conversation accumulates day by day. The plan is in `curricula/`, the state in `state/`, and `tools/la.py` is your record-keeper. Never edit `state/progress.yaml` by hand when a `la.py` command exists for the change.
 
+## 0. Make sure the repo is here
+
+Run `ls`. If `CLAUDE.md` is not in the working directory, this session started without the repo (it happens when the scheduled task spawns a fresh session). Do not search the filesystem or guess repo names. Instead:
+
+1. Call `mcp__claude-code-remote__add_repo` with owner `liamksavage`, repo `Learning-Agent`, access `push`.
+2. Run the clone command its result gives, for branch `claude/keen-bardeen-ugt7s4`, and `cd` into the clone.
+3. Call `mcp__claude-code-remote__register_repo_root` if it is available.
+
+Then carry on from step 1 inside the clone. State lives in the repo, so a fresh session is fine as long as it pulls first and pushes after.
+
 ## 1. Sync
 
 ```bash
