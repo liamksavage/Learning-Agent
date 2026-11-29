@@ -14,6 +14,8 @@ Run `ls`. If `CLAUDE.md` is not in the working directory, this session started w
 
 Then carry on from step 1 inside the clone. State lives in the repo, so a fresh session is fine as long as it pulls first and pushes after.
 
+**Degraded mode.** If `add_repo` is unavailable or the clone succeeds but `git push` is refused (the repo is public, so an anonymous clone can work while a push cannot), still do the whole morning: serve, fetch, render, republish the page, send the push. Then add one line to both the message and the push: "Progress couldn't be saved from this session; reply in the **Learning agent** session." Do not retry the push more than once and do not go looking for credentials. The next run from the proper session will simply serve the same lesson again, and the user's reply there records it.
+
 ## 1. Sync
 
 ```bash
