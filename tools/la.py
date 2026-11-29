@@ -12,8 +12,8 @@ renders the Today page. Everything it knows lives in plain files in the repo:
 
 Usage (run from the repo root):
 
-    python3 tools/la.py today  [--date YYYY-MM-DD]        what is due (read-only)
-    python3 tools/la.py serve  [--date YYYY-MM-DD]        same, and record that it was served
+    python3 tools/la.py today  [--date D] [--mode work]   what is due (read-only); --mode work = catch-up lesson on a Sunday
+    python3 tools/la.py serve  [--date D] [--mode work]   same, and record that it was served
     python3 tools/la.py done   LESSON [--date D] [--note TEXT | --note-file F]
     python3 tools/la.py skip   LESSON [--date D] --reason TEXT
     python3 tools/la.py defer  LESSON [--date D]          "not today": serve it again next time
@@ -197,10 +197,10 @@ def unit_view(unit: dict, tp: dict) -> list[dict]:
     return rows
 
 
-def plan_for(repo: Repo, topic: str, date: dt.date, progress: dict) -> dict:
+def plan_for(repo: Repo, topic: str, date: dt.date, progress: dict, mode: str | None = None) -> dict:
     cur = repo.curriculum(topic)
     tp = repo.topic_progress(progress, topic)
-    mode = mode_for(date, cur)
+    mode = mode or mode_for(date, cur)
     out: dict = {
         "topic": topic,
         "title": cur.get("title", topic),
@@ -264,7 +264,9 @@ def plan_for(repo: Repo, topic: str, date: dt.date, progress: dict) -> dict:
     return out
 
 
-def today(repo: Repo, date: dt.date, topics: list[str] | None = None, record: bool = False) -> dict:
+def today(repo: Repo, date: dt.date, topics: list[str] | None = None, record: bool = False, mode: str | None = None) -> dict:
+    """What is due on `date`. `mode` overrides the weekday rule: 'work' serves the next
+    weekday lesson on a Sunday (a catch-up day), 'seminar' the next seminar."""
     progress = repo.progress()
     result = {
         "date": date.isoformat(),
@@ -273,12 +275,12 @@ def today(repo: Repo, date: dt.date, topics: list[str] | None = None, record: bo
         "topics": [],
     }
     for topic in topics or repo.topics():
-        plan = plan_for(repo, topic, date, progress)
+        plan = plan_for(repo, topic, date, progress, mode)
         if record and plan.get("lesson"):
             tp = repo.topic_progress(progress, topic)
             lid = plan["lesson"]["id"]
             if not any(s["date"] == date.isoformat() and s["lesson"] == lid for s in tp["served"]):
-                tp["served"].append({"date": date.isoformat(), "lesson": lid})
+                tp["served"].append({"date": date.isoformat(), "lesson": lid, "title": plan["lesson"].get("title")})
             tp["lessons"].setdefault(lid, {"status": "pending", "date": date.isoformat()})
         result["topics"].append(plan)
     if record:
@@ -699,8 +701,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--root", default=str(Path(__file__).resolve().parent.parent), help="repo root")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
-    p = sub.add_parser("today"); p.add_argument("--date"); p.add_argument("--topic", action="append")
-    p = sub.add_parser("serve"); p.add_argument("--date"); p.add_argument("--topic", action="append")
+    p = sub.add_parser("today"); p.add_argument("--date"); p.add_argument("--topic", action="append"); p.add_argument("--mode", choices=["work", "seminar"])
+    p = sub.add_parser("serve"); p.add_argument("--date"); p.add_argument("--topic", action="append"); p.add_argument("--mode", choices=["work", "seminar"])
     p = sub.add_parser("done"); p.add_argument("lesson"); p.add_argument("--date")
     g = p.add_mutually_exclusive_group(); g.add_argument("--note"); g.add_argument("--note-file")
     p = sub.add_parser("skip"); p.add_argument("lesson"); p.add_argument("--date"); p.add_argument("--reason", required=True)
@@ -721,7 +723,7 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(obj, indent=2, ensure_ascii=False, default=str))
 
     if a.cmd in {"today", "serve"}:
-        out(today(repo, _date(a.date), a.topic, record=(a.cmd == "serve")))
+        out(today(repo, _date(a.date), a.topic, record=(a.cmd == "serve"), mode=a.mode))
     elif a.cmd == "done":
         note = a.note
         if a.note_file:

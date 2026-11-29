@@ -22,9 +22,9 @@ The first curriculum is the philosophy plan that currently lives in the Claude D
 
 ```
   Claude Code scheduled task (daily, 3:58 ET, Sun–Fri)
-        │  fires a fresh cloud session on this repo
+        │  fires into ONE persistent "Learning agent" session (repo checked out)
         ▼
-  Morning session ─── reads curriculum + progress ───► picks today's lesson
+  That session ─── reads curriculum + progress ───► picks today's lesson
         │                                                   │
         │   fetches sources, cuts pages, builds the page    │
         ▼                                                   ▼
@@ -37,11 +37,13 @@ The first curriculum is the philosophy plan that currently lives in the Claude D
              session records note + progress, commits, pushes
 ```
 
-**Runtime.** A Claude Code *scheduled task* that starts a fresh cloud session in this repository each morning. That session is the agent. There is no server, no API key, and no separate hosting; it runs on your Claude subscription in the same environment this session runs in.
+**Runtime.** A Claude Code *scheduled task* that fires each morning into one long-lived cloud session, "Learning agent", created with this repository checked out. That session is the agent and the only chat you talk to it in. There is no server, no API key, and no separate hosting; it runs on your Claude subscription.
+
+*Why one persistent session rather than a fresh one per day (changed 2026-11-29).* The first run showed that a fresh session fired by a scheduled task in the Default environment starts with no repository and no GitHub access, so it could do nothing. A persistent session created from the repo keeps the checkout, keeps the conversation, and gives you a single place to reply. Context is summarized automatically as it grows.
 
 **Why this and not GitHub Actions or your laptop.** Actions would need an Anthropic API key, a separate delivery channel (email, SMS) and an outside place for you to reply. Your laptop would need to be awake at 6:30 and has the same delivery problem. A scheduled Claude session gives you the push notification, a chat to reply in, and the Artifact tools for the reading page, all for free. The trade-off is that each run is a fresh session, so everything the agent needs to remember must be committed to the repo (principle 5).
 
-**Push notification.** Scheduled tasks can send a push to your phone when a run finishes with something noteworthy. Every morning run ends with a short summary so the push fires. Saturdays have no run, so no notification.
+**Push notification.** The session sends the push itself with the PushNotification tool, as the last step of the morning run: the first line of the morning message plus "Open the Learning agent session to reply." Saturdays have no run, so no notification.
 
 **The "Today" page.** One Claude Artifact page with a stable URL, republished each morning. Pin it. It shows today's lesson at the top and the rest of the week below it. Reading excerpts are embedded in the page, so on a phone you open one link and read.
 
@@ -130,11 +132,11 @@ philosophy:
 Runs Sunday to Friday at 3:58am Eastern. Saturday has no run.
 
 1. Pull the branch. Load curriculum, progress and availability.
-2. Settle yesterday. If yesterday's lesson has a reply recorded, it is already done. If not, mark it `pending` and ask about it in today's message (section 6).
+2. Settle yesterday. If the last served lesson has no reply recorded, the morning message leads with a question: did you do it and forget to say? **Yes** marks it done (with the note if given), serves the next lesson, republishes the page and sends a fresh message. **No** leaves today's lesson as served, which is the same lesson again. The page always shows where you are either way.
 3. Pick today's lesson by the weekday and the cursor:
    - Mon–Thu: the next `read`, `listen` or `exercise` lesson at the cursor.
    - Fri: the unit's `write` lesson, but only if every reading it depends on is done. If readings are still outstanding (because days were missed earlier in the week), Friday serves the next unfinished reading instead and says why. The write then lands on the first day after the readings are complete, even if that is next week. You never write a reconstruction of a text you haven't read. If this happens often, the fix is to add a second writing day to the week, not to write from half-read material.
-   - Sun: seminar (section 8).
+   - Sun: seminar (section 8). If the reconstruction it needs doesn't exist, there is no seminar: the message shows where you are and offers a catch-up lesson instead ("catch up" serves the next weekday lesson).
 4. Fetch the material (section 7) from the availability cache, refreshing anything stale.
 5. Build the "Today" page: lesson, exact task, note prompt, embedded excerpt or link, yesterday's note in full for the re-enter, audio for the week, then the rest of the week's lessons in order.
 6. Post the morning message in the session: two or three lines, the page link, and the line "Reply with your note when you're done, or 'skip' / 'not today'." This summary is what triggers the push.
@@ -160,7 +162,7 @@ You reply in the session in plain language. The agent recognises:
 | A question about the reading | Answers it, as a teacher would, without changing state |
 | A reconstruction (pasted or a file) | Saves it to the unit's folder as the next version |
 
-Unrecorded days are treated as not done and the lesson is served again **[confirm]**. One word the next morning fixes it.
+Unrecorded days are treated as a question, not a skip: the next morning asks, and one word settles it. Decided 2026-11-29.
 
 The agent never advances the cursor on its own guess. It confirms every state change in one line, e.g. "Marked Wed 25 done, note saved."
 
@@ -230,6 +232,5 @@ Cost: runs on your Claude subscription. If the agent ever needs anything that co
 
 Settled: the writing task waits until its readings are done (section 5, Friday rule). Run time is 3:58am Eastern. Decided 2026-11-27.
 
-- **[confirm]** Scheduled sessions pushing to this repo: I believe a fresh scheduled session can commit and push, but I'll verify it on the first run of stage 1 and fall back to a dedicated branch if needed.
-- **[confirm]** Unreplied days count as not done and are served again the next working day.
+- Verified 2026-11-29: a fresh scheduled session in the Default environment has no repo at all, hence the persistent session design above. Its ability to push is verified on the first real run.
 - **[confirm]** One stable Today page republished daily, rather than one page per day. Past days remain in notes and progress, not as pages.

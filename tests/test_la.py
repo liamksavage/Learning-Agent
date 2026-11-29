@@ -102,12 +102,17 @@ def test_seminar_not_served_on_weekday(repo):
 def test_serve_records_and_unsettled_yesterday_is_reported(repo):
     la.today(repo, MON, record=True)
     prog = repo.progress()["demo"]
-    assert prog["served"] == [{"date": MON.isoformat(), "lesson": "u1-l1"}]
+    assert prog["served"] == [{"date": MON.isoformat(), "lesson": "u1-l1", "title": "Read A"}]
     assert prog["lessons"]["u1-l1"]["status"] == "pending"
     p = plan(repo, TUE)
     assert p["last_served"]["lesson"] == "u1-l1" and p["last_served"]["settled"] is False
     # Same lesson is served again, since it slid forward.
     assert p["lesson"]["id"] == "u1-l1"
+
+
+def test_sunday_catch_up_mode_serves_a_work_lesson(repo):
+    p = la.today(repo, SUN, mode="work")["topics"][0]
+    assert p["mode"] == "work" and p["lesson"]["id"] == "u1-l1"
 
 
 def test_serve_is_idempotent_for_a_day(repo):

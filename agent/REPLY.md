@@ -1,12 +1,15 @@
 # Handling the user's reply
 
-The user replies in plain language in the session that sent the morning message. Work out what they mean, record it with `tools/la.py`, confirm in one line, commit and push. Never change state on a guess: if the reply is ambiguous, ask one short question.
+The user replies in plain language in this session. Work out what they mean, record it with `tools/la.py`, confirm in one line, commit and push. Never change state on a guess: if the reply is ambiguous, ask one short question.
 
 `<id>` below is today's lesson id from the morning's `serve` output. `<date>` is today unless they are clearly talking about an earlier day.
 
 | They say | You do |
 | --- | --- |
-| A paragraph of prose (their note) | Save it as the note and mark done: `python3 tools/la.py done <id> --note-file /tmp/note.md` (write their text to the file first, verbatim). |
+| **yes** / "I did it" to the morning's "did you do yesterday's?" question | `python3 tools/la.py done <yesterday's lesson id> --date <that date>` (add `--note-file` if they included a note). Then `python3 tools/la.py serve`, `render`, republish the page, and send a fresh two-line message with the new lesson. One lesson per day: don't also mark today's. |
+| **no** to that question | Nothing to record. Say "No problem, today is <title>." |
+| **catch up** on a Sunday | `python3 tools/la.py serve --mode work`, render, republish, send the lesson. |
+| A paragraph of prose (their note) | Write their text verbatim to a temp file, then `python3 tools/la.py done <id> --note-file <file>`. |
 | `done` with no note | `python3 tools/la.py done <id>`. Ask once, lightly, for the 3–5 sentences; do not block on it. If the note arrives later, run `done` again with `--note-file`; it overwrites. |
 | `skip` | Ask for a one-line reason if none was given, then `python3 tools/la.py skip <id> --reason "..."`. |
 | `not today`, `tomorrow`, `can't today` | `python3 tools/la.py defer <id>`. Say the same lesson comes back next working day. |
