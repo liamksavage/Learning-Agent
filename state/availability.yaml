@@ -387,6 +387,23 @@ sources:
     truncated: false
     chars: 23757
     excerpt: cache/excerpts/p0-w1-l1-2.html
+  p0-w1-l4|https://pressbooks.ulib.csuohio.edu/republic/?p=37:
+    lesson: p0-w1-l4
+    url: https://pressbooks.ulib.csuohio.edu/republic/?p=37
+    title: Republic Book 7, modernized Jowett with Stephanus numbers
+    checked: '2026-11-29T14:00:25+00:00'
+    ok: true
+    status: 200
+    bytes: 197013
+    final_url: https://pressbooks.ulib.csuohio.edu/republic/chapter/book-7/
+    kind: html
+    start_regex: (?<![\d.])\[?514\s*a\]?
+    end_regex: (?<![\d.])\[?517\s*a\]?
+    start_found: true
+    end_found: true
+    truncated: false
+    chars: 6282
+    excerpt: cache/excerpts/p0-w1-l4-1.html
 lessons:
   p0-w1-l2:
     checked: '2026-11-29T13:46:52+00:00'
@@ -480,6 +497,11 @@ lessons:
     problems: []
   p0-w4-l4:
     checked: '2026-11-29T13:43:35+00:00'
+    ok: true
+    sources: 1
+    problems: []
+  p0-w1-l4:
+    checked: '2026-11-29T14:00:25+00:00'
     ok: true
     sources: 1
     problems: []

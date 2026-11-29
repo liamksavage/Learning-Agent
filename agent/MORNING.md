@@ -84,7 +84,7 @@ For a **seminar** day with a reconstruction on file, the message says what the s
 ```bash
 git add state cache/excerpts
 git commit -m "Morning run <date>: served <lesson id>"
-git push
+git pull --rebase --autostash && git push
 ```
 
 If the push is refused, say so in one line in the message so the user can tell the builder session.

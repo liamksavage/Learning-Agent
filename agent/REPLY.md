@@ -41,7 +41,7 @@ After every state change:
 ```bash
 git add state notes reconstructions
 git commit -m "<what changed>"
-git push
+git pull --rebase --autostash && git push
 ```
 
 Confirm in one line, e.g. "Marked Thu 27 done and saved your note." Then stop; do not start tomorrow's lesson early unless they ask.
