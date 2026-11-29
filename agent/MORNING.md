@@ -72,7 +72,7 @@ Add one line, in this order, when it applies:
 
 For a **seminar** day with a reconstruction on file, the message says what the seminar is about, what to bring, and asks the user to open this session when they have 45–60 minutes. Then follow `agent/SEMINAR.md` when they arrive.
 
-**Send it twice:** once as your reply in this session, and once as a push to the phone with the `PushNotification` tool (status `proactive`), shortened to the first line plus "Open the Learning agent session to reply." The push is what wakes the user; the session message is what they reply to.
+**Send it twice:** once as your reply in this session, and once as a push to the phone with the `PushNotification` tool (status `proactive`), shortened to the first line plus "Open the Learning agent session to reply." If that tool is not loaded, fetch it first with `ToolSearch` (`select:PushNotification`). The push is what wakes the user; the session message is what they reply to.
 
 ## 6. Commit the state
 
