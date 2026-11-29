@@ -505,3 +505,8 @@ lessons:
     ok: true
     sources: 1
     problems: []
+  p0-w1-s1:
+    checked: '2026-11-29T14:05:56+00:00'
+    ok: true
+    sources: 0
+    problems: []
