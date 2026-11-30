@@ -192,7 +192,7 @@ sources:
   : lesson: p0-w1-l2
     url: https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Introduction_to_Logic_and_Critical_Thinking_2e_(van_Cleave)/01%3A_Reconstructing_and_Analyzing_Arguments
     title: Van Cleave, Introduction to Logic and Critical Thinking, sections 1.1–1.5 and 1.9
-    checked: '2026-11-29T13:48:29+00:00'
+    checked: '2026-11-30T08:59:40+00:00'
     ok: true
     status: 200
     bytes: 139148
@@ -406,7 +406,7 @@ sources:
     excerpt: cache/excerpts/p0-w1-l4-1.html
 lessons:
   p0-w1-l2:
-    checked: '2026-11-29T13:48:29+00:00'
+    checked: '2026-11-30T08:59:40+00:00'
     ok: true
     sources: 1
     problems: []

@@ -8,6 +8,12 @@ philosophy:
     p0-w1-l4:
       status: done
       date: 2026-11-11
-  served: []
+    p0-w1-l2:
+      status: pending
+      date: '2026-11-30'
+  served:
+  - date: '2026-11-30'
+    lesson: p0-w1-l2
+    title: Weston, Introduction and Short Arguments
   feedback: []
   seminars: []
